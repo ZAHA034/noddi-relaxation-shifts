@@ -1,0 +1,238 @@
+{
+ "per_pair_b_subset": [
+  {
+   "long": "OXF3TRI",
+   "short": "OXF1PRI",
+   "dTE": 4.4,
+   "n_common": 10,
+   "b": 3.522200392973451,
+   "spearman": 0.438949938949939
+  },
+  {
+   "long": "OXF3TRI",
+   "short": "OXF2PRI",
+   "dTE": 4.4,
+   "n_common": 10,
+   "b": 3.7238372053617885,
+   "spearman": 0.36446886446886445
+  },
+  {
+   "long": "NOT2ING-89",
+   "short": "NOT1ACH",
+   "dTE": 18.4,
+   "n_common": 4,
+   "b": 1.9885094187874521,
+   "spearman": 0.6465201465201466
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "NOT1ACH",
+   "dTE": 27.4,
+   "n_common": 16,
+   "b": 0.672589888946595,
+   "spearman": 0.5268620268620269
+  }
+ ],
+ "per_pair_a_subset": [
+  {
+   "long": "OXF3TRI",
+   "short": "OXF1PRI",
+   "dTE": 4.4,
+   "n_common": 10,
+   "b": 3.522200392973451,
+   "spearman": 0.438949938949939
+  },
+  {
+   "long": "OXF1PRI",
+   "short": "NOT2ING-89",
+   "dTE": 3.0,
+   "n_common": 4,
+   "b": -12.29500025603642,
+   "spearman": -0.5518925518925519
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "OXF1PRI",
+   "dTE": 6.0,
+   "n_common": 16,
+   "b": 3.825487382278477,
+   "spearman": 0.4993894993894994
+  },
+  {
+   "long": "OXF1PRI",
+   "short": "NOT4GEP",
+   "dTE": 24.0,
+   "n_common": 9,
+   "b": 0.049949020509662594,
+   "spearman": 0.14163614163614163
+  },
+  {
+   "long": "OXF1PRI",
+   "short": "OXF4GEP",
+   "dTE": 22.35,
+   "n_common": 9,
+   "b": 0.0706815005545521,
+   "spearman": 0.2258852258852259
+  },
+  {
+   "long": "OXF1PRI",
+   "short": "NOT1ACH",
+   "dTE": 21.4,
+   "n_common": 20,
+   "b": -0.17189040007997025,
+   "spearman": -0.2967032967032967
+  },
+  {
+   "long": "OXF3TRI",
+   "short": "OXF2PRI",
+   "dTE": 4.4,
+   "n_common": 10,
+   "b": 3.7238372053617885,
+   "spearman": 0.36446886446886445
+  },
+  {
+   "long": "OXF2PRI",
+   "short": "NOT2ING-89",
+   "dTE": 3.0,
+   "n_common": 4,
+   "b": -12.463942416149624,
+   "spearman": -0.6147741147741148
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "OXF2PRI",
+   "dTE": 6.0,
+   "n_common": 16,
+   "b": 3.784264801631115,
+   "spearman": 0.45238095238095233
+  },
+  {
+   "long": "OXF2PRI",
+   "short": "NOT4GEP",
+   "dTE": 24.0,
+   "n_common": 9,
+   "b": 0.022953993022596157,
+   "spearman": 0.07387057387057387
+  },
+  {
+   "long": "OXF2PRI",
+   "short": "OXF4GEP",
+   "dTE": 22.35,
+   "n_common": 9,
+   "b": 0.09861139184851206,
+   "spearman": 0.2063492063492063
+  },
+  {
+   "long": "OXF2PRI",
+   "short": "NOT1ACH",
+   "dTE": 21.4,
+   "n_common": 20,
+   "b": -0.16738090984448306,
+   "spearman": -0.17887667887667885
+  },
+  {
+   "long": "OXF3TRI",
+   "short": "NOT2ING-89",
+   "dTE": 7.4,
+   "n_common": 4,
+   "b": -2.6283541395197947,
+   "spearman": -0.43223443223443225
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "OXF3TRI",
+   "dTE": 1.6,
+   "n_common": 6,
+   "b": 2.57862884413933,
+   "spearman": 0.20512820512820512
+  },
+  {
+   "long": "OXF3TRI",
+   "short": "NOT1ACH",
+   "dTE": 25.8,
+   "n_common": 10,
+   "b": 0.5515117436580387,
+   "spearman": 0.15567765567765565
+  },
+  {
+   "long": "NOT2ING-89",
+   "short": "NOT1ACH",
+   "dTE": 18.4,
+   "n_common": 4,
+   "b": 1.9885094187874521,
+   "spearman": 0.6465201465201466
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "NOT4GEP",
+   "dTE": 30.0,
+   "n_common": 9,
+   "b": 0.8686168866165015,
+   "spearman": 0.4145299145299145
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "OXF4GEP",
+   "dTE": 28.35,
+   "n_common": 9,
+   "b": 1.0172063358375831,
+   "spearman": 0.5244200244200244
+  },
+  {
+   "long": "NOT2ING-98",
+   "short": "NOT1ACH",
+   "dTE": 27.4,
+   "n_common": 16,
+   "b": 0.672589888946595,
+   "spearman": 0.5268620268620269
+  },
+  {
+   "long": "OXF4GEP",
+   "short": "NOT4GEP",
+   "dTE": 1.65,
+   "n_common": 8,
+   "b": -0.8609677259439796,
+   "spearman": -0.15262515262515264
+  },
+  {
+   "long": "NOT1ACH",
+   "short": "NOT4GEP",
+   "dTE": 2.6,
+   "n_common": 9,
+   "b": 3.012566934571378,
+   "spearman": 0.28998778998779
+  },
+  {
+   "long": "NOT1ACH",
+   "short": "OXF4GEP",
+   "dTE": 0.95,
+   "n_common": 9,
+   "b": 7.83330245929888,
+   "spearman": 0.4316239316239316
+  }
+ ],
+ "leave_one_pair_out_b": [
+  {
+   "left_out": "OXF3TRI-OXF1PRI",
+   "b": 1.127716583816818
+  },
+  {
+   "left_out": "OXF3TRI-OXF2PRI",
+   "b": 1.1241955599976472
+  },
+  {
+   "left_out": "NOT2ING-89-NOT1ACH",
+   "b": 0.8172935006957947
+  },
+  {
+   "left_out": "NOT2ING-98-NOT1ACH",
+   "b": 2.1562580490045855
+  }
+ ],
+ "weight_share_b_subset": {
+  "OXF3TRI-OXF1PRI": 0.017162511967660728,
+  "OXF3TRI-OXF2PRI": 0.017162511967660728,
+  "NOT2ING-89-NOT1ACH": 0.30013120102124036,
+  "NOT2ING-98-NOT1ACH": 0.6655437750434382
+ }
+}

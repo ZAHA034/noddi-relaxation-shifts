@@ -1,0 +1,74 @@
+{
+ "control_T2_intra_ms": {
+  "value": 82.5,
+  "ledger_id": "N-644",
+  "source": "Gong et al. 2020 whole-white-matter means, as printed in v18_manuscript.md Section 3.1; also rev_v17q/bench/nomogram_check.json: control_T2_ms.intra"
+ },
+ "control_T2_extra_ms": {
+  "value": 52.0,
+  "ledger_id": "N-043",
+  "source": "Gong et al. 2020 whole-white-matter means, as printed in v18_manuscript.md Section 3.1; also rev_v17q/bench/nomogram_check.json: control_T2_ms.extra"
+ },
+ "panel_a_control_NDI": {
+  "value": 0.6,
+  "ledger_id": "N-1085 (value only)",
+  "source": "control NDI printed for Collorone et al. (Table 2, first row); fig3_v18.py PANEL_NDI['a']; panel a = extra-neurite T2 lengthened",
+  "needs_new_ledger_row": "yes (a panel parameter, not an observation)"
+ },
+ "panel_b_control_NDI": {
+  "value": 0.6,
+  "ledger_id": "N-1085 (value only)",
+  "source": "same value; panel b = both tissue compartments lengthened; fig3_v18.py PANEL_NDI['b']",
+  "needs_new_ledger_row": "yes"
+ },
+ "studies_with_control_NDI_differing_from_0.60": {
+  "value": {
+   "W": 0.58,
+   "T": 0.6277,
+   "M": 0.524,
+   "N": 0.524
+  },
+  "source": "Table S4 / Table 2 (printed control NDI; H, S, G are printed as ranges 0.48-0.65, 0.49-0.64, 0.55-0.69)",
+  "needs_new_ledger_row": "only if the caption quotes them"
+ },
+ "contour_levels_extra_pct": {
+  "value": [
+   2,
+   5,
+   10,
+   20,
+   30
+  ],
+  "source": "fig3_v18.py LEVELS['ext'] (drawing choice; the caption must list the same levels)",
+  "needs_new_ledger_row": "only if quoted in the caption"
+ },
+ "contour_levels_both_pct": {
+  "value": [
+   5,
+   10,
+   25,
+   50,
+   100
+  ],
+  "source": "fig3_v18.py LEVELS['both'] (drawing choice)",
+  "needs_new_ledger_row": "only if quoted in the caption"
+ },
+ "TE_axis_ms": {
+  "value": [
+   60,
+   130
+  ],
+  "source": "fig3_v18.py"
+ },
+ "number_of_study_rows_drawn": {
+  "value": 8,
+  "source": "rows of Table S4 (v18_supplement.md), 7 publications"
+ },
+ "rounding_whiskers_rows": {
+  "value": [
+   "C",
+   "W"
+  ],
+  "source": "v18_manuscript.md Table 2 Notes (4.9-10.4 %, 7.8-13.6 %); check in fig3_check.json: rounding_rows"
+ }
+}

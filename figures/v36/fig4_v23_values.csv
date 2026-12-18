@@ -1,0 +1,91 @@
+panel,series,x,y,source_file,field
+a,fitter SNR 20 bias,M1,-0.1533551639368798,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1.bias
+a,fitter SNR 20 mean width,M1,0.0767511707746548,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1.mean_width
+a,fitter SNR 20 coverage,M1,0.00018518518518518518,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1.coverage
+a,signal model bias,M1,-0.145469201434927,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M1.bias
+a,signal model coverage,M1,0.0,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M1.coverage
+a,fitter SNR 20 bias,M1c,-0.15291443523925793,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1c.bias
+a,fitter SNR 20 mean width,M1c,0.0772579882964904,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1c.mean_width
+a,fitter SNR 20 coverage,M1c,0.00018518518518518518,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M1c.coverage
+a,signal model bias,M1c,-0.14474517920069166,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M1c.bias
+a,signal model coverage,M1c,0.0,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M1c.coverage
+a,fitter SNR 20 bias,M2,-0.15469075895491172,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M2.bias
+a,fitter SNR 20 mean width,M2,0.07855387524786345,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M2.mean_width
+a,fitter SNR 20 coverage,M2,0.00018518518518518518,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M2.coverage
+a,signal model bias,M2,-0.14540417241690964,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M2.bias
+a,signal model coverage,M2,0.0,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M2.coverage
+a,fitter SNR 20 bias,M3_te0,-0.00739517623505239,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M3_te0.bias
+a,fitter SNR 20 mean width,M3_te0,0.5596543572695833,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M3_te0.mean_width
+a,fitter SNR 20 coverage,M3_te0,0.9575925925925927,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M3_te0.coverage
+a,signal model bias,M3_te0,0.00023162169144283834,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M3_te0.bias
+a,signal model coverage,M3_te0,0.9563333333333335,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M3_te0.coverage
+a,fitter SNR 20 bias,M5a,-0.009190748450121277,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5a.bias
+a,fitter SNR 20 mean width,M5a,0.07840421659842878,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5a.mean_width
+a,fitter SNR 20 coverage,M5a,0.8764814814814815,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5a.coverage
+a,signal model bias,M5a,9.58380878808314e-05,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M5a.bias
+a,signal model coverage,M5a,0.9483333333333335,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M5a.coverage
+a,fitter SNR 20 bias,M5b,-0.005464268844951368,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5b.bias
+a,fitter SNR 20 mean width,M5b,0.11441477854636006,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5b.mean_width
+a,fitter SNR 20 coverage,M5b,0.9275925925925925,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,metrics.M5b.coverage
+a,signal model bias,M5b,0.0013039615707589158,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M5b.bias
+a,signal model coverage,M5b,0.9546666666666668,<repo>/decomp/results/design_sim/cells/cell_144.json,metrics.M5b.coverage
+b,fitter SNR 20 bias,M1,-0.08020190179798224,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1.bias
+b,fitter SNR 20 mean width,M1,0.07613937250155889,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1.mean_width
+b,fitter SNR 20 coverage,M1,0.05296296296296296,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1.coverage
+b,signal model bias,M1,-0.05371064234368,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M1.bias
+b,signal model coverage,M1,0.0001111111111111111,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M1.coverage
+b,fitter SNR 20 bias,M1c,-0.07970586009154426,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1c.bias
+b,fitter SNR 20 mean width,M1c,0.07667578395867389,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1c.mean_width
+b,fitter SNR 20 coverage,M1c,0.0575925925925926,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M1c.coverage
+b,signal model bias,M1c,-0.05348466856952351,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M1c.bias
+b,signal model coverage,M1c,0.00014814814814814815,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M1c.coverage
+b,fitter SNR 20 bias,M2,-0.08098379208087719,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M2.bias
+b,fitter SNR 20 mean width,M2,0.07792926772889475,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M2.mean_width
+b,fitter SNR 20 coverage,M2,0.05481481481481481,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M2.coverage
+b,signal model bias,M2,-0.05372176770672026,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M2.bias
+b,signal model coverage,M2,0.00018518518518518518,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M2.coverage
+b,fitter SNR 20 bias,M3_te0,0.0016648433532774826,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M3_te0.bias
+b,fitter SNR 20 mean width,M3_te0,0.5559122256698245,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M3_te0.mean_width
+b,fitter SNR 20 coverage,M3_te0,0.9596296296296296,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M3_te0.coverage
+b,signal model bias,M3_te0,-0.001608709442710284,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M3_te0.bias
+b,signal model coverage,M3_te0,0.9477777777777778,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M3_te0.coverage
+b,fitter SNR 20 bias,M5a,-0.027192879106378763,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5a.bias
+b,fitter SNR 20 mean width,M5a,0.07788795715410718,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5a.mean_width
+b,fitter SNR 20 coverage,M5a,0.6607407407407407,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5a.coverage
+b,signal model bias,M5a,6.91452677781252e-05,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M5a.bias
+b,signal model coverage,M5a,0.9484444444444444,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M5a.coverage
+b,fitter SNR 20 bias,M5b,-0.02880171468370384,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5b.bias
+b,fitter SNR 20 mean width,M5b,0.1131326616671027,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5b.mean_width
+b,fitter SNR 20 coverage,M5b,0.8162962962962963,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,metrics.M5b.coverage
+b,signal model bias,M5b,9.596642562942093e-05,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M5b.bias
+b,signal model coverage,M5b,0.9509629629629629,<repo>/decomp/results/design_sim/cells/cell_132.json,metrics.M5b.coverage
+c,fitter SNR 10 bias,10,-0.02126116277599678,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X10.bias
+c,fitter SNR 10 mean width,10,1.5005685470080237,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X10.mean_width
+c,fitter SNR 10 bias,20,-0.023399338671514093,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X20.bias
+c,fitter SNR 10 mean width,20,0.8186822903877038,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X20.mean_width
+c,fitter SNR 10 bias,30,-0.030806457556020437,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X30.bias
+c,fitter SNR 10 mean width,30,0.5944879396835571,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X30.mean_width
+c,fitter SNR 10 bias,40,-0.03274530030573028,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X40.bias
+c,fitter SNR 10 mean width,40,0.48261693057333843,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X40.mean_width
+c,fitter SNR 10 bias,60,-0.043071322093355374,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X60.bias
+c,fitter SNR 10 mean width,60,0.3729131667319934,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te70.json,metrics.X60.mean_width
+c,fitter SNR 20 bias,10,0.007871536262211454,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X10.bias
+c,fitter SNR 20 mean width,10,0.7243616462832599,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X10.mean_width
+c,fitter SNR 20 bias,20,0.0011459388681582165,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X20.bias
+c,fitter SNR 20 mean width,20,0.39852346851052545,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X20.mean_width
+c,fitter SNR 20 bias,30,-9.3005477567666e-05,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X30.bias
+c,fitter SNR 20 mean width,30,0.291057264705533,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X30.mean_width
+c,fitter SNR 20 bias,40,-0.0008199583285847904,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X40.bias
+c,fitter SNR 20 mean width,40,0.23822412128230075,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X40.mean_width
+c,fitter SNR 20 bias,60,-0.005519363549312746,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X60.bias
+c,fitter SNR 20 mean width,60,0.18709045014952197,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr20_te70.json,metrics.X60.mean_width
+c,fitter SNR 40 bias,10,0.001649739834397592,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X10.bias
+c,fitter SNR 40 mean width,10,0.3506687741940392,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X10.mean_width
+c,fitter SNR 40 bias,20,0.001135221694314549,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X20.bias
+c,fitter SNR 40 mean width,20,0.1949733814693984,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X20.mean_width
+c,fitter SNR 40 bias,30,0.0011106665578127976,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X30.bias
+c,fitter SNR 40 mean width,30,0.14434031083446153,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X30.mean_width
+c,fitter SNR 40 bias,40,0.000882175685115318,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X40.bias
+c,fitter SNR 40 mean width,40,0.1198443223754367,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X40.mean_width
+c,fitter SNR 40 bias,60,-0.00038423945029781426,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X60.bias
+c,fitter SNR 40 mean width,60,0.09692760664873186,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te70.json,metrics.X60.mean_width

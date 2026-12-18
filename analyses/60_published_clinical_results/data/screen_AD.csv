@@ -1,0 +1,37 @@
+pmid,first_author_year,short_title,decision,reason,access
+28578156,Slattery 2017,ApoE regional WM axonal density loss YOAD,included,"Table 2 raw NDI means (4 skeleton quadrants); TE 92 ms; patients > controls in all quadrants",full text
+34859218,Veale 2021,Superficial WM loss and dispersion in AD,excluded,"no printed means (average marginal effects and figures only); same cohort as Slattery 2017 (TE 92 ms)",full text
+34852276,Parker 2021,Tissue-weighted means NODDI YOAD,excluded,"no printed means (effect sizes in figures); same cohort as Slattery 2017; ADNI3 controls TE 71 ms",full text
+42601937,Guo 2026,WM DLB and AD DTI/NODDI TBSS,excluded,"no printed NDI means in main text (values in Supplementary Tables S1-S3 not read); TE 72 ms; 3 T Prisma; DLB 26 AD 36 NC 37",full text
+40683919,Lv 2025,Advanced diffusion models WM AD (DSI),excluded,"no printed NDI/ICVF means (maps, correlations, ROC only); DSI-derived NODDI; TE 108 ms",full text
+40106095,Ricchi 2025,Cingulum bundle subdivisions ADNI,excluded,"no printed means (boxplots; Bingham-NODDI in Dmipy); TE not stated in main text (supplement)",full text
+38570511,Mak 2024,Amyloid/tau and WM neurite alterations in DLB,excluded,"no printed means (conditional logistic; forest plots in supplement); DLB; TE 71 ms; tissue-weighted NDI",full text
+34313731,Gozdas 2021,Neurite imaging healthy aging and aMCI,candidate,"full text not accessible (PMC tool returned empty text; web fetch blocked)",not accessible
+31175374,Fu 2020,WM NODDI in MCI and AD (TBSS),candidate,"full text not accessible (no PMC); abstract has no means",abstract only
+36449040,Fu 2023,aMCI NODDI plus machine learning,candidate,"full text not accessible (no PMC); abstract has no means",abstract only
+42551762,Lin 2026,SCD TBSS and GBSS NODDI,candidate,"subjective cognitive decline (not AD/MCI); no PMC; abstract has no means",abstract only
+22484410,Zhang 2012,NODDI method,excluded,"methods paper, healthy",abstract only
+38811690,Le Grand 2024,Imaging genomics NODDI cSVD,excluded,"no patients (GWAS)",abstract only
+39437659,Antoniades 2024,Brain-age heterogeneity,excluded,"no patient-control WM NDI means; cognitively normal groups",abstract only
+40501140,Pillai 2025,Temporal cortical NODDI memory,excluded,"cortical (grey matter) only",abstract only
+33984184,Vogt 2022,Amyloid tau cortical microstructure,excluded,"cortical only; cognitively unimpaired",abstract only
+36854050,Zhang 2023,Parkinson MCI WM NODDI,excluded,"Parkinson disease (not AD tag)",abstract only
+41140810,You 2025,APOE e4 lifestyle UK Biobank,excluded,"no patient group (dementia-free population)",abstract only
+26505297,Colgan 2016,NODDI tau mouse,excluded,"animal",abstract only
+31472250,Colon-Perez 2019,NODDI IL-6 mouse,excluded,"animal",abstract only
+32381477,Nazeri 2020,Grey matter microstructure psychiatric,excluded,"review",abstract only
+37752311,Zhong 2023,Meta-analysis NODDI MCI/AD,excluded,"review/meta-analysis (used only to locate studies; study list not seen)",abstract only
+30779402,Xiong 2019,NODDI type 2 diabetes with MCI,excluded,"diabetes-related MCI, not AD tag",abstract only
+38292016,Burzynska 2024,Axonal content healthy adults,excluded,"no patients",abstract only
+37377978,Nair 2023,Asthma brain diffusion,excluded,"asthma vs controls, not AD",abstract only
+36908893,Motovylyak 2022,Age WM NODDI at-risk older adults,excluded,"no patient group",abstract only
+32736120,Mole 2020,APOE obesity WM myelin,excluded,"cognitively healthy adults",abstract only
+43011223,Duran 2026,Diffusion MRI cognitive migration,excluded,"NODDI free water only; no AD group means",abstract only
+41852521,Yuan 2026,NIH Toolbox correlates healthy aging,excluded,"healthy volunteers",abstract only
+42583949,Takahashi 2026,Facial emotion recognition AD UF,excluded,"NODDI only in grey matter regions (insula amygdala temporal lobe); no WM NDI",abstract only
+,Xu 2025,Plasma biomarkers WM NODDI multicenter (Alzheimers Dement abstract),candidate,"conference abstract found by Consensus; no PMID; TBSS; no means",abstract only
+,Kim 2025,WM perfusion and microstructure NC vs MCI (J Alzheimers Dis),candidate,"NAWM ICVF lower in MCI (voxel-wise); no PMID obtained; not opened",abstract only
+,Pisano 2025,FTD characterization NODDI (Brain Commun),candidate,"FTD secondary list; voxel-wise TBSS; not opened",abstract only
+,Bocchetta 2023,WM changes sporadic and genetic FTD NODDI (Alzheimers Dement abstract),candidate,"FTD secondary; W-scores; not opened",abstract only
+,Tian 2026,Advanced dMRI tract signatures AD DLB FTD (NeuroImage),excluded,"review (54 studies); reference list not seen",abstract only
+,Liu 2025,Brain microstructure cognition LASI-DAD (Alzheimers Dement abstract),excluded,"superficial WM, regression with MCI; no group means; abstract only",abstract only

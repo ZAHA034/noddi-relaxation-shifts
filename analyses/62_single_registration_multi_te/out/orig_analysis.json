@@ -1,0 +1,1080 @@
+{
+ "linearity": {
+  "x": {
+   "share": 0.8148148148148148,
+   "n_linear": 66,
+   "n": 81,
+   "by_subject": {
+    "sub-01": {
+     "share": 0.8148148148148148,
+     "n": 27,
+     "s_rt": 0.05559284075405634,
+     "n_diffs": 54,
+     "n_linear": 22
+    },
+    "sub-02": {
+     "share": 0.8518518518518519,
+     "n": 27,
+     "s_rt": 0.052945786059815945,
+     "n_diffs": 54,
+     "n_linear": 23
+    },
+    "sub-03": {
+     "share": 0.7777777777777778,
+     "n": 27,
+     "s_rt": 0.06397195483460001,
+     "n_diffs": 54,
+     "n_linear": 21
+    }
+   },
+   "flags": {
+    "sub-01": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": false,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": false,
+     "Corticospinal tract": false,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": true,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": false,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": false,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    },
+    "sub-02": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": false,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": false,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": false,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": false,
+     "Uncinate fasciculus": true
+    },
+    "sub-03": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": false,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": false,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": false,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": false,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": false,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": false,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    }
+   }
+  },
+  "y": {
+   "share": 0.9012345679012346,
+   "n_linear": 73,
+   "n": 81,
+   "by_subject": {
+    "sub-01": {
+     "share": 0.9629629629629629,
+     "n": 27,
+     "s_rt": 0.0795525831443881,
+     "n_diffs": 54,
+     "n_linear": 26
+    },
+    "sub-02": {
+     "share": 0.8888888888888888,
+     "n": 27,
+     "s_rt": 0.07001454654966413,
+     "n_diffs": 54,
+     "n_linear": 24
+    },
+    "sub-03": {
+     "share": 0.8518518518518519,
+     "n": 27,
+     "s_rt": 0.0827386065010543,
+     "n_diffs": 54,
+     "n_linear": 23
+    }
+   },
+   "flags": {
+    "sub-01": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": true,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": false,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    },
+    "sub-02": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": false,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": false,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": true,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": true,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": false,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    },
+    "sub-03": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": false,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": true,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": true,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": false,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": false,
+     "Uncinate fasciculus": false
+    }
+   }
+  },
+  "odi": {
+   "share": 0.9506172839506173,
+   "n_linear": 77,
+   "n": 81,
+   "by_subject": {
+    "sub-01": {
+     "share": 0.8888888888888888,
+     "n": 27,
+     "s_rt": 0.00495788182279961,
+     "n_diffs": 54,
+     "n_linear": 24
+    },
+    "sub-02": {
+     "share": 1.0,
+     "n": 27,
+     "s_rt": 0.005822484787711811,
+     "n_diffs": 54,
+     "n_linear": 27
+    },
+    "sub-03": {
+     "share": 0.9629629629629629,
+     "n": 27,
+     "s_rt": 0.010584560742231238,
+     "n_diffs": 54,
+     "n_linear": 26
+    }
+   },
+   "flags": {
+    "sub-01": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": false,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": false,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": false,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    },
+    "sub-02": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": true,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": true,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    },
+    "sub-03": {
+     "Anterior corona radiata": true,
+     "Anterior limb of internal capsule": true,
+     "Body of corpus callosum": true,
+     "Cerebral peduncle": true,
+     "Cingulum (cingulate gyrus)": true,
+     "Cingulum (hippocampus)": true,
+     "Corticospinal tract": true,
+     "External capsule": true,
+     "Fornix (column and body of fornix)": false,
+     "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": true,
+     "Genu of corpus callosum": true,
+     "Inferior cerebellar peduncle": true,
+     "Medial lemniscus": true,
+     "Middle cerebellar peduncle": true,
+     "Pontine crossing tract (a part of MCP)": true,
+     "Posterior corona radiata": true,
+     "Posterior limb of internal capsule": true,
+     "Posterior thalamic radiation (include optic radiation)": true,
+     "Retrolenticular part of internal capsule": true,
+     "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": true,
+     "Splenium of corpus callosum": true,
+     "Superior cerebellar peduncle": true,
+     "Superior corona radiata": true,
+     "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": true,
+     "Superior longitudinal fasciculus": true,
+     "Tapetum": true,
+     "Uncinate fasciculus": true
+    }
+   }
+  }
+ },
+ "judge_wong_overall": {
+  "x": {
+   "linear_ratio": 0.8148148148148148,
+   "n": 81,
+   "verdict": "명제와 맞음"
+  },
+  "y": {
+   "linear_ratio": 0.9012345679012346,
+   "n": 81,
+   "verdict": "명제와 맞음"
+  }
+ },
+ "odi_range": {
+  "sub-01": {
+   "te_range_median": 0.021735507437879095,
+   "repeat_abs_diff_median": 0.002444275317241465
+  },
+  "sub-02": {
+   "te_range_median": 0.017623231729762767,
+   "repeat_abs_diff_median": 0.002890307689230036
+  },
+  "sub-03": {
+   "te_range_median": 0.02853644718967807,
+   "repeat_abs_diff_median": 0.0033305261537703024
+  }
+ },
+ "pairs": {
+  "TE62-TE72": {
+   "raw_ndi": 0.9629629629629629,
+   "x": 0.9753086419753086,
+   "raw_fiso": 0.9012345679012346,
+   "logit_fiso": 0.8888888888888888,
+   "y": 0.9012345679012346,
+   "odi": 0.9629629629629629,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE62-TE82": {
+   "raw_ndi": 0.9259259259259259,
+   "x": 0.9382716049382716,
+   "raw_fiso": 0.8395061728395061,
+   "logit_fiso": 0.7777777777777778,
+   "y": 0.8024691358024691,
+   "odi": 0.9629629629629629,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.024691358024691357,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE62-TE92": {
+   "raw_ndi": 0.8765432098765432,
+   "x": 0.8641975308641975,
+   "raw_fiso": 0.8518518518518519,
+   "logit_fiso": 0.7530864197530864,
+   "y": 0.7654320987654321,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.012345679012345678,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.07407407407407407,
+    "n": 81
+   }
+  },
+  "TE62-TE102": {
+   "raw_ndi": 0.8271604938271605,
+   "x": 0.8395061728395061,
+   "raw_fiso": 0.8148148148148148,
+   "logit_fiso": 0.7283950617283951,
+   "y": 0.7160493827160493,
+   "odi": 0.9506172839506173,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.012345679012345678,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE62-TE112": {
+   "raw_ndi": 0.8024691358024691,
+   "x": 0.8024691358024691,
+   "raw_fiso": 0.8518518518518519,
+   "logit_fiso": 0.691358024691358,
+   "y": 0.691358024691358,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.0,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE62-TE122": {
+   "raw_ndi": 0.7283950617283951,
+   "x": 0.6419753086419753,
+   "raw_fiso": 0.8024691358024691,
+   "logit_fiso": 0.6172839506172839,
+   "y": 0.6172839506172839,
+   "odi": 0.7901234567901234,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.08641975308641975,
+    "lo": -0.1111111111111111,
+    "hi": -0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE62-TE132": {
+   "raw_ndi": 0.6296296296296297,
+   "x": 0.5432098765432098,
+   "raw_fiso": 0.691358024691358,
+   "logit_fiso": 0.5061728395061729,
+   "y": 0.5308641975308642,
+   "odi": 0.7901234567901234,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.08641975308641975,
+    "lo": -0.14814814814814814,
+    "hi": -0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.024691358024691357,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE72-TE82": {
+   "raw_ndi": 0.9876543209876543,
+   "x": 0.9876543209876543,
+   "raw_fiso": 0.9135802469135802,
+   "logit_fiso": 0.8641975308641975,
+   "y": 0.8641975308641975,
+   "odi": 0.9753086419753086,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE72-TE92": {
+   "raw_ndi": 0.9382716049382716,
+   "x": 0.9259259259259259,
+   "raw_fiso": 0.9135802469135802,
+   "logit_fiso": 0.8641975308641975,
+   "y": 0.8271604938271605,
+   "odi": 0.9382716049382716,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.037037037037037035,
+    "lo": -0.037037037037037035,
+    "hi": -0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE72-TE102": {
+   "raw_ndi": 0.9135802469135802,
+   "x": 0.9259259259259259,
+   "raw_fiso": 0.9012345679012346,
+   "logit_fiso": 0.8271604938271605,
+   "y": 0.8024691358024691,
+   "odi": 0.9259259259259259,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.024691358024691357,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE72-TE112": {
+   "raw_ndi": 0.8271604938271605,
+   "x": 0.8024691358024691,
+   "raw_fiso": 0.8518518518518519,
+   "logit_fiso": 0.7654320987654321,
+   "y": 0.6790123456790124,
+   "odi": 0.9382716049382716,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.024691358024691357,
+    "lo": -0.07407407407407407,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.08641975308641975,
+    "lo": -0.1111111111111111,
+    "hi": -0.07407407407407407,
+    "n": 81
+   }
+  },
+  "TE72-TE122": {
+   "raw_ndi": 0.8148148148148148,
+   "x": 0.691358024691358,
+   "raw_fiso": 0.7654320987654321,
+   "logit_fiso": 0.6790123456790124,
+   "y": 0.6419753086419753,
+   "odi": 0.8765432098765432,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.12345679012345678,
+    "lo": -0.2222222222222222,
+    "hi": -0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.037037037037037035,
+    "lo": -0.07407407407407407,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE72-TE132": {
+   "raw_ndi": 0.6419753086419753,
+   "x": 0.5679012345679012,
+   "raw_fiso": 0.654320987654321,
+   "logit_fiso": 0.5679012345679012,
+   "y": 0.5679012345679012,
+   "odi": 0.8395061728395061,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.07407407407407407,
+    "lo": -0.18518518518518517,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE82-TE92": {
+   "raw_ndi": 0.9629629629629629,
+   "x": 0.9629629629629629,
+   "raw_fiso": 0.9382716049382716,
+   "logit_fiso": 0.9135802469135802,
+   "y": 0.9135802469135802,
+   "odi": 0.9382716049382716,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE82-TE102": {
+   "raw_ndi": 0.9876543209876543,
+   "x": 1.0,
+   "raw_fiso": 0.9135802469135802,
+   "logit_fiso": 0.8148148148148148,
+   "y": 0.8148148148148148,
+   "odi": 0.9259259259259259,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE82-TE112": {
+   "raw_ndi": 0.8888888888888888,
+   "x": 0.8888888888888888,
+   "raw_fiso": 0.8271604938271605,
+   "logit_fiso": 0.7407407407407407,
+   "y": 0.7530864197530864,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.0,
+    "lo": -0.07407407407407407,
+    "hi": 0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.07407407407407407,
+    "n": 81
+   }
+  },
+  "TE82-TE122": {
+   "raw_ndi": 0.8395061728395061,
+   "x": 0.7901234567901234,
+   "raw_fiso": 0.7777777777777778,
+   "logit_fiso": 0.6172839506172839,
+   "y": 0.6049382716049383,
+   "odi": 0.8641975308641975,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.04938271604938271,
+    "lo": -0.1111111111111111,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.012345679012345678,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE82-TE132": {
+   "raw_ndi": 0.6790123456790124,
+   "x": 0.6049382716049383,
+   "raw_fiso": 0.654320987654321,
+   "logit_fiso": 0.5432098765432098,
+   "y": 0.49382716049382713,
+   "odi": 0.8271604938271605,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.07407407407407407,
+    "lo": -0.18518518518518517,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.04938271604938271,
+    "lo": -0.07407407407407407,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE92-TE102": {
+   "raw_ndi": 0.9135802469135802,
+   "x": 0.9506172839506173,
+   "raw_fiso": 0.9012345679012346,
+   "logit_fiso": 0.8765432098765432,
+   "y": 0.8888888888888888,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.037037037037037035,
+    "lo": 0.0,
+    "hi": 0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE92-TE112": {
+   "raw_ndi": 0.9135802469135802,
+   "x": 0.9012345679012346,
+   "raw_fiso": 0.8765432098765432,
+   "logit_fiso": 0.8395061728395061,
+   "y": 0.8271604938271605,
+   "odi": 0.9629629629629629,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE92-TE122": {
+   "raw_ndi": 0.8765432098765432,
+   "x": 0.8271604938271605,
+   "raw_fiso": 0.7530864197530864,
+   "logit_fiso": 0.691358024691358,
+   "y": 0.654320987654321,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.04938271604938271,
+    "lo": -0.14814814814814814,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.037037037037037035,
+    "lo": -0.037037037037037035,
+    "hi": -0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE92-TE132": {
+   "raw_ndi": 0.7037037037037037,
+   "x": 0.6419753086419753,
+   "raw_fiso": 0.7283950617283951,
+   "logit_fiso": 0.6296296296296297,
+   "y": 0.654320987654321,
+   "odi": 0.9012345679012346,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.06172839506172839,
+    "lo": -0.1111111111111111,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.024691358024691357,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE102-TE112": {
+   "raw_ndi": 0.9135802469135802,
+   "x": 0.8888888888888888,
+   "raw_fiso": 0.9012345679012346,
+   "logit_fiso": 0.9135802469135802,
+   "y": 0.9012345679012346,
+   "odi": 0.9382716049382716,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.024691358024691357,
+    "lo": -0.037037037037037035,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.0,
+    "n": 81
+   }
+  },
+  "TE102-TE122": {
+   "raw_ndi": 0.9012345679012346,
+   "x": 0.8641975308641975,
+   "raw_fiso": 0.8395061728395061,
+   "logit_fiso": 0.7901234567901234,
+   "y": 0.8395061728395061,
+   "odi": 0.8641975308641975,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.037037037037037035,
+    "lo": -0.07407407407407407,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.04938271604938271,
+    "lo": 0.037037037037037035,
+    "hi": 0.07407407407407407,
+    "n": 81
+   }
+  },
+  "TE102-TE132": {
+   "raw_ndi": 0.7654320987654321,
+   "x": 0.7160493827160493,
+   "raw_fiso": 0.7530864197530864,
+   "logit_fiso": 0.7160493827160493,
+   "y": 0.7037037037037037,
+   "odi": 0.8518518518518519,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.04938271604938271,
+    "lo": -0.1111111111111111,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.012345679012345678,
+    "lo": -0.07407407407407407,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE112-TE122": {
+   "raw_ndi": 0.9259259259259259,
+   "x": 0.9382716049382716,
+   "raw_fiso": 0.9012345679012346,
+   "logit_fiso": 0.9135802469135802,
+   "y": 0.9259259259259259,
+   "odi": 0.9012345679012346,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.012345679012345678,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE112-TE132": {
+   "raw_ndi": 0.8271604938271605,
+   "x": 0.8395061728395061,
+   "raw_fiso": 0.8271604938271605,
+   "logit_fiso": 0.8148148148148148,
+   "y": 0.8395061728395061,
+   "odi": 0.9135802469135802,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": 0.012345679012345678,
+    "lo": -0.037037037037037035,
+    "hi": 0.07407407407407407,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": 0.024691358024691357,
+    "lo": 0.0,
+    "hi": 0.037037037037037035,
+    "n": 81
+   }
+  },
+  "TE122-TE132": {
+   "raw_ndi": 0.8518518518518519,
+   "x": 0.8024691358024691,
+   "raw_fiso": 0.9135802469135802,
+   "logit_fiso": 0.9135802469135802,
+   "y": 0.8888888888888888,
+   "odi": 0.8765432098765432,
+   "n_units": 81,
+   "x-raw_ndi": {
+    "diff": -0.04938271604938271,
+    "lo": -0.07407407407407407,
+    "hi": 0.0,
+    "n": 81
+   },
+   "y-logit_fiso": {
+    "diff": -0.024691358024691357,
+    "lo": -0.037037037037037035,
+    "hi": 0.0,
+    "n": 81
+   }
+  }
+ },
+ "s_rt_corrected": {
+  "raw_ndi": {
+   "sub-01": {
+    "s": 0.01073180524754316,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.009269246608828987,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.014471508271021106,
+    "df": 52
+   }
+  },
+  "x": {
+   "sub-01": {
+    "s": 0.055550604853483794,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.05378030078991688,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.06365401888060387,
+    "df": 52
+   }
+  },
+  "raw_fiso": {
+   "sub-01": {
+    "s": 0.00982797430574821,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.00929176282689319,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.010349456227865378,
+    "df": 52
+   }
+  },
+  "logit_fiso": {
+   "sub-01": {
+    "s": 0.07992479668761235,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.0739346979143354,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.0858137095488892,
+    "df": 52
+   }
+  },
+  "y": {
+   "sub-01": {
+    "s": 0.07764209023954588,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.06732904414390056,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.08292248876778582,
+    "df": 52
+   }
+  },
+  "odi": {
+   "sub-01": {
+    "s": 0.005043412790048596,
+    "df": 52
+   },
+   "sub-02": {
+    "s": 0.005884085411545804,
+    "df": 52
+   },
+   "sub-03": {
+    "s": 0.010600495914930968,
+    "df": 52
+   }
+  }
+ },
+ "scale_models_62_132": {
+  "sub-01": {
+   "a": 0.13124733215851334,
+   "c": 0.6017084828617131,
+   "ss_raw": 0.030036709978846415,
+   "ss_logit": 0.0402087517491489,
+   "n": 27
+  },
+  "sub-02": {
+   "a": 0.11359557805137198,
+   "c": 0.532159305680644,
+   "ss_raw": 0.02832290776148013,
+   "ss_logit": 0.03407820868247861,
+   "n": 27
+  },
+  "sub-03": {
+   "a": 0.11054413139863167,
+   "c": 0.5015980952452456,
+   "ss_raw": 0.046194685435968656,
+   "ss_logit": 0.057298431935189784,
+   "n": 27
+  }
+ }
+}

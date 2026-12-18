@@ -1,0 +1,71 @@
+{
+ "gate": {
+  "closed_below_10": true,
+  "still_closed_at_11": true,
+  "opened_at_12_5": true,
+  "waited_s": 4.001263618469238,
+  "summary": {
+   "disk_waits": [
+    {
+     "start_utc": "2026-12-11T11:06:43+00:00",
+     "end_utc": "2026-12-11T11:06:47+00:00",
+     "closed_s": 4.0,
+     "free_gb_start": 9.5,
+     "free_gb_end": 12.5
+    }
+   ],
+   "disk_wait_total_s": 4.0,
+   "gate_closed_now": false,
+   "n_waiter_events": 1
+  },
+  "tripped": false,
+  "pass_": true
+ },
+ "no_wait_when_free": {
+  "waited_s": 0.0,
+  "pass_": true
+ },
+ "floor": {
+  "tripped": true,
+  "reason": "disk floor",
+  "pass_": true
+ },
+ "wait_limit": {
+  "tripped": true,
+  "reason": "disk wait limit",
+  "after_s": 3.0,
+  "waiter": "aborted",
+  "pass_": true
+ },
+ "footprint": {
+  "keys": [
+   "base_vals",
+   "bvals",
+   "bvecs",
+   "idx",
+   "pred_names",
+   "pred_vals",
+   "roi_flat",
+   "roi_labels",
+   "shape",
+   "u_stored"
+  ],
+  "small_fields_equal": true,
+  "y_full_deleted": true,
+  "pass_": true
+ },
+ "disk_log_events": [
+  "gate_close",
+  "wait_start",
+  "gate_open",
+  "wait_end",
+  "gate_close",
+  "stop",
+  "gate_close",
+  "wait_start",
+  "stop",
+  "wait_abort",
+  "footprint"
+ ],
+ "all_pass": true
+}

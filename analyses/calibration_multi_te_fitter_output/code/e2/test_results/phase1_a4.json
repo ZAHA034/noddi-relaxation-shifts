@@ -1,0 +1,28 @@
+{
+ "clip": {
+  "by_odi": {
+   "0.5": {
+    "unclipped_finite": true,
+    "clipped_finite": true,
+    "clipped_equals_unclipped": true
+   },
+   "0.99": {
+    "unclipped_finite": true,
+    "clipped_finite": true,
+    "clipped_equals_unclipped": true
+   },
+   "0.9995": {
+    "unclipped_finite": false,
+    "clipped_finite": true,
+    "clipped_equals_unclipped": false
+   }
+  },
+  "pass_": true
+ },
+ "dead_worker": {
+  "outcome": "StopRun: worker died (task 1: job_test_die ): watcher tripped during test dead worker",
+  "seconds": 28.1,
+  "pass_": true
+ },
+ "all_pass": true
+}

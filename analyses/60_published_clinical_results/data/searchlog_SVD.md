@@ -1,0 +1,16 @@
+# Search log, TAG=SVD (date 2026-11-28; `date -I` = 2026-11-28)
+| # | query | tool | hits |
+|---|---|---|---|
+| 1 | (NODDI[Title/Abstract] OR "neurite orientation dispersion and density imaging"[Title/Abstract]) AND ("small vessel disease"[Title/Abstract] OR "white matter hyperintensit*"[Title/Abstract] OR leukoaraiosis[Title/Abstract] OR CADASIL[Title/Abstract] OR "vascular cognitive impairment"[Title/Abstract] OR "vascular dementia"[Title/Abstract]) | PubMed search_articles | 27 |
+| 2 | (ICVF[Title/Abstract] OR "intracellular volume fraction"[Title/Abstract]) AND ("small vessel disease"[Title/Abstract] OR "white matter hyperintensit*"[Title/Abstract] OR leukoaraiosis[Title/Abstract] OR CADASIL[Title/Abstract] OR "vascular cognitive impairment"[Title/Abstract]) | PubMed search_articles | 9 (2 overlap with #1) |
+| 3 | (NODDI OR "neurite orientation dispersion and density imaging") AND (lacunar OR "cerebral amyloid angiopathy" OR "white matter lesions" OR "vascular dementia" OR "subcortical ischemic") | PubMed search_articles | 15 (12 new, all MS/other/protocol/animal after metadata) |
+| 4 | (NODDI[Title/Abstract]) AND (hypertension[Title/Abstract] OR "cerebrovascular"[Title/Abstract] OR "normal-appearing white matter"[Title/Abstract]) | PubMed search_articles | 33 (PMIDs only; titles NOT fetched except those overlapping other queries; ~25 PMIDs unscreened, mostly MS/other NAWM studies expected) |
+| 5 | NODDI perivascular space small vessel disease white matter microstructure | PubMed search_articles | 0 |
+| 6 | neurite density cerebral small vessel disease patients healthy controls multi-shell diffusion normal-appearing white matter | PubMed search_articles | 0 |
+| 7 | NODDI neurite density white matter hyperintensities versus normal-appearing white matter small vessel disease | Consensus search | 3 (Bussy2026; Le Grand2024; Wang2025 IVIM, not NODDI, excluded) |
+| 8 | CADASIL NODDI intracellular volume fraction white matter patients versus controls | Consensus search | 3 (mouse CADASIL preprint, 7T WMH relaxometry, PSMD; none NODDI human) |
+| 9 | vascular cognitive impairment leukoaraiosis multi-shell diffusion NODDI ICVF normal-appearing white matter | Consensus search | 3 (STRIVE-2 review; Kim2025 MCI NAWM ICVF, AD tag, not screened further; Raghavan2022 cohort, no patient-control means) |
+| 10 | NODDI neurite density index normal-appearing white matter small vessel disease patients compared with healthy controls | Consensus search | 3 (MS meta-analysis; dyslipidaemia NODDI; Bussy2026) |
+
+Other: WebFetch of publisher page for Bussy2026 (academic.oup.com): abstract only, paywall. get_full_text_article (PMC): PMC11056146 (Jochems), PMC11353603 (Dobrynina2024), PMC13565003 (Kremneva2026). No PMCID for 42249443 or 37994894. Reference lookup tool not used. Not snowballed from reviews (no SVD NODDI review found in abstracts). Consensus-only records not in PubMed list: Barriere 2023 (mouse, preprint), De Guio 2017 (relaxometry, no NODDI), Hsu 2025 (PSMD), Wang 2025 (IVIM), Kim 2025 (MCI NAWM ICVF; AD tag), Mahemuti 2025 (dyslipidaemia), Duering 2023 STRIVE-2 (review): none extracted.
+Unique PMIDs screened with titles: 46 (see screen_SVD.csv). Totals: full-text papers read 3; included 1 paper (9 rows); excluded no printed means 2; candidate 1.

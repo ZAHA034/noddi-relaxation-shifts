@@ -1,0 +1,667 @@
+id,source_file,source_sha256,source_field,raw_value
+N-011,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Wongkornchaovalit.overall.x.n,81
+N-016,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_sign.agree,2
+N-017,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_sign.n_pairs,8
+N-018,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.odi_b.n_retest_level,2
+N-019,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.odi_b.n_pairs,19
+N-021,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,expr:{json:V4.summary.NDI.with_data}+{json:V4.summary.FISO.with_data}+{json:V4.summary.ODI.with_data},24
+N-031,,,lit:gong2020mte|§4.3|전문,68
+N-032,,,lit:gong2020mte|§4.3|전문,132
+N-033,,,lit:gong2020mte|§4.3|전문,0.60
+N-034,,,lit:gong2020mte|§4.3|전문,0.71
+N-035,,,lit:gong2020mte|§4.3|전문,0.07
+N-036,,,lit:gong2020mte|§4.3|전문,0.13
+N-037,,,lit:gong2020mte|§4.3|전문,2
+N-040,,,none:경로식으로 셀 필드 없음 — 입력 키 넷(v4_c3 · onh_pairs = ON-Harmony · tong_judge · wong_judge)이 쓰는 자료가 셋,3
+N-043,,,lit:gong2020mte|§4.3 · Fig. 4 (T2_en 51 ± 17 · 53 ± 17 ms 의 평균)|전문,52
+N-046,,,lit:gong2020mte|p.3 시뮬레이션 «T2iso = 1000 ms» · p.4 적합 설정 «T2iso = 1000 ms»|전문,1000
+N-063,ledger/sources/fig_theory_v3.py/762bc991cf25,,md:78:te_ms = 30.0,30.0
+N-064,ledger/sources/a_values.json/c0921d4e615c,c0921d4e615c0006d7f8eab10ff53100e83a0007e48550a2a2fc9d81601dd32b,json:shift_30ms_mean[0],0.21328671328671367
+N-065,ledger/sources/a_values.json/c0921d4e615c,c0921d4e615c0006d7f8eab10ff53100e83a0007e48550a2a2fc9d81601dd32b,json:shift_30ms_mean[1],0.33363636363636373
+N-079,decomp/manuscript/recompute/tr_fiso.json,0dbd39f75d0649d0fc7285272dad6f9dc61e81e95c94a9966c741fb42a5eb3fa,expr:{json:TR[0]}/1000,3.6
+N-080,decomp/manuscript/recompute/tr_fiso.json,0dbd39f75d0649d0fc7285272dad6f9dc61e81e95c94a9966c741fb42a5eb3fa,expr:{json:TR[1]}/1000,9.8
+N-081,decomp/manuscript/recompute/tr_fiso.json,0dbd39f75d0649d0fc7285272dad6f9dc61e81e95c94a9966c741fb42a5eb3fa,json:all.dlogit[0],0.40357462523583837
+N-082,decomp/manuscript/recompute/tr_fiso.json,0dbd39f75d0649d0fc7285272dad6f9dc61e81e95c94a9966c741fb42a5eb3fa,json:all.dlogit[1],0.4501232011577434
+N-093,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:50:nu_app(0.46, te, 82.0, 52.0)",0.46
+N-094,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:47:np.linspace(2, 3, 21)",2|3
+N-097,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:47:np.linspace(80, 110, 31)",80
+N-098,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:47:np.linspace(80, 110, 31)",110
+N-100,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:50:for te in (70.0, 100.0)",70.0
+N-101,ledger/sources/a_values.py/0a1b5d9e0d82,,"md:50:for te in (70.0, 100.0)",100.0
+N-116,decomp/results/stage3/cards/cards.json,594c492b9b03c07494913d4148dd7c1ccb1cb49721d6e6c153588ef06771652e,expr:{json:[0].design_differs}+{json:[1].design_differs}+{json:[2].design_differs}+{json:[3].design_differs}+{json:[4].design_differs}+{json:[5].design_differs}+{json:[6].design_differs}+{json:[7].design_differs}+{json:[8].design_differs}+{json:[9].design_differs}+{json:[10].design_differs}+{json:[11].design_differs}+{json:[12].design_differs}+{json:[13].design_differs}+{json:[14].design_differs}+{json:[15].design_differs}+{json:[16].design_differs}+{json:[17].design_differs}+{json:[18].design_differs}+{json:[19].design_differs}+{json:[20].design_differs}+{json:[21].design_differs}+{json:[22].design_differs}+{json:[23].design_differs}+{json:[24].design_differs}+{json:[25].design_differs}+{json:[26].design_differs}+{json:[27].design_differs},15
+N-117,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:563:카드 28 장,28
+N-118,ledger/sources/lockd_meta_audit.json/01fad2ed6501,,json:n_subjects,20
+N-121,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:570:장비 7 · 쌍 21,7
+N-122,decomp/results/stage3/summary.json,44a09c6823df87bc7aef57738f2993d4e265c765a7c0f5a9527cb56c5979f963,expr:(1+(1+8*{json:X10.확정.n_pairs})**0.5)/2,8
+N-131,data/remeasure/explore/rv/rv_4a_coil.json,b3500b9cc815efb5424484662938cc063e356b4bf73509a4281df537dd24dc97,json:n_files,109
+N-146,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.odi_a.n_pairs,19
+N-150,ledger/sources/external_data_access_log.json/52c2148e5267,,md:90:3 명 × 12 세션,3
+N-151,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:252:10 센터 모두 TE/TR 71 ms / 5.4 s 로 같다,10
+N-152,ledger/sources/external_data_access_log.json/52c2148e5267,,md:91:EchoTime 0.071 s,0.071
+N-153,ledger/sources/external_data_access_log.json/52c2148e5267,,md:91:RepetitionTime 5.4 s,5.4
+N-156,ledger/sources/external_data_access_log.json/52c2148e5267,,md:92:센터 c10 반복 3 회,3
+N-157,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.df_by_coord.x[0],6
+N-164,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:327:피험자 3,3
+N-165,decomp/remeasure/judge_wong.py,b3e43d17449ea77221117e956f5fc812d2d1b62edb17bb1f4e71dba2b5e45cf6,md:4:TE 8 개(62 – 132),8
+N-168,decomp/remeasure/judge_wong.py,b3e43d17449ea77221117e956f5fc812d2d1b62edb17bb1f4e71dba2b5e45cf6,"md:32:REPEATS = {""TE62R2"": ""TE62"", ""TE132R2"": ""TE132""}",62|132
+N-171,decomp/remeasure/rconfig.py,d35b0a650d1d7a18dc5079e4a1c1442b26309633302482dab06c134756845cfb,md:59:WONG_ALIGN_R_MIN = 0.90,0.90
+N-174,ledger/sources/onharmony_image_access_log.json/d6d24ff550d2,,md:43:FSL 판(fslversion) 6.0.7.23,6.0.7.23
+N-175,envs/reference/uv.lock,bb0739127d6ba65878b7788cb7519d0a83bdb9a08645fbda6b19c51b4f8ad1a5,"md:143:version = ""2.1.1""",2.1.1
+N-176,decomp/remeasure/rconfig.py,d35b0a650d1d7a18dc5079e4a1c1442b26309633302482dab06c134756845cfb,md:46:DPAR = 1.7e-3,1.7e-3
+N-177,decomp/remeasure/rconfig.py,d35b0a650d1d7a18dc5079e4a1c1442b26309633302482dab06c134756845cfb,md:47:DISO = 3.0e-3,3.0e-3
+N-179,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:409:구 등록의 27 단위(48 라벨 → 좌우 단순 평균,27
+N-180,decomp/remeasure/roi.py,7f47cafd8bc574273646cb604861fb71e6c48056d40c201e55c7cd101530e72c,md:22:N_LABELS = 48,48
+N-183,decomp/stage1/lib.py,6c72ad9ce5a2bb2dca5ff23625cf27a42b3b89493cc46fc592f1facd8d8d00c1,md:9:CLIP = 1e-4,1e-4
+N-201,,,none:수 3 은 고정 문서 §3 역할 표(386–390 행: 확인용(맹검) · 비맹검 점검 · 기술)의 행 수 — 숫자로 적힌 필드 없음 · A 가 표를 읽음,3
+N-204,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_A.n_pairs,45
+N-213,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:265:턱 0.90. ,0.90
+N-214,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_B.x.n_total,3645
+N-224,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_sign.S,-4.0
+N-225,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_sign.p,0.8571428571428571
+N-226,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_tau_L1.tau,0.22237479499833035
+N-227,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.fiso_tau_L1.p,0.2523809523809524
+N-233,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:ON-Harmony 쌍 검정.odi_a.tau,0.17806114244894067
+N-246,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:329:0.8 이,0.8
+N-247,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Wongkornchaovalit.overall.x.linear_ratio,0.8148148148148148
+N-248,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Wongkornchaovalit.overall.y.linear_ratio,0.9012345679012346
+N-250,decomp/s4/plan.py,4a8c6ec590cd1dbf28e5d5ea0ba4b2dc4377f99682dc09c81cd1bdcb5259c314,"md:20: (98.0, 98.0), (4.00, 4.38), None), ""NOT4GEP"": (""V"", (68.0, ",68.0|98.0
+N-274,decomp/SPEC_S4.md,2df865d2eb7a4b25b85ba2bd4f162d1349e89c641db55892238f619c11724cc6,"md:58:U[1.0, 1.8]",1.0|1.8
+N-290,ledger/sources/snr_range_counts.json/12363349dd92,12363349dd929b6d4e94e42511354341171986ce329cf20762d9366384d61b17,json:n_below_15,73
+N-323,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_A.n_undetermined,45
+N-324,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_B.x.ratio,0.9311385459533608
+N-325,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_B.ODI.ratio,0.9338820301783265
+N-326,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,json:Tong.main.T_B.y.ratio,0.8436213991769548
+N-509,decomp/plans/EXPLORATORY_PLAN_2026-11-01_redacted.md,,md:983:| 전체 | 109 | 0.080 | 0.67 |,0.080
+N-610,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:97:중 0.90 이상이면 «재검사 수준»,0.90
+N-615,ledger/sources/derived.json/48f3a6da28a3,,json:gong.mean_both.slope_ratio_x,1.116665901639344
+N-616,ledger/sources/derived.json/48f3a6da28a3,,json:gong.mean_both.slope_ratio_y,0.30788010899182555
+N-619,ledger/sources/REPORT.md/cd324beeb1e1,,md:55:| TR 만(Q4) | **0.92 – 0.99** |,0.92|0.99
+N-620,ledger/sources/REPORT.md/cd324beeb1e1,,md:56:| TE 만(Q1) | **0.60 – 0.78** |,0.60|0.78
+N-621,ledger/sources/REPORT.md/cd324beeb1e1,,md:57:| TE + TR + 설계(Q2) | **0.09 – 0.14** |,0.09|0.14
+N-627,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,expr:sum(1 for c in {json:V4.cells}.values() if c.get('gap_detected')),23
+N-632,decomp/s4/s4cfg.py,c31892986ed7b04b8d45353633e1be670b0d079d935ab884385791eeda76c75d,"md:30:T1C_RANGE, T1ISO = (850.0, 1100.0)",850|1100
+N-633,decomp/s4/s4cfg.py,c31892986ed7b04b8d45353633e1be670b0d079d935ab884385791eeda76c75d,"md:31:SCEN = {""i"": 1.3, ""ii"": 1 / 1.3, ""iii"": 1.0}",1/1.3|1|1.3
+N-634,decomp/stage1/config.py,acde78213382e0dd88903425045b1d25db0a84a8c67ea8e0831971a2fc40f8d7,md:56:T1_ISO = 4300.0,4300
+N-635,decomp/results/remeasure/judgements.json,c2a502b020f54697dd3fe082137cc9c5c216757b5866b4a0bc540183c63793d8,"expr:[f(v['ODI']['te_range_median']/v['ODI']['repeat_abs_diff_median'] for v in {json:Wongkornchaovalit.by_subject}.values()) for f in (min, max)]",6.097354892501951|8.89241374920446
+N-643,,,lit:lampinen2019|§3.1 «five subjects with lesions» · §4.2 · 표 4|전문(PMC6503974),5
+N-644,ledger/sources/derived.json/c251ad45edfb,,json:gong.mean_both.T2_in,82.5
+N-647,ledger/sources/a_values.json/c0921d4e615c,c0921d4e615c0006d7f8eab10ff53100e83a0007e48550a2a2fc9d81601dd32b,expr:-1*{json:ndi_drop_en_x2_3_mean[1]},0.18994564411411335
+N-648,ledger/sources/a_values.json/c0921d4e615c,c0921d4e615c0006d7f8eab10ff53100e83a0007e48550a2a2fc9d81601dd32b,expr:-1*{json:ndi_drop_en_x2_3_mean[0]},0.33812647582527044
+N-652,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:372:유의수준 0.05,0.05
+N-653,,,lit:wongkornchaovalit2025|Code availability · Methods Image preprocessing(PMC12246157)|전문,3.0.4
+N-654,,,lit:wongkornchaovalit2025|Code availability(PMC12246157)|전문,6.0.5.1
+N-828,decomp/remeasure/judge_wong.py,b3e43d17449ea77221117e956f5fc812d2d1b62edb17bb1f4e71dba2b5e45cf6,md:4:TE 8 개(62 – 132),62|132
+N-829,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:124:출 둘»,둘
+N-836,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte10.logit,-0.017227855902291478
+N-837,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte10.raw,-0.0039002778143835126
+N-838,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte20.logit,-0.034455711804582956
+N-839,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte20.raw,-0.007652299412942876
+N-840,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte30.logit,-0.051683567706874434
+N-841,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_en.dte30.raw,-0.011237295585576512
+N-842,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte10.logit,-0.0063690861214532254
+N-843,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte10.raw,-0.0014083103806710184
+N-844,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte20.logit,-0.012738172242906451
+N-845,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte20.raw,-0.00275193930531481
+N-846,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte30.logit,-0.019107258364359676
+N-847,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.diffuse_both.dte30.raw,-0.004023254739869531
+N-848,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte10.logit,-0.04945054945054947
+N-849,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte10.raw,-0.011757312085569072
+N-850,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte20.logit,-0.09890109890109894
+N-851,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte20.raw,-0.02327137168980231
+N-852,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte30.logit,-0.1483516483516484
+N-853,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.fig3.dte30.raw,-0.03450682588717646
+N-854,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte10.logit,-0.09835589247353954
+N-855,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte10.raw,-0.023761703097059717
+N-856,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte20.logit,-0.19671178494707908
+N-857,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte20.raw,-0.04724588312298106
+N-858,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte30.logit,-0.2950676774206186
+N-859,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_small.dte30.raw,-0.07041375730708549
+N-860,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte10.logit,-0.1719528243592415
+N-861,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte10.raw,-0.03774541983505114
+N-862,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte20.logit,-0.343905648718483
+N-863,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte20.raw,-0.07433615671605376
+N-864,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte30.logit,-0.5158584730777245
+N-865,ledger/sources/residual_s15.json/f5faed372661,f5faed372661a3e98c2bf7ceb93a9cecb5de40ab44733230a539d0e423e9186f,json:rows.focal_large.dte30.raw,-0.1097015019284654
+N-871,,,"lit:collorone2020|1650 쪽 결과(B = −0.021, 95% CI −0.041 to −0.002, p = 0.032) · 대조 1653 쪽 표 4 뇌 «NDI WM» 0.57 ± 0.03(N 24) 대 0.60 ± 0.03(N 16) · β −0.35 · p 0.032 · 주석 a «adjusting for age, sex and specific tissue volumes (brain)»|전문(read-directly)",0.021
+N-872,decomp/remeasure/MEASUREMENT_FIXED.md,a8a1453a0c1bfc4ce3bc5a18846da124a09d3c49d76b8481240f288c415ec0c2,md:217:단일 재검사의 95 % 폭,95
+N-883,ledger/sources/ANALYSIS_PLAN.md/ff94d2ca5c64,,md:15:0.80–1.25,0.80|1.25
+N-885,ledger/sources/rules_env_derived.json/26577922f309,26577922f309a1df74b964b2275d8fae26645d219403a01814bd75788c316cae,json:s2.n_cells,36
+N-892,ledger/sources/e4.json/fda936e2c6ff,fda936e2c6ff45a87e1999e0b930f78629ad9d3d9a7249ad880f88ee7c3698d6,json:primary.wong_62_132_x_minus_raw.diff,-0.08641975308641975
+N-897,ledger/sources/e6.json/85bef1fc81c9,85bef1fc81c90e57d338f5eb244c75910b272ef2adf73de0202b298909ccb865,json:primary.ors_x,0.9292962962962963
+N-898,ledger/sources/e6.json/85bef1fc81c9,85bef1fc81c90e57d338f5eb244c75910b272ef2adf73de0202b298909ccb865,json:primary.ors_raw,0.8742592592592594
+N-909,ledger/sources/s73_derived.json/acc154e4b3bb,acc154e4b3bb78673fa1721846ab4243fbae5ac40bf73465cc41927de5cf3ef3,json:fitter.R_x_max,0.634389028348432
+N-910,ledger/sources/s73_derived.json/acc154e4b3bb,acc154e4b3bb78673fa1721846ab4243fbae5ac40bf73465cc41927de5cf3ef3,json:fitter.R_raw_max,1.6146665111240743
+N-921,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:sentence_2_4.both.abs_min,0.010873445694532302
+N-922,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:sentence_2_4.both.abs_max,0.014896700434401833
+N-923,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:sentence_2_4.extra_only.abs_min,0.02956917622217936
+N-924,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:sentence_2_4.extra_only.abs_max,0.04080647180775587
+N-925,ledger/sources/s73_derived.json/acc154e4b3bb,acc154e4b3bb78673fa1721846ab4243fbae5ac40bf73465cc41927de5cf3ef3,"json:fitter.y_max[""Q1 (TE only)""]",5.174271011925771
+N-928,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:inputs.brandhofe_pct,9.84450923226432
+N-929,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_en.within.te70.raw,-0.02956917622217936
+N-930,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_en.within.te80.raw,-0.03346945403656287
+N-931,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_en.within.te90.raw,-0.037221475635122236
+N-932,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_en.within.te100.raw,-0.04080647180775587
+N-933,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_both.within.te70.raw,-0.010873445694532302
+N-934,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_both.within.te80.raw,-0.01228175607520332
+N-935,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_both.within.te90.raw,-0.013625384999847112
+N-936,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.diffuse_both.within.te100.raw,-0.014896700434401833
+N-937,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.fig3.within.te70.raw,-0.0857477752721304
+N-938,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.fig3.within.te80.raw,-0.09750508735769947
+N-939,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.fig3.within.te90.raw,-0.10901914696193271
+N-940,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.fig3.within.te100.raw,-0.12025460115930686
+N-941,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_small.within.te70.raw,-0.17044095049594177
+N-942,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_small.within.te80.raw,-0.19420265359300148
+N-943,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_small.within.te90.raw,-0.21768683361892283
+N-944,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_small.within.te100.raw,-0.24085470780302726
+N-945,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_large.within.te70.raw,-0.28752518612284444
+N-946,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_large.within.te80.raw,-0.3252706059578956
+N-947,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_large.within.te90.raw,-0.3618613428388982
+N-948,ledger/sources/s15_within_site.json/d8b4caaab0b3,d8b4caaab0b3c08ac78bab4fb7524c9acd62ed753aa38697ca418344f65cb23b,json:rows.focal_large.within.te100.raw,-0.39722668805130984
+N-949,ledger/sources/s2_combat_ls.json/fbcd51e8bccf,fbcd51e8bccf3ff83136e3f2ba0e188003816ef2357d56e3e41fedc331969b92,json:combat_ls.ratio_min,0.9933366896236279
+N-950,ledger/sources/s2_combat_ls.json/fbcd51e8bccf,fbcd51e8bccf3ff83136e3f2ba0e188003816ef2357d56e3e41fedc331969b92,json:combat_ls.ratio_max,1.2571503665795793
+N-951,ledger/sources/s2_combat_ls.json/fbcd51e8bccf,fbcd51e8bccf3ff83136e3f2ba0e188003816ef2357d56e3e41fedc331969b92,json:combat_ls.n_outside_band,1
+N-952,ledger/sources/s2_combat_ls.json/fbcd51e8bccf,fbcd51e8bccf3ff83136e3f2ba0e188003816ef2357d56e3e41fedc331969b92,json:combat_ls.n,9
+N-959,ledger/sources/s75_values.json/b40a7eebe3f0,b40a7eebe3f004f94a7aa00b3a10619a2a8c3635dd555793839d76bab2d6e24d,json:printed.p2_lesion_min,0.08092997646184028
+N-960,ledger/sources/s75_values.json/b40a7eebe3f0,b40a7eebe3f004f94a7aa00b3a10619a2a8c3635dd555793839d76bab2d6e24d,json:printed.p2_lesion_max,0.08706059199089528
+N-985,ledger/sources/s75_values.json/b40a7eebe3f0,b40a7eebe3f004f94a7aa00b3a10619a2a8c3635dd555793839d76bab2d6e24d,json:printed.pow_n,20
+N-997,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m1_cov_e,0.0
+N-998,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m1_cov_b,0.0001111111111111111
+N-999,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m3_cov_e,0.9563333333333335
+N-1000,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m3_pow_e,0.5854444444444443
+N-1001,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m3_pow_b,0.12374074074074073
+N-1002,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.rd_slope_reject,0.08614814814814815
+N-1003,ledger/sources/s82_values.json/ed270628c07f,ed270628c07f4f39607dd886255673fa962736b3a7259992da96bdc2d0291eb6,json:raw.m5b_cov_e,0.9546666666666668
+N-1006,,,none:계획 3 절 H2(가정),0.02
+N-1007,,,none:계획 4 절 M5b(가정),10
+N-1008,,,none:계획 6 절 R-b(정의),0
+N-1009,ledger/sources/s83_values.json/5d4fd46daeeb,5d4fd46daeeb54c53474b58319418dde75620ac71f546440a04152e427ae2757,json:raw.m3_cov_b,0.9477777777777778
+N-1024,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.m1_bias_e,-0.145469201434927
+N-1025,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.m1_bias_b,-0.05371064234368
+N-1026,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.m3_se_b,0.06845686821576852
+N-1027,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.m3_over_pooled,7.1225264319272
+N-1028,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.m3_ci_ndi,0.03332857225541207
+N-1033,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.bulk_match_drop_70,0.060052713874013786
+N-1034,ledger/sources/s86_values.json/52e1ca80a592,52e1ca80a59213260017737cd700b1587aadad02b4215b368ba8a257f5576064,json:raw.bulk_match_drop_100,0.08369261137757267
+N-1035,,,none:정의 — s86_values.py 의 tes = 10…100,10|100
+N-1069,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.m1_bias_ndi_abs_D1_S2b,0.012869638976898967
+N-1070,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.m1_bias_ndi_abs_D1_S2e,0.035153384507348284
+N-1071,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.tol_one_se_per_s,0.11380233245971624
+N-1072,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.lin_margin_x,1
+N-1073,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.grid_iso_t2_low_ratio,100.0
+N-1074,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.family_t2iso,114.97937339725722
+N-1075,ledger/sources/s90_values.json/275d36bb657d,275d36bb657d52250ea96a4ebcdd7265875dc0b2d08f09f4fb8545f097d78bc4,json:raw.grid_min_ratio_other,2.0
+N-1076,ledger/sources/s91_values.json/b98bb5851821,b98bb5851821140e7686c57a703e275135586ff91aca8b895094c03c7bf51888,json:raw.dte,30.0
+N-1077,ledger/sources/s91_values.json/b98bb5851821,b98bb5851821140e7686c57a703e275135586ff91aca8b895094c03c7bf51888,json:raw.noise2,1.5350630092552098
+N-1078,ledger/sources/s91_values.json/b98bb5851821,b98bb5851821140e7686c57a703e275135586ff91aca8b895094c03c7bf51888,json:raw.M6a_cov_min,0.9487037037037038
+N-1079,ledger/sources/s91_values.json/b98bb5851821,b98bb5851821140e7686c57a703e275135586ff91aca8b895094c03c7bf51888,json:raw.M6a_cov_max,0.9517037037037037
+N-1084,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_te,91.0
+N-1085,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_ndi_con_min,0.6
+N-1086,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_ndi_pat_min,0.57
+N-1087,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_rsv_min,-1.3583951205184257
+N-1088,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_ext_min,7.600529801685996
+N-1089,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_bulk_min,2.5552345857187353
+N-1090,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_bulk_max,3.359743733685927
+N-1091,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_0_both_min,23.61948981975177
+N-1092,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_te,88.0
+N-1093,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_ndi_con_min,0.58
+N-1094,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_ndi_pat_min,0.54
+N-1095,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_rsv_min,-1.8458038884985384
+N-1096,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_ext_min,10.617242267435278
+N-1097,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_bulk_min,3.6312591014620255
+N-1098,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_bulk_max,4.706061860188715
+N-1099,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_1_both_min,35.066307461263115
+N-1100,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_te,89.0
+N-1101,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_ndi_con_min,0.6277
+N-1102,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_ndi_pat_min,0.6223
+N-1103,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_rsv_min,-0.2588798043601568
+N-1104,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_ext_min,1.3645441344381615
+N-1105,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_bulk_min,0.4400003336268776
+N-1106,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_bulk_max,0.5987250382610387
+N-1107,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.t3_2_both_min,3.778893572519748
+N-1108,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.bonnier_pct_min,0.49134300421151966
+N-1109,ledger/sources/s92_values.json/50160e5484d1,50160e5484d17644d1a3118f180570b60910c63ee799e1528bec28f62d46d1d0,json:raw.bonnier_pct_max,2.7568922305764465
+N-1110,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.ext_prior_min,5.5772755066736845
+N-1111,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.ext_prior_max,14.81682891430629
+N-1112,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.both_prior_min,13.489288359649997
+N-1113,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.r_nosol_t2in70,1.0950876584362899
+N-1114,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.r_nosol_t2in95,1.1290475364492505
+N-1115,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.pd_pct_abs,11.627906976744196
+N-1116,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.fiso_p_min_pct,10.0
+N-1117,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.fiso_p_max_pct,20.0
+N-1118,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.fiso_min,0.08416854523375171
+N-1119,ledger/sources/s93_values.json/e0d0ed0d0adc,e0d0ed0d0adc7149e6db3bb8c5985b060bd826185770c761c8cc8a5269e9f8f8,json:raw.fiso_max,0.0913369025915763
+N-1121,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.linear.x.share,0.9259259259259259
+N-1122,analyses/62_single_registration_multi_te/out/extra_curvature.json,9729fd7646edf1702a8161d675b219c9d68ec869a03cc8a89eaf21002a291eee,json:COMMON.x.share_with_original_s_rt,0.8518518518518519
+N-1123,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.share_62_132.raw_ndi,0.8024691358024691
+N-1124,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.share_62_132.x,0.6296296296296297
+N-1125,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.x_minus_raw.diff,-0.1728395061728395
+N-1126,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.x_minus_raw.lo,-0.25925925925925924
+N-1127,analyses/62_single_registration_multi_te/out/summary.json,1479e7bc699893518d1b04580e105caaf488493c2ef3b7562c802dcc1c6352d8,json:COMMON.x_minus_raw.hi,-0.07407407407407407
+N-1139,analyses/62_single_registration_multi_te/out/registration.json,54b5b10fe5fcb909ee98c852bc857d57fe9a2eeac501127016387721e195a974,"expr:[min([{json:sub-01.controls.C1_self_max_disp_vox}, {json:sub-02.controls.C1_self_max_disp_vox}, {json:sub-03.controls.C1_self_max_disp_vox}]), max([{json:sub-01.controls.C1_self_max_disp_vox}, {json:sub-02.controls.C1_self_max_disp_vox}, {json:sub-03.controls.C1_self_max_disp_vox}])]",0.23077914761615337|0.3385347340614111
+N-1140,analyses/62_single_registration_multi_te/RULES.md,1fcb9cf6a7180877662eef6ded2848b0d84a2b73ad9c3480666c6aa4ab979153,md:23:최대 변위 ≤ 0.25 화소,0.25
+N-1144,analyses/61_participant_level_statistics/out/ab_results.json,a1591ca5198afd9e257151952c90717862832a8d2ded2ae7c961fcbc69cf6cc7,"expr:[{json:tong_B2_participant_center_roi.x.lo}, {json:tong_B2_participant_center_roi.x.hi}]",0.8043555555555556|0.9860035578885972
+N-1145,analyses/61_participant_level_statistics/out/ab_results.json,a1591ca5198afd9e257151952c90717862832a8d2ded2ae7c961fcbc69cf6cc7,"expr:[{json:tong_B2_participant_center_roi.y.lo}, {json:tong_B2_participant_center_roi.y.hi}]",0.7804952781666642|0.9614888888888888
+N-1146,analyses/61_participant_level_statistics/out/ab_results.json,a1591ca5198afd9e257151952c90717862832a8d2ded2ae7c961fcbc69cf6cc7,"expr:[{json:tong_B2_participant_center_roi.ODI.lo}, {json:tong_B2_participant_center_roi.ODI.hi}]",0.8333208208208208|0.9834343362887505
+N-1147,analyses/61_participant_level_statistics/out/ab_results.json,a1591ca5198afd9e257151952c90717862832a8d2ded2ae7c961fcbc69cf6cc7,"expr:[{json:wong.B2_participant_roi.x.lo}, {json:wong.B2_participant_roi.x.hi}]",0.6049382716049383|0.9015432098765416
+N-1148,analyses/61_participant_level_statistics/out/ab_results.json,a1591ca5198afd9e257151952c90717862832a8d2ded2ae7c961fcbc69cf6cc7,"expr:[{json:wong.B2_participant_roi.y.lo}, {json:wong.B2_participant_roi.y.hi}]",0.7901234567901234|0.9753086419753086
+N-1149,analyses/61_participant_level_statistics/out/c_results.json,15e7b5008396c132c0f9d3f92d49061b90e969ff6a054c08e4986296b8e1503c,"expr:max([{json:negctrl.x.LRT_drop.c.p}, {json:negctrl.y.LRT_drop.c.p}, {json:negctrl.ODI.LRT_drop.c.p}])",0.018452188044817023
+N-1153,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:{json:variants.kb_L1.pooled_raw}*1000,7.844994731040143
+N-1154,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:{json:variants.kb_L1.pooled}*1000,4.922751627744047
+N-1155,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:{json:variants.kb_L1_s08.pooled}*1000,6.001232177899775
+N-1156,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:{json:variants.kb_L1_s125.pooled}*1000,3.114034735507312
+N-1157,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:100*(1-{json:variants.kb_L1_s08.rho}),23.5024065197289
+N-1158,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,expr:100*(1-{json:variants.kb_L1_s125.rho}),60.305457909537274
+N-1159,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,json:variants.kb_L1.rho,0.6275022223107798
+N-1163,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,json:variants.kb_L1_s08.rho,0.764975934802711
+N-1164,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,json:variants.kb_L1_s125.rho,0.3969454209046272
+N-1168,analyses/64_noise_floor_correction/out/sigma.json,34b1776d892eccb29f28a75661077e2435e64ab8487b952dd8c0d55d6f4612c8,"md:449:""sigma_E2"": 14.077526092529297,",14.077526092529297
+N-1169,analyses/64_noise_floor_correction/out/sigma.json,34b1776d892eccb29f28a75661077e2435e64ab8487b952dd8c0d55d6f4612c8,"md:13:""sigma_E2"": 17.56568717956543,",17.56568717956543
+N-1170,analyses/64_noise_floor_correction/out/synthetic_control.json,96b4828757e4e3dab17aa7c9caa08fd6be35438cfc74904d94a7bf99e002260b,expr:{json:participants.sub-01.conds.clean.pooled_slope_per_ms}*1000,6.889934824629314
+N-1171,analyses/64_noise_floor_correction/out/synthetic_control.json,96b4828757e4e3dab17aa7c9caa08fd6be35438cfc74904d94a7bf99e002260b,"expr:min({json:participants.sub-01.conds.unc.pooled_slope_per_ms}, {json:participants.sub-02.conds.unc.pooled_slope_per_ms}, {json:participants.sub-03.conds.unc.pooled_slope_per_ms})*1000",18.820960510541383
+N-1172,analyses/64_noise_floor_correction/out/synthetic_control.json,96b4828757e4e3dab17aa7c9caa08fd6be35438cfc74904d94a7bf99e002260b,"expr:max({json:participants.sub-01.conds.unc.pooled_slope_per_ms}, {json:participants.sub-02.conds.unc.pooled_slope_per_ms}, {json:participants.sub-03.conds.unc.pooled_slope_per_ms})*1000",20.777618777955976
+N-1173,analyses/64_noise_floor_correction/out/synthetic_control.json,96b4828757e4e3dab17aa7c9caa08fd6be35438cfc74904d94a7bf99e002260b,expr:{json:participants.sub-01.error_vs_truth.kb_sigma}*-1000,3.09998884619603
+N-1174,analyses/64_noise_floor_correction/out/control_i_voxel.json,5019ede457566ba756828396cf05a1e53b863da11b5ba6168540a5d685915ef0,json:max_abs_diff,0.0
+N-1175,analyses/65_regions_as_surrogate_groups/out/onh_results.json,71dd20d18e90ec457cbca44910fe93573802e4aee15779357e939bef155018a3,json:results.x_b_COMMON_primary.b,1.1688119408478386
+N-1176,analyses/65_regions_as_surrogate_groups/out/onh_results.json,71dd20d18e90ec457cbca44910fe93573802e4aee15779357e939bef155018a3,json:results.x_b_COMMON_primary.boot_b_ci95[0],0.589980486231897
+N-1177,analyses/65_regions_as_surrogate_groups/out/onh_results.json,71dd20d18e90ec457cbca44910fe93573802e4aee15779357e939bef155018a3,json:results.x_b_COMMON_primary.boot_b_ci95[1],1.3987371011467826
+N-1179,analyses/65_regions_as_surrogate_groups/out/onh_results.json,71dd20d18e90ec457cbca44910fe93573802e4aee15779357e939bef155018a3,json:results.x_a_COMMON.b,0.4752924796043026
+N-1183,analyses/65_regions_as_surrogate_groups/out/extra_results.json,70f8a42183c5eb2598ac087b2e5839416ca5bcc6314f1582da7b71e32aee748e,"md:225:""b"": 0.8172935006957947",0.8172935006957947
+N-1184,analyses/65_regions_as_surrogate_groups/out/extra_results.json,70f8a42183c5eb2598ac087b2e5839416ca5bcc6314f1582da7b71e32aee748e,"md:229:""b"": 2.1562580490045855",2.1562580490045855
+N-1190,analyses/65_regions_as_surrogate_groups/out/extra_results.json,70f8a42183c5eb2598ac087b2e5839416ca5bcc6314f1582da7b71e32aee748e,none:expr:len(per_pair_b_subset),4
+N-1191,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,"none:name:variants.kb_L1_s08 (factor 0.8, plan)",-19.999999999999996
+N-1192,analyses/64_noise_floor_correction/out/reading.json,5355c3dafc51bde77718f9c08d7dd9fc34e625e9aa603f772a368a07ae39968d,"none:name:variants.kb_L1_s125 (factor 1.25, plan)",25.0
+N-1193,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:te_main,71.0
+N-1194,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:envelope.own_L20_adult_ACR.max,-0.35413137587050625
+N-1195,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:envelope.own_L20_adult_ACR.min,-0.8709273287936268
+N-1196,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,"md:36:""raw_at_nawm_app_0.70"": -0.07914790903288749,",-0.07914790903288749
+N-1197,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,"md:17:""raw_at_nawm_app_0.60"": -0.2143091640871127,",-0.2143091640871127
+N-1198,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:envelope.paper_control.max,-0.7045621045621047
+N-1199,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:envelope.paper_control.min,-1.2213580574852252
+N-1200,analyses/lesion_relaxation_values/values.csv,56829362020dbb4414e531ef4ff1a705fd61b093ef60ffce91e94583f16bfc8d,"md:37:L20_T2S_ACR lesion (elderly),Lampinen2020 (Magn Reson Med 84:1605),Table 3,T2,stick (intra-axonal),ACR lesion (elderly),5,71,SD 30 (inter-subject),ms,""3T Siemens Prisma; LTE/STE multi-TE protocol IV (TE 50/85/120/155, plus TE 106 shells, Table 2); stick+zeppelin two-compartment"",""lesions of 5 elderly (76+-3 y) PD-study controls, vs adults"",""read from full text (PMC, PubMed full-text tool)""",5.0
+N-1201,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,none:name:raw_at_nawm_app_0.60,0.6
+N-1202,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,"md:942:""0.7"": {",0.7
+N-1203,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:points.own_L20_adult_ACR.L20_mean.dlogit,-0.6778377589728625
+N-1204,analyses/lesion_relaxation_values/prediction.json,0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e,json:points.paper_control.L20_mean.dlogit,-1.0282684876644608
+N-1205,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,"none:inputs: ndi_ctrl, ndi_pat, TE_ms ± 0.005 through audit/relax.py row()",-0.9054227095182092
+N-1206,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,none:inputs as above (hi),-1.811681242549044
+N-1207,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,"none:inputs as above, ext_pct",4.940821765461489
+N-1208,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,"none:inputs as above, ext_pct (hi)",10.400551646413469
+N-1209,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,"none:inputs as above, both_pct",14.593860337914855
+N-1210,analyses/60_published_clinical_results/pdf_check/rows_from_pdfs.json,ddcb587c4c710fc6606ead97ec4a42b63bd80ab6798a30f4db09869444f351d6,"none:inputs as above, both_pct (hi)",34.19637016848749
+N-1211,ledger/sources/brandhof.txt/99e0fd724a75,,"md:397:(113.03 /C6 13.70 ms vs. 102.9 /C6 10.58 ms, p ¼ 0.002,",113.03
+N-1212,ledger/sources/brandhof.txt/99e0fd724a75,,"md:397:(113.03 /C6 13.70 ms vs. 102.9 /C6 10.58 ms, p ¼ 0.002,",102.9
+N-1219,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:31:4.1 (a) 적합기 수준 S-M11: 설계 D1(8 획득의 TE 92.0 · 92.0 · 96.4 · 89.0 · 98.0 · 68.0 · 69.65 · 70.6) · 시나리오 {S0, S1b, S1e, S2b, S2e} × v {0, 0.10} × SNR {10, 20, 40} = 30 칸, 칸당 200 반복.",10
+N-1220,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:31:4.1 (a) 적합기 수준 S-M11: 설계 D1(8 획득의 TE 92.0 · 92.0 · 96.4 · 89.0 · 98.0 · 68.0 · 69.65 · 70.6) · 시나리오 {S0, S1b, S1e, S2b, S2e} × v {0, 0.10} × SNR {10, 20, 40} = 30 칸, 칸당 200 반복.",20
+N-1221,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:31:4.1 (a) 적합기 수준 S-M11: 설계 D1(8 획득의 TE 92.0 · 92.0 · 96.4 · 89.0 · 98.0 · 68.0 · 69.65 · 70.6) · 시나리오 {S0, S1b, S1e, S2b, S2e} × v {0, 0.10} × SNR {10, 20, 40} = 30 칸, 칸당 200 반복.",40
+N-1222,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,e1275e7717aa0b3ae8c4b926836d815da351059168a1dd25733fbaa0f93ddf79,json:metrics.M1.bias,-0.1533551639368798
+N-1223,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,2b8076075641e81c3a9f4a2729ede47a6a0d48d182b724df7f9574d5da478d4b,json:metrics.M1.bias,-0.08020190179798224
+N-1226,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,e1275e7717aa0b3ae8c4b926836d815da351059168a1dd25733fbaa0f93ddf79,json:metrics.M1.coverage,0.00018518518518518518
+N-1227,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,2b8076075641e81c3a9f4a2729ede47a6a0d48d182b724df7f9574d5da478d4b,json:metrics.M1.coverage,0.05296296296296296
+N-1231,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr40.json,4696ad441368127bb45a904f3e5cb57daa0055ed6b28c2852b0975115afc76d9,json:metrics.M5b.coverage,0.9422222222222223
+N-1235,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te92.json,da2733251f2363968973ac288808bee9460aae90a5865fee499a0a5429386efc,json:metrics.X40.coverage,0.931358024691358
+N-1236,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr40_te92.json,0e5d0f0e2b831f77c9d3dfca60ca0ccf3b12bfdf66e6adf669b7a162dd8d41e9,json:metrics.X10.coverage,0.9548148148148149
+N-1239,analyses/63_design_simulation_fitter_output/out/stage2/B_S2e_v10_snr10_te92.json,da2733251f2363968973ac288808bee9460aae90a5865fee499a0a5429386efc,json:metrics.X60.coverage,0.9022222222222221
+N-1242,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",10
+N-1243,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",40
+N-1244,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",60
+N-1245,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",70
+N-1246,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",92
+N-1247,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,none:§3.2: V = 8 voxels per person and ROI,eight
+N-1248,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:21:3.2 복셀 신호: 사람 · ROI 마다 복셀 V = 8 개(섬유 방향 8 중에서 복셀마다 무작위 하나, 영상열 사이에서 같음). 구획 신호는 1 단계 `synth.Proto`(AMICO 2.1.1 합성 클래스)의 E_ic(Watson, ODI 0.15 고정) · E_ec(tortuosity 규칙 T-in: d⊥ = d∥(1 − ν), ν = 그 사람 · 사이트 · ROI 의 참 분율) · E_iso(3.0 µm²/ms), d∥ 1.7. 구획 가중 a_c = exp(−TE/T2,c), T2,iso = 1000 ms, 조직 자체 자유수 분율 0.05(그 위에 아래 부분용적을 더함). T1/TR 항 0(논문의 TR 항 0 가정과 같음). d⊥ 의 E_ec 는 d⊥ 격자(61 점)의 3 차 스플라인(직접 계산과 최대 오차 4e-9 확인). 사이트 항 γ 는 **참 분율의 logit 에 더한다**(신호 모형의 γ 와 같은 값; 적합기를 거치면 척도 변환을 받음). 재검 잡음 δ·ε 는 넣지 않는다(실제 잡음이 대신함).",0.05
+N-1249,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:23:3.3 **정합 · 부분용적 오차 모형(단순)**: 영상열 k 의 사람 i · ROI r 마다 ROI 수준(복셀 공통) 자유수 부분용적 c_irk = clip(0.03 + u_s + w_ir + e_irk, 0, 0.3), u_s ~ N(0, 0.01²)(사이트 · 획득마다), w_ir ~ N(0, 0.02²)(사람 · ROI, 영상열 공통), e_irk ~ N(0, 0.02²)(사람 · ROI · **영상열마다 독립** — 둘째 TE 열이 따로 정합되는 것을 흉내, S-M9.6). 복셀의 자유수 분율 f = 0.05 + 0.95·c. 값은 가정(CSF/GM 부분용적 평균 3 %, SD 약 3 %)이며 결과 문단에 «assumed» 로 적는다.",0.03
+N-1250,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:23:3.3 **정합 · 부분용적 오차 모형(단순)**: 영상열 k 의 사람 i · ROI r 마다 ROI 수준(복셀 공통) 자유수 부분용적 c_irk = clip(0.03 + u_s + w_ir + e_irk, 0, 0.3), u_s ~ N(0, 0.01²)(사이트 · 획득마다), w_ir ~ N(0, 0.02²)(사람 · ROI, 영상열 공통), e_irk ~ N(0, 0.02²)(사람 · ROI · **영상열마다 독립** — 둘째 TE 열이 따로 정합되는 것을 흉내, S-M9.6). 복셀의 자유수 분율 f = 0.05 + 0.95·c. 값은 가정(CSF/GM 부분용적 평균 3 %, SD 약 3 %)이며 결과 문단에 «assumed» 로 적는다.",0.01
+N-1251,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:23:3.3 **정합 · 부분용적 오차 모형(단순)**: 영상열 k 의 사람 i · ROI r 마다 ROI 수준(복셀 공통) 자유수 부분용적 c_irk = clip(0.03 + u_s + w_ir + e_irk, 0, 0.3), u_s ~ N(0, 0.01²)(사이트 · 획득마다), w_ir ~ N(0, 0.02²)(사람 · ROI, 영상열 공통), e_irk ~ N(0, 0.02²)(사람 · ROI · **영상열마다 독립** — 둘째 TE 열이 따로 정합되는 것을 흉내, S-M9.6). 복셀의 자유수 분율 f = 0.05 + 0.95·c. 값은 가정(CSF/GM 부분용적 평균 3 %, SD 약 3 %)이며 결과 문단에 «assumed» 로 적는다.",0.02
+N-1252,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,none:§4.2: between-person relaxation CV 0.10,0.10
+N-1253,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:31:4.1 (a) 적합기 수준 S-M11: 설계 D1(8 획득의 TE 92.0 · 92.0 · 96.4 · 89.0 · 98.0 · 68.0 · 69.65 · 70.6) · 시나리오 {S0, S1b, S1e, S2b, S2e} × v {0, 0.10} × SNR {10, 20, 40} = 30 칸, 칸당 200 반복.",200
+N-1254,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",150
+N-1255,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:31:4.1 (a) 적합기 수준 S-M11: 설계 D1(8 획득의 TE 92.0 · 92.0 · 96.4 · 89.0 · 98.0 · 68.0 · 69.65 · 70.6) · 시나리오 {S0, S1b, S1e, S2b, S2e} × v {0, 0.10} × SNR {10, 20, 40} = 30 칸, 칸당 200 반복.",30
+N-1256,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:33:4.2 (b) 둘째 TE 설계: 모든 사이트의 첫 TE = base ∈ {70, 92} ms(두 값), 둘째 TE = base + ΔTE, ΔTE ∈ {10, 20, 30, 40, 60} ms, v = 0.10, 시나리오 {S2e, S2b, S1e}, SNR {10, 20, 40} = 18 칸, 칸당 150 반복(한 반복에서 같은 사람 · 첫 영상열을 ΔTE 다섯에 공유하고 둘째 영상열의 잡음 · 정합 e_irk 는 ΔTE 마다 독립 — ΔTE 사이는 공통 난수 비교). 분석: 사람마다 y₀ = y₁ − TE_base·(y₂ − y₁)/ΔTE → 고정 사이트 항 OLS(= M6a); 비교용 첫 TE 만의 고정 사이트 항(M2_firstTE).",18
+N-1257,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:64:- 2026-11-28 12:07 KST (본 실행 시작 시각 12:07:46, 변경 아님): 파일럿(2 반복, 칸 A_S2e_v10_snr20 · B_S2e_v10_snr20_te70, 4 프로세스)으로 시간과 파이프라인 작동만 확인했다: 일 하나 A ≈ 41–46 s, B(첫 TE + ΔTE 다섯) ≈ 195–203 s(코어 1 개 · 서버 부하 중). 2 반복 지표는 작동 확인용으로 보았을 뿐 설계 · 읽는 규칙을 바꾸는 데 쓰지 않았다. 신호 모형 극한 점검(1,000 반복, 10 칸 × 6 분석 × 3 지표 = 180 비교, 실패 대조 둘 모두 실패로 검출)은 본 실행 전에 통과했다(`out/check_signal.json`). 계획 반복 수(A 200 · B 150 · 점검 10)로 시작한다; 총 계산 ≈ 7.4×10^5 코어 초 → 16 프로세스에서 약 12.8 시간 예상.",180
+N-1267,analyses/63_design_simulation_fitter_output/out/stage2/A_S1e_v00_snr40.json,febba7fef33a51b4a323bb19cb75f08aa624fcfa35594c1c1c48d6f2a8876972,json:metrics.M3_te0.reject,0.3542592592592592
+N-1268,analyses/63_design_simulation_fitter_output/out/stage2/A_S1b_v00_snr10.json,894aff12e554d473c8b8fb8cea331600978d8f41e9dec24f91d5d19d147973e7,json:metrics.M3_te0.reject,0.04277777777777777
+N-1273,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,e1275e7717aa0b3ae8c4b926836d815da351059168a1dd25733fbaa0f93ddf79,json:metrics.M2.bias,-0.15469075895491172
+N-1274,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,2b8076075641e81c3a9f4a2729ede47a6a0d48d182b724df7f9574d5da478d4b,json:metrics.M2.bias,-0.08098379208087719
+N-1275,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr20.json,2b8076075641e81c3a9f4a2729ede47a6a0d48d182b724df7f9574d5da478d4b,none:metrics.M1.bias / (−0.0538 signal-model value),1.5
+N-1276,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,e1275e7717aa0b3ae8c4b926836d815da351059168a1dd25733fbaa0f93ddf79,none:metrics.M1.bias / (−0.1455 signal-model value),1.05
+N-1279,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:46:- R-A2(포함률) M1 포함률이 0.90 미만이면 «a standard ComBat analysis does not give valid intervals for the fraction-only difference at fitter level», 0.90 이상이면 «the within-site bias was small against sampling error at this noise level»(SNR 별로 쓴다).",0.90
+N-1280,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:48:- R-A4(이완 측정) M5b 의 포함률이 SNR 마다 0.93–0.97 이면 «measured relaxation gave valid intervals at fitter level», 밖이면 값을 적는다.",0.93
+N-1281,analyses/63_design_simulation_fitter_output/RULES.md,1c2e079cf1a3b4ba97dc83aaf1d91fc1077fe94d8c300b1048cea0890935e0f7,"md:48:- R-A4(이완 측정) M5b 의 포함률이 SNR 마다 0.93–0.97 이면 «measured relaxation gave valid intervals at fitter level», 밖이면 값을 적는다.",0.97
+N-1282,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).d_per_TE (smaller-magnitude end),-1.3840056381890875
+N-1283,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).d_per_TE (larger-magnitude end),-2.3079998374148607
+N-1284,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).ext_pct (lower end),7.75493904544402
+N-1285,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).ext_pct (upper end),13.638428697853811
+N-1286,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).both_pct (lower end),24.17244251684989
+N-1287,analyses/60_published_clinical_results/relax.py,1b6340305a899fe273e3525f8ea9d2246a55d1547280767b9e3b224e0c56d633,none:row(...).both_pct (upper end),48.067735249258625
+N-1290,analyses/63_design_simulation_fitter_output/out/stage2/A_S2b_v00_snr10.json,77f86f369fef70c270cdcd24eb9ec9bee079cbf17978474497a84eddfed79ecc,json:metrics.M5a.coverage,0.3579629629629629
+N-1291,analyses/63_design_simulation_fitter_output/out/stage2/A_S2e_v00_snr20.json,e1275e7717aa0b3ae8c4b926836d815da351059168a1dd25733fbaa0f93ddf79,json:metrics.M5a.coverage,0.8764814814814815
+N-1301,analyses/66_bias_comparison/out/results.json,b3348f5d153362090c4c48b2f4087dadc2707229feb3cf85acb46edc2cd62d54,"json:checks.C3_factor_range.items[""T2_both|nu0.46""].factor",1.2729804011069932
+N-1302,analyses/66_bias_comparison/out/results.json,b3348f5d153362090c4c48b2f4087dadc2707229feb3cf85acb46edc2cd62d54,"json:checks.C3_factor_range.items[""T2_en|nu0.6""].factor",0.6719636875762514
+N-1303,figures/v36_design_simulation/fig3_caption_values.json,7ef8b0c5825625fdc6eff099040608f85329f7660f82baac0d2989d802876c5b,none:panel_a_control_NDI.value (panel_b_control_NDI.value the same),0.6
+N-1304,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:79:Group G1 (median TE 71 ms),71.0
+N-1308,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:3:Scripts (sha256 starts): adni_constants.py 2e51-dea7-28b4-04a4; adni_stats.py e01f-6dc2-283d-03ae; adni_analysis.py 24dd-93b9-502b-996c; adni_report.py 6196-4dbb-d211-b2b3; roi_masks.py e067-18d4-80e1-6858; roi_plan.py 64b1-e348-a36c-45a1. Cells of 1 to 4 participants read <5; statistics from fewer than 5 participants are not shown. Interval levels: primary 97.5 %, secondary 98.75 %, other 95 %; bootstrap 10,000 draws of centres, seed 8141.",97.5
+N-1309,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:3:Scripts (sha256 starts): adni_constants.py 2e51-dea7-28b4-04a4; adni_stats.py e01f-6dc2-283d-03ae; adni_analysis.py 24dd-93b9-502b-996c; adni_report.py 6196-4dbb-d211-b2b3; roi_masks.py e067-18d4-80e1-6858; roi_plan.py 64b1-e348-a36c-45a1. Cells of 1 to 4 participants read <5; statistics from fewer than 5 participants are not shown. Interval levels: primary 97.5 %, secondary 98.75 %, other 95 %; bootstrap 10,000 draws of centres, seed 8141.",98.75
+N-1310,data/adni/tier_summary.md,a5399761d8a10f563459225398afb50907bf61d0a3dba8b8680e9e8e6cf247f2,none:group table header: participants >= N,20
+N-1317,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:28:Share excluded by diagnostic group (reported, not tested): The proportion of participants excluded by the rules differed between diagnostic groups by less than 10 percentage points (largest difference 0.9 points; CN 4.5 %, MCI 5.4 %); counts are in the inclusion flow. For Dementia the share is not shown because a count is below five.",4.5
+N-1318,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:28:Share excluded by diagnostic group (reported, not tested): The proportion of participants excluded by the rules differed between diagnostic groups by less than 10 percentage points (largest difference 0.9 points; CN 4.5 %, MCI 5.4 %); counts are in the inclusion flow. For Dementia the share is not shown because a count is below five.",5.4
+N-1320,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:32:Positive control: median MD difference WMH minus NAWM 3.03e-04 mm2 per s (428 participants); passed: yes.,0.000303
+N-1321,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:32:Positive control: median MD difference WMH minus NAWM 3.03e-04 mm2 per s (428 participants); passed: yes.,428
+N-1323,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:35:- eye check: sessions looked at: 31,31
+N-1324,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:36:- eye check: random sample failures, round 1: 0 of 20",0
+N-1325,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:36:- eye check: random sample failures, round 1: 0 of 20",20
+N-1326,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:49:Matched with the external table: 392; verdict by the fixed rule: keep roles.,392
+N-1327,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:50:- main tool: Spearman rho 0.9409; Lin concordance of log volume 0.6769; ratio tool to reference, median 3.1911 (quartiles [2.1363, 5.5036]).",0.9409
+N-1328,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:50:- main tool: Spearman rho 0.9409; Lin concordance of log volume 0.6769; ratio tool to reference, median 3.1911 (quartiles [2.1363, 5.5036]).",0.6769
+N-1329,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:50:- main tool: Spearman rho 0.9409; Lin concordance of log volume 0.6769; ratio tool to reference, median 3.1911 (quartiles [2.1363, 5.5036]).",3.1911
+N-1331,data/adni/wmh_register_summary.md,b2e1de64c4266a1e635f3e6e9f3855bc88da8207861e56ff3227da95b34377a2,md:7:Sessions: 475; registered now 475; skipped (done before) 0; failed 0; not started (stop file) 0; QC pass 466; QC fail 9.,9
+N-1332,data/adni/wmh_register_summary.md,b2e1de64c4266a1e635f3e6e9f3855bc88da8207861e56ff3227da95b34377a2,md:13:| trans_mm | 1.530 | 1.025 | 2.165 |,1.53
+N-1333,data/adni/wmh_register_summary.md,b2e1de64c4266a1e635f3e6e9f3855bc88da8207861e56ff3227da95b34377a2,md:14:| rot_deg | 1.170 | 0.600 | 1.965 |,1.17
+N-1334,data/adni/wmh_register_summary.md,b2e1de64c4266a1e635f3e6e9f3855bc88da8207861e56ff3227da95b34377a2,md:11:| dice | 0.908 | 0.860 | 0.931 |,0.908
+N-1335,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T6 G1 H1: estimate (logit),-1.124
+N-1336,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:83:| H1 | -1.124 | 97.5 % | [-1.1541, -1.0939] | [-1.1498, -1.0982] | [-1.1504, -1.0959] | <0.001 | 259 | 18 | direction agrees | NDI -0.2668 [-0.2734, -0.2603] |",-1.1541
+N-1337,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:83:| H1 | -1.124 | 97.5 % | [-1.1541, -1.0939] | [-1.1498, -1.0982] | [-1.1504, -1.0959] | <0.001 | 259 | 18 | direction agrees | NDI -0.2668 [-0.2734, -0.2603] |",-1.0939
+N-1338,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:83:| H1 | -1.124 | 97.5 % | [-1.1541, -1.0939] | [-1.1498, -1.0982] | [-1.1504, -1.0959] | <0.001 | 259 | 18 | direction agrees | NDI -0.2668 [-0.2734, -0.2603] |",259
+N-1339,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:83:| H1 | -1.124 | 97.5 % | [-1.1541, -1.0939] | [-1.1498, -1.0982] | [-1.1504, -1.0959] | <0.001 | 259 | 18 | direction agrees | NDI -0.2668 [-0.2734, -0.2603] |",18
+N-1340,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:83:| H1 | -1.124 | 97.5 % | [-1.1541, -1.0939] | [-1.1498, -1.0982] | [-1.1504, -1.0959] | <0.001 | 259 | 18 | direction agrees | NDI -0.2668 [-0.2734, -0.2603] |",-0.2668
+N-1341,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T6 G1 H2: estimate (logit),-0.0937
+N-1344,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:84:| H2 | -0.0937 | 97.5 % | [-0.2132, 0.0258] | [-0.1963, 0.0089] | [-0.2352, -0.0134] | 0.0708 | 246 | 18 | cannot be decided | NDI -0.0232 [-0.0527, 0.0064] |",246
+N-1346,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:85:| H3 | 0.8591 | 98.75 % | [0.8038, 0.9145] | [0.8173, 0.901] | [0.8144, 0.9099] | <0.001 | 259 | 18 | direction agrees | FWF 0.0825 [0.0754, 0.0896] |",0.8591
+N-1347,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:85:| H3 | 0.8591 | 98.75 % | [0.8038, 0.9145] | [0.8173, 0.901] | [0.8144, 0.9099] | <0.001 | 259 | 18 | direction agrees | FWF 0.0825 [0.0754, 0.0896] |",0.8038
+N-1348,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:85:| H3 | 0.8591 | 98.75 % | [0.8038, 0.9145] | [0.8173, 0.901] | [0.8144, 0.9099] | <0.001 | 259 | 18 | direction agrees | FWF 0.0825 [0.0754, 0.0896] |",0.9145
+N-1358,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:88:| H6 | 0.0303 | 98.75 % | [-0.0278, 0.0885] | [-0.0136, 0.0743] | [-0.0131, 0.0881] | 0.163 | 246 | 18 | cannot be decided | FWF 0.0022 [-0.0019, 0.0062] |",0.0303
+N-1362,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T6 G2 H1: estimate (logit),-1.1349
+N-1363,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:94:| H1 | -1.1349 | 97.5 % | [-1.1815, -1.0883] | [-1.1748, -1.0951] | [-1.1753, -1.0927] | <0.001 | 165 | 15 | direction agrees | NDI -0.2686 [-0.2784, -0.2587] |",-1.1815
+N-1364,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:94:| H1 | -1.1349 | 97.5 % | [-1.1815, -1.0883] | [-1.1748, -1.0951] | [-1.1753, -1.0927] | <0.001 | 165 | 15 | direction agrees | NDI -0.2686 [-0.2784, -0.2587] |",-1.0883
+N-1365,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:94:| H1 | -1.1349 | 97.5 % | [-1.1815, -1.0883] | [-1.1748, -1.0951] | [-1.1753, -1.0927] | <0.001 | 165 | 15 | direction agrees | NDI -0.2686 [-0.2784, -0.2587] |",165
+N-1366,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:94:| H1 | -1.1349 | 97.5 % | [-1.1815, -1.0883] | [-1.1748, -1.0951] | [-1.1753, -1.0927] | <0.001 | 165 | 15 | direction agrees | NDI -0.2686 [-0.2784, -0.2587] |",15
+N-1367,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:94:| H1 | -1.1349 | 97.5 % | [-1.1815, -1.0883] | [-1.1748, -1.0951] | [-1.1753, -1.0927] | <0.001 | 165 | 15 | direction agrees | NDI -0.2686 [-0.2784, -0.2587] |",-0.2686
+N-1368,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T6 G2 H2: estimate (logit),-0.1425
+N-1371,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:95:| H2 | -0.1425 | 97.5 % | [-0.2985, 0.0134] | [-0.2758, -0.0092] | [-0.2509, -8.25e-17] | 0.0378 | 159 | 15 | cannot be decided | NDI -0.0353 [-0.0742, 0.0037] |",159
+N-1373,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:96:| H3 | 0.905 | 98.75 % | [0.8469, 0.9632] | [0.8615, 0.9486] | [0.8571, 0.9657] | <0.001 | 165 | 15 | direction agrees | FWF 0.0835 [0.076, 0.091] |",0.905
+N-1374,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:96:| H3 | 0.905 | 98.75 % | [0.8469, 0.9632] | [0.8615, 0.9486] | [0.8571, 0.9657] | <0.001 | 165 | 15 | direction agrees | FWF 0.0835 [0.076, 0.091] |",0.8469
+N-1375,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:96:| H3 | 0.905 | 98.75 % | [0.8469, 0.9632] | [0.8615, 0.9486] | [0.8571, 0.9657] | <0.001 | 165 | 15 | direction agrees | FWF 0.0835 [0.076, 0.091] |",0.9632
+N-1385,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:99:| H6 | 0.0161 | 98.75 % | [-0.0561, 0.0883] | [-0.0379, 0.0702] | [-0.0694, 0.0815] | 0.533 | 159 | 15 | cannot be decided | FWF 9.19e-04 [-0.0031, 0.0049] |",0.0161
+N-1389,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T6 G1 H1 n + G2 H1 n,424
+N-1392,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:58:| Dementia | 20 | 9.5905 | [4.9143, 15.8475] |",20
+N-1395,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:66:| Dementia | 9 | 7.212 | [3.562, 9.555] |",9
+N-1396,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:276:| G1 | 71.0 | 259 | 0.5625 | 0.2957 | -1.124 | [-1.1541, -1.0939] | 97.5 % |",0.5625
+N-1397,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:276:| G1 | 71.0 | 259 | 0.5625 | 0.2957 | -1.124 | [-1.1541, -1.0939] | 97.5 % |",0.2957
+N-1399,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:277:| G2 | 71.0 | 165 | 0.5617 | 0.2931 | -1.1349 | [-1.1815, -1.0883] | 97.5 % |",0.2931
+N-1400,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:107:Group G1, H1: d = -1.124; sensitivity value -15.831 per s; extra-neurite T2 would be 294.1407 ms (control 52); both compartments would be multiplied by no lengthening is enough; bulk equivalent of the extra-neurite lengthening [137.8389, 151.7294] %.",-15.831
+N-1401,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:107:Group G1, H1: d = -1.124; sensitivity value -15.831 per s; extra-neurite T2 would be 294.1407 ms (control 52); both compartments would be multiplied by no lengthening is enough; bulk equivalent of the extra-neurite lengthening [137.8389, 151.7294] %.",294.1407
+N-1402,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T7 G1 H1: derived from extra-neurite T2,465.6551923076923
+N-1408,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:113:Group G1, H2: d = -0.0937; sensitivity value -1.32 per s; extra-neurite T2 would be 55.8322 ms (control 52); both compartments would be multiplied by 1.228; bulk equivalent of the extra-neurite lengthening [2.4738, 3.2554] %.",2.4738
+N-1409,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:113:Group G1, H2: d = -0.0937; sensitivity value -1.32 per s; extra-neurite T2 would be 55.8322 ms (control 52); both compartments would be multiplied by 1.228; bulk equivalent of the extra-neurite lengthening [2.4738, 3.2554] %.",3.2554
+N-1418,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:111:- control assumption T2in=70: extra-neurite lengthening 225.3173 %,225.3173
+N-1419,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:112:- control assumption T2in=95: extra-neurite lengthening 1565.771 %,1565.771
+N-1420,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:121:Group G2, H1: d = -1.1349; sensitivity value -15.9846 per s; extra-neurite T2 would be 308.0577 ms (control 52); both compartments would be multiplied by no lengthening is enough; bulk equivalent of the extra-neurite lengthening [142.2491, 157.5108] %.",-15.9846
+N-1421,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:121:Group G2, H1: d = -1.1349; sensitivity value -15.9846 per s; extra-neurite T2 would be 308.0577 ms (control 52); both compartments would be multiplied by no lengthening is enough; bulk equivalent of the extra-neurite lengthening [142.2491, 157.5108] %.",308.0577
+N-1422,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:T7 G2 H1: derived from extra-neurite T2,492.4186538461539
+N-1428,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:127:Group G2, H2: d = -0.1425; sensitivity value -2.0073 per s; extra-neurite T2 would be 58.0605 ms (control 52); both compartments would be multiplied by 1.3934; bulk equivalent of the extra-neurite lengthening [4.0076, 5.1681] %.",4.0076
+N-1429,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:127:Group G2, H2: d = -0.1425; sensitivity value -2.0073 per s; extra-neurite T2 would be 58.0605 ms (control 52); both compartments would be multiplied by 1.3934; bulk equivalent of the extra-neurite lengthening [4.0076, 5.1681] %.",5.1681
+N-1438,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:125:- control assumption T2in=70: extra-neurite lengthening 232.5876 %,232.5876
+N-1439,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,md:126:- control assumption T2in=95: extra-neurite lengthening 1864.1376 %,1864.1376
+N-1445,data/adni/dx_match_summary.md,1c471bfc80f21b9501645f8405318ad4ddf833788f6b17a07272a5b3c057f4f3,md:16:All groups: participants 475; step 1 0; step 2 428; no diagnosis 47.,428
+N-1446,data/adni/qc_summary.md,5edf054b72643cb3ec6224517de624a1aa2f03f8a637ad806ab58c885e885b15,"md:21:Registration flags: 11 flagged, 20 drawn at random for the eye check.",11
+N-1447,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:147:| S4 | H1 | -1.4261 | [-1.458, -1.3941] | 210 | direction agrees |  |",-1.4261
+N-1448,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:149:| S5 periventricular | H1 | -1.2016 | [-1.2294, -1.1738] | 259 | direction agrees |  |",-1.2016
+N-1449,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:150:| S5 deep | H1 | -0.8347 | [-0.8697, -0.7996] | 146 | direction agrees |  |",-0.8347
+N-1450,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:184:| S4 | H1 | -1.4276 | [-1.4833, -1.3719] | 133 | direction agrees |  |",-1.4276
+N-1451,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:186:| S5 periventricular | H1 | -1.2154 | [-1.2517, -1.179] | 164 | direction agrees |  |",-1.2154
+N-1452,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:187:| S5 deep | H1 | -0.8115 | [-0.8403, -0.7827] | 86 | direction agrees |  |",-0.8115
+N-1453,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:236:| WMH - NAWM, x, within CN | -1.1525 | [-1.1871, -1.1179] | 137 |",-1.1525
+N-1454,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:237:| WMH - NAWM, x, within MCI | -1.087 | [-1.1181, -1.0559] | 74 |",-1.087
+N-1455,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:264:| WMH - NAWM, x, within MCI | -1.1471 | [-1.2202, -1.074] | 25 |",-1.1471
+N-1456,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:265:| WMH - NAWM, x, within Dementia | -1.0997 | [-1.2021, -0.9972] | 9 |",-1.0997
+N-1457,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:147:| S4 | H1 | -1.4261 | [-1.458, -1.3941] | 210 | direction agrees |  |",-1.458
+N-1458,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:147:| S4 | H1 | -1.4261 | [-1.458, -1.3941] | 210 | direction agrees |  |",-1.3941
+N-1463,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:184:| S4 | H1 | -1.4276 | [-1.4833, -1.3719] | 133 | direction agrees |  |",-1.4833
+N-1464,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"md:184:| S4 | H1 | -1.4276 | [-1.4833, -1.3719] | 133 | direction agrees |  |",-1.3719
+N-1469,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,none:derived from T1 G1 median TE (71 ms) and the control extra-neurite T2 52 ms (N-043),-1.3653846153846154
+N-1478,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:meta.arms.R6.snr,6.0
+N-1479,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:meta.arms.R12.snr,12.0
+N-1480,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:fitted.R6.L2.pooled.dlogit_ndi,-1.6429619014831265
+N-1481,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:fitted.R12.L2.pooled.dlogit_ndi,-1.2740417634992296
+N-1482,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:fitted.R6.L3b.pooled.dlogit_ndi,-1.2314612288341054
+N-1484,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,none:fitted.R6.L2.nu0.46.ndi_roi_nawm (lower of the two levels),0.8670319124410549
+N-1485,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,none:fitted.R6.L2.nu0.6.ndi_roi_nawm (higher of the two levels),0.8963456811830401
+N-1486,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:selection.primary_min.dlogit,-1.8195202523012366
+N-1487,analyses/adni_lesion_snr_simulation/out/results.json,4e7335275ff88968d269f0cf0d30b5f7141bd99ca54b493486a579cb7485cb0c,json:selection.primary_min.noise_part,-0.7985350078116078
+N-1488,,,lit:lower in white matter lesions (ΔfS ≈ –0.30),0.3
+N-1491,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G1 main: log R_t (tissue),1.3802988034910584
+N-1492,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G1 main: log R_in (intra-neurite) (rin),0.7109167106449986
+N-1495,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,"none:G1 main: log R_t,pred (relaxation only)",1.9088481551237584
+N-1496,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G1 core: log R_in (intra-neurite) (rin),0.6144670329446308
+N-1502,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G1 deep band: log R_in (intra-neurite) (rin),0.8331013296297219
+N-1506,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G2 main: log R_in (intra-neurite) (rin),0.7039133590000368
+N-1516,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:G2 deep band: log R_in (intra-neurite) (rin),0.8415582888117733
+N-1519,data/adni/results.md,4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336,"none:derived from T1 G1 median TE 71 ms, control intra-neurite T2 82.5 ms (N-644) and the lesion factor 0.77 (Section 4.1)",0.7733186053531251
+N-1520,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,expr:{json:TR} / 1000,3.4
+N-1521,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:c_min,0.9031762446150527
+N-1522,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:pd[1],1.23
+N-1523,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t1_factor[0],1.17
+N-1524,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t1_factor[1],1.56
+N-1525,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t1_control[0],850.0
+N-1526,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t1_control[1],1100.0
+N-1527,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:rep_in[0],0.77
+N-1529,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t2in_prior[0],70.0
+N-1530,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:t2in_prior[2],95.0
+N-1534,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:core_rin_hi_max,0.6299593408579248
+N-1538,analyses/adni_derived_values/ident_v21.json,9703b75402e5856b81be4650b4eee314c94e78fe468684c0551bf26833591ba6,json:limit_en_inf_with_in077,-1.6224487633578544
+N-1555,analyses/adni_derived_values/joint_v22.json,3d7ea660980952b2371846cf1d2f6fd34fdcc815d00203c66c50a4be365cdafc,json:groups.G1.rows.core.absolute.closest.ratio,1.867
+N-1556,analyses/adni_derived_values/joint_v22.json,3d7ea660980952b2371846cf1d2f6fd34fdcc815d00203c66c50a4be365cdafc,json:groups.G1.rows.core.absolute.closest.t2in_control,92.46
+N-1557,analyses/adni_derived_values/joint_v22.json,3d7ea660980952b2371846cf1d2f6fd34fdcc815d00203c66c50a4be365cdafc,json:groups.G2.rows.core.absolute.closest.ratio,1.852
+N-1559,analyses/adni_derived_values/joint_v22.json,3d7ea660980952b2371846cf1d2f6fd34fdcc815d00203c66c50a4be365cdafc,json:prior.ratio_control[0],1.0
+N-1560,analyses/adni_derived_values/joint_v22.json,3d7ea660980952b2371846cf1d2f6fd34fdcc815d00203c66c50a4be365cdafc,json:prior.ratio_control[1],1.8
+N-1564,data/adni/posthoc_checks.md,7a78fc7417c0fb242c70dfc413e3ad87200526709acd198ec6ebb195468b5926,"md:48:| negctrl | 275 | 18 | log R_in (intra-neurite) | -0.0062 | [-0.0158, 0.0033] | [-0.0112, -0.005] |",-0.0062
+N-1567,data/adni/posthoc_checks.md,7a78fc7417c0fb242c70dfc413e3ad87200526709acd198ec6ebb195468b5926,"md:116:| negctrl | 171 | 15 | log R_in (intra-neurite) | -0.0076 | [-0.0192, 0.004] | [-0.011, -0.0035] |",-0.0076
+N-1584,analyses/adni_derived_values/design_checks_v22.json,8802f81b21378e60108723afacec80db978b1c4ae6cc24d6ac8c04173bfedb35,json:lowest_relax_only_fit,0.7300906975597531
+N-1585,analyses/adni_derived_values/design_checks_v22.json,8802f81b21378e60108723afacec80db978b1c4ae6cc24d6ac8c04173bfedb35,"md:68:""R6"": 0.9033607270251377,",0.9033607270251377
+N-1586,analyses/adni_derived_values/design_checks_v22.json,8802f81b21378e60108723afacec80db978b1c4ae6cc24d6ac8c04173bfedb35,"md:87:""R6"": 0.9182979880533515,",0.9182979880533515
+N-1587,analyses/adni_derived_values/design_checks_v22.json,8802f81b21378e60108723afacec80db978b1c4ae6cc24d6ac8c04173bfedb35,none:fitter_rin[L2].true,0.7733186053531251
+N-1588,analyses/67_equation6_multi_te/out/results.json,79603b6a17cc6fd2bbea2e7069d800b5bb4b51dc40e7b7b886846be6938eb6ed,json:primary.T2_in,110.37866937576872
+N-1589,analyses/67_equation6_multi_te/out/results.json,79603b6a17cc6fd2bbea2e7069d800b5bb4b51dc40e7b7b886846be6938eb6ed,json:results.kb_L1.none.pooled.Sin.median,80.16964451590285
+N-1590,analyses/67_equation6_multi_te/PLAN.md,406bb30c06c9c860ece9b550623a08b3d52dba6b5de611ab5ed0fbc9ddb36238,"md:23:PRIMARY (kb_L1, CSF-normalized, T2,csf 1500 ms): **«consistent with Eq. (6)»** if the pooled median T2,in lies in [60, 110] ms **and** the pooled median T2,en is below the pooled median T2,in; otherwise **«not consistent»**, reported as found. If the CSF reference is NA for more than one participant, the primary reading switches to the non-normalized route and says so. The secondary routes are described, never substituted for the primary reading. Nothing is excluded after seeing values.",60
+N-1591,analyses/67_equation6_multi_te/PLAN.md,406bb30c06c9c860ece9b550623a08b3d52dba6b5de611ab5ed0fbc9ddb36238,"md:23:PRIMARY (kb_L1, CSF-normalized, T2,csf 1500 ms): **«consistent with Eq. (6)»** if the pooled median T2,in lies in [60, 110] ms **and** the pooled median T2,en is below the pooled median T2,in; otherwise **«not consistent»**, reported as found. If the CSF reference is NA for more than one participant, the primary reading switches to the non-normalized route and says so. The secondary routes are described, never substituted for the primary reading. Nothing is excluded after seeing values.",110
+N-1592,analyses/67_equation6_multi_te/PLAN.md,406bb30c06c9c860ece9b550623a08b3d52dba6b5de611ab5ed0fbc9ddb36238,"none:section 4: T2,csf 1500 ms (primary reference)",1500
+N-1593,analyses/67_equation6_multi_te/out/results.json,79603b6a17cc6fd2bbea2e7069d800b5bb4b51dc40e7b7b886846be6938eb6ed,json:results.kb_L1.csf1500.pooled.Sen.median,72.40052977013393
+N-1594,analyses/67_equation6_multi_te/out/results.json,79603b6a17cc6fd2bbea2e7069d800b5bb4b51dc40e7b7b886846be6938eb6ed,json:results.kb_L1.none.pooled.Sen.median,58.57135449602312
+N-1595,analyses/67_equation6_multi_te/out/results.json,79603b6a17cc6fd2bbea2e7069d800b5bb4b51dc40e7b7b886846be6938eb6ed,json:results.kb_L1.none.pooled.St.median,71.6520100943385
+N-1596,analyses/67_equation6_multi_te/out/RESULTS.md,1f9eb2d0901892d722aafe9738743d8b4c114387cd127bf472925ef8cc603568,"md:23:- The CSF reference itself decayed across TE with an apparent T2 of 266 · 270 · 232 ms (sub-01 · 02 · 03; OLS of ln S_csf on TE), far shorter than the T2 of CSF (above 1,000 ms at 3 T), so it is not a stable receive-gain reference (partial volume of tissue or flow-related loss in the FWF ≥ 0.9 voxels are possible causes; not tested). Normalizing by it removes part of the tissue decay and lengthens every T2.",232
+N-1597,analyses/67_equation6_multi_te/out/RESULTS.md,1f9eb2d0901892d722aafe9738743d8b4c114387cd127bf472925ef8cc603568,"md:23:- The CSF reference itself decayed across TE with an apparent T2 of 266 · 270 · 232 ms (sub-01 · 02 · 03; OLS of ln S_csf on TE), far shorter than the T2 of CSF (above 1,000 ms at 3 T), so it is not a stable receive-gain reference (partial volume of tissue or flow-related loss in the FWF ≥ 0.9 voxels are possible causes; not tested). Normalizing by it removes part of the tissue decay and lengthens every T2.",270
+N-1598,analyses/67_equation6_multi_te/out/RESULTS.md,1f9eb2d0901892d722aafe9738743d8b4c114387cd127bf472925ef8cc603568,"md:24:- Without the reference (same receive gain in every series assumed): T2,in 80.2 ms [71.4, 92.0], T2,en 58.6 ms [54.2, 61.8], tissue 71.7 ms. The control values of the manuscript (T2,in 82.5 · T2,en 52 ms) give a mono-exponential tissue T2 of 67.8–71.9 ms over TE 62–132 ms (true NDI 0.46–0.60), against 71.7 ms here; the CSF-normalized tissue T2 is 94.3 ms.",67.8
+N-1599,analyses/67_equation6_multi_te/out/RESULTS.md,1f9eb2d0901892d722aafe9738743d8b4c114387cd127bf472925ef8cc603568,"md:24:- Without the reference (same receive gain in every series assumed): T2,in 80.2 ms [71.4, 92.0], T2,en 58.6 ms [54.2, 61.8], tissue 71.7 ms. The control values of the manuscript (T2,in 82.5 · T2,en 52 ms) give a mono-exponential tissue T2 of 67.8–71.9 ms over TE 62–132 ms (true NDI 0.46–0.60), against 71.7 ms here; the CSF-normalized tissue T2 is 94.3 ms.",71.9
+N-1600,,,lit:B2 table row T1 (s): WMH / NAWM,1.0838323353293413
+N-1602,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:7:Participants kept by E1, E3-E8: 67; left out by the protocol filter: scanner model <5; replication sample 63 (prisma 19; prisma fit 44).",63
+N-1603,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:7:Participants kept by E1, E3-E8: 67; left out by the protocol filter: scanner model <5; replication sample 63 (prisma 19; prisma fit 44).",19
+N-1604,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:7:Participants kept by E1, E3-E8: 67; left out by the protocol filter: scanner model <5; replication sample 63 (prisma 19; prisma fit 44).",44
+N-1605,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"none:table row core, Delta (logit NDI): n",54
+N-1606,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:12:| core | 54 | 13 | Delta (logit NDI) | -0.9568 [-1.0729, -0.8791] |",-0.9568
+N-1607,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:12:| core | 54 | 13 | Delta (logit NDI) | -0.9568 [-1.0729, -0.8791] |",-1.0729
+N-1608,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:12:| core | 54 | 13 | Delta (logit NDI) | -0.9568 [-1.0729, -0.8791] |",-0.8791
+N-1611,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:14:| deep | 39 | 13 | Delta (logit NDI) | -0.4395 [-0.6163, -0.3269] |",-0.4395
+N-1612,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:14:| deep | 39 | 13 | Delta (logit NDI) | -0.4395 [-0.6163, -0.3269] |",-0.6163
+N-1613,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:14:| deep | 39 | 13 | Delta (logit NDI) | -0.4395 [-0.6163, -0.3269] |",-0.3269
+N-1615,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:16:| main | 61 | 13 | Delta (logit NDI) | -0.7394 [-0.8315, -0.6741] |",-0.7394
+N-1616,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:16:| main | 61 | 13 | Delta (logit NDI) | -0.7394 [-0.8315, -0.6741] |",-0.8315
+N-1617,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:16:| main | 61 | 13 | Delta (logit NDI) | -0.7394 [-0.8315, -0.6741] |",-0.6741
+N-1618,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"none:table row core, log R_in: exp(mean)",0.7186362214447843
+N-1625,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"none:table row negctrl, log R_in: mean",0.0839
+N-1626,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:25:| negctrl | 63 | 14 | log R_in | 0.0839 [0.0611, 0.1024] |",0.0611
+N-1627,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:25:| negctrl | 63 | 14 | log R_in | 0.0839 [0.0611, 0.1024] |",0.1024
+N-1628,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,md:28:Negative control |mean log R_in| added for the core joint reading: 0.0839. Band limits at the median TE: -1.2214 and -0.3541. J has no leave-one-centre-out check; centres scanned on both models form one cluster per model in the stratified bootstrap.,-1.2214
+N-1630,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:18:| pv | 61 | 13 | Delta (logit NDI) | -0.8208 [-0.8939, -0.7688] |",-0.8208
+N-1631,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:18:| pv | 61 | 13 | Delta (logit NDI) | -0.8208 [-0.8939, -0.7688] |",-0.8939
+N-1632,data/adni/replication_rep19_2026-12-04.md,ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174,"md:18:| pv | 61 | 13 | Delta (logit NDI) | -0.8208 [-0.8939, -0.7688] |",-0.7688
+N-1636,data/adni/wmh_register_rep19_2026-12-04.md,1076d8c94f0f03a2e36a1f19160607c8c30e759110ada716060d63d8f72fa5f1,md:7:Sessions: 121; registered now 121; skipped (done before) 0; failed 0; not started (stop file) 0; QC pass 80; QC fail 41.,121
+N-1637,data/adni/wmh_register_rep19_2026-12-04.md,1076d8c94f0f03a2e36a1f19160607c8c30e759110ada716060d63d8f72fa5f1,md:7:Sessions: 121; registered now 121; skipped (done before) 0; failed 0; not started (stop file) 0; QC pass 80; QC fail 41.,80
+N-1638,data/adni/wmh_register_rep19_2026-12-04.md,1076d8c94f0f03a2e36a1f19160607c8c30e759110ada716060d63d8f72fa5f1,md:13:| trans_mm | 3.380 | 2.020 | 4.840 |,3.38
+N-1639,data/adni/wmh_register_rep19_2026-12-04.md,1076d8c94f0f03a2e36a1f19160607c8c30e759110ada716060d63d8f72fa5f1,md:11:| dice | 0.883 | 0.844 | 0.914 |,0.883
+N-1640,data/adni/replication_rep19fm.md,2f2c1b023583a4ddf878267b01756ba0ddcdcf7e8b5bd8b00f25b451efcaff7d,"md:7:Participants kept by E1, E3-E8: 52; left out by the protocol filter: none; replication sample 52 (prisma 16; prisma fit 36).",52
+N-1641,data/adni/replication_rep19fm.md,2f2c1b023583a4ddf878267b01756ba0ddcdcf7e8b5bd8b00f25b451efcaff7d,"none:table row core, Delta (logit NDI): n",43
+N-1650,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_entered,471
+N-1651,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_after_exclusions,446
+N-1652,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.fm_larger_min,0.09350000000000003
+N-1653,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.fm_larger_max,0.12730000000000008
+N-1654,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.fm_deep_n,32
+N-1655,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_B_far_both,-1.176137546022907
+N-1656,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_B_far_extra,-1.0990402805789556
+N-1657,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_extra_point.Prisma,6.760205028695054
+N-1658,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_extra_point.Prisma Fit,7.67791943217162
+N-1660,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_L20_extra,-0.9059507107581913
+N-1661,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_L20_both,-0.983047976202143
+N-1662,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_B_near_extra,-0.5822443276558351
+N-1663,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.nawm_B_near_both,-0.6593415930997867
+N-1664,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_extra_low.Prisma,3.0069603089941666
+N-1665,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_extra_low.Prisma Fit,5.181163354427554
+N-1666,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_both_point.Prisma,20.66789890814107
+N-1667,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_both_point.Prisma Fit,23.896209968370385
+N-1668,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_both_low.Prisma,8.573091038851999
+N-1669,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.xstar_both_low.Prisma Fit,15.372550065512769
+N-1670,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_dx.CN,271
+N-1671,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_dx.none,41
+N-1672,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_dx.MCI,105
+N-1673,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.adni_two_models_dx.Dementia,29
+N-1674,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.second_te_snr10.se_ratio,3.0885981498511734
+N-1675,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.second_te_snr20.se_ratio,2.75670853727628
+N-1676,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.second_te_snr10.power,0.24419753086419754
+N-1677,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,json:values.second_te_snr20.power,0.7355555555555555
+N-1678,analyses/adni_derived_values/derived_v31.json,7cf912b6e7ad64c74d8338eb2fefdca4f32d78b6ccc414fdc7e9f493c9736d83,"md:202:-1.270759933978311,",-1.270759933978311
+N-1683,analyses/adni_derived_values/derived_v32.json,3a4431b8728baf62313221b2d82632d76047b1e6cabccf70dd96c23f79f6b2b0,expr:{json:values.share_A_min}*100,31.203751508547555
+N-1684,analyses/adni_derived_values/derived_v32.json,3a4431b8728baf62313221b2d82632d76047b1e6cabccf70dd96c23f79f6b2b0,expr:{json:values.share_A_max}*100,77.48463779302729
+N-1685,analyses/adni_derived_values/derived_v32.json,3a4431b8728baf62313221b2d82632d76047b1e6cabccf70dd96c23f79f6b2b0,expr:{json:values.share_B_min}*100,62.081426078254
+N-1686,analyses/adni_derived_values/derived_v35.json,6198486ff54d5937a5ad37423a86e3c9954a8ec3da9556a136e8a50d47c95025,json:values.counts.B.reach_both,1
+N-1687,analyses/adni_derived_values/derived_v35.json,6198486ff54d5937a5ad37423a86e3c9954a8ec3da9556a136e8a50d47c95025,json:values.counts.B.entries,6
+N-1689,analyses/literature/LAMPINEN2020_T3_2026-12-08.md,6548ad5c8be62cf34bf4f19f38134cd2c8703e40055a30ce25c2abd911205910,"lit:md:Anterior corona radiata, Le | T_2;S",71.0
+N-1690,analyses/literature/LAMPINEN2020_T3_2026-12-08.md,6548ad5c8be62cf34bf4f19f38134cd2c8703e40055a30ce25c2abd911205910,"lit:md:Anterior corona radiata, Ad | T_2;S",69.0
+N-1691,analyses/adni_derived_values/derived_v35.json,6198486ff54d5937a5ad37423a86e3c9954a8ec3da9556a136e8a50d47c95025,json:values.fmax_main_min,0.8216511298694968
+N-1692,analyses/calibration_multi_te_fitter_output/out/e1_synthetic.json,ad8f3338371741ebdae455d49e8bb39a41ee738a16cf642dace013af69748a39,json:criteria.sub-03.E1-S.ii_pearson,0.8990148493472845
+N-1693,analyses/calibration_multi_te_fitter_output/PLAN.md,bddd98f5a532944d20cbe6bd0f62a8a9fa0983ab3ebbff79571e1e4f80c7f47c,"md:276:| **E1-S** synthetic recovery | cells ν ∈ {0.45, 0.60, 0.75} × ODI ∈ {0.10, 0.25} × f ∈ {0.02, 0.10} × (T₂,in, T₂,en) ∈ {(82.5, 52), (75, 60), (90, 50)} ms (ξ 0.00711, 0.00333, 0.00889 per ms), T₂,iso 1000 ms, 50 replicates per cell, fibre directions cycling over the 8 directions of `config.FIBRE_DIRS`; each participant's TE62 scheme for all eight series; S0 such that the TE62 b0 equals that participant's `s0_wm_median` (TE62); Rician noise (one channel) with σ = `sigma_E2` of each series; the same adjustment, shell means, TE62 single-TE AMICO fit for κ̂ and n̂, and joint fit | for each participant's noise setting separately (3 settings; all must pass): (i) Σξ̂/Σξ over all 36 cells × 50 replicates within 0.90–1.11; (ii) Pearson r over the 36 cell means of ξ̂ against the true ξ ≥ 0.90; (iii) the share of the 1,800 fits with any parameter at a bound ≤ 0.05 | E1 not run |",0.90
+N-1694,analyses/calibration_multi_te_fitter_output/PLAN.md,bddd98f5a532944d20cbe6bd0f62a8a9fa0983ab3ebbff79571e1e4f80c7f47c,"md:276:| **E1-S** synthetic recovery | cells ν ∈ {0.45, 0.60, 0.75} × ODI ∈ {0.10, 0.25} × f ∈ {0.02, 0.10} × (T₂,in, T₂,en) ∈ {(82.5, 52), (75, 60), (90, 50)} ms (ξ 0.00711, 0.00333, 0.00889 per ms), T₂,iso 1000 ms, 50 replicates per cell, fibre directions cycling over the 8 directions of `config.FIBRE_DIRS`; each participant's TE62 scheme for all eight series; S0 such that the TE62 b0 equals that participant's `s0_wm_median` (TE62); Rician noise (one channel) with σ = `sigma_E2` of each series; the same adjustment, shell means, TE62 single-TE AMICO fit for κ̂ and n̂, and joint fit | for each participant's noise setting separately (3 settings; all must pass): (i) Σξ̂/Σξ over all 36 cells × 50 replicates within 0.90–1.11; (ii) Pearson r over the 36 cell means of ξ̂ against the true ξ ≥ 0.90; (iii) the share of the 1,800 fits with any parameter at a bound ≤ 0.05 | E1 not run |",36
+N-1695,analyses/calibration_multi_te_fitter_output/out/e1_synthetic.json,ad8f3338371741ebdae455d49e8bb39a41ee738a16cf642dace013af69748a39,json:criteria.sub-01.E1-S.ii_pearson,0.9256980924573918
+N-1696,analyses/calibration_multi_te_fitter_output/out/e1_synthetic.json,ad8f3338371741ebdae455d49e8bb39a41ee738a16cf642dace013af69748a39,json:criteria.sub-02.E1-S.ii_pearson,0.9338158601497264
+N-1697,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:classes.diffuse.X,0.6847672125456706
+N-1698,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:classes.diffuse.Y,0.7683804275578024
+N-1699,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,expr:1/{json:classes.diffuse.X},1.4603502937625024
+N-1700,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:classes.lesion.X,0.611138008380255
+N-1701,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:classes.lesion.Y,0.7137409692269348
+N-1702,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,expr:1/{json:classes.lesion.X},1.6362916170937807
+N-1703,analyses/calibration_multi_te_fitter_output/PLAN.md,bddd98f5a532944d20cbe6bd0f62a8a9fa0983ab3ebbff79571e1e4f80c7f47c,md:104:TEs 72 and 102 ms,72
+N-1704,analyses/calibration_multi_te_fitter_output/PLAN.md,bddd98f5a532944d20cbe6bd0f62a8a9fa0983ab3ebbff79571e1e4f80c7f47c,md:104:TEs 72 and 102 ms,102
+N-1705,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.F[0],0.9755332455060963
+N-1706,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.F[1],0.9942766575754837
+N-1707,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.a_R,0.6692569792003803
+N-1708,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.b_R,0.7137409692269348
+N-1709,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.a_Q,0.7169206579650045
+N-1710,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.b_Q,0.7957799587075647
+N-1711,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.v_R,0.816493514624464
+N-1712,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.section5_2.v_Q,0.8746432027173054
+N-1713,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.N[0],0.6178580525109331
+N-1714,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.N[1],0.8097645218564273
+N-1715,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-d[0],0.6226247251428362
+N-1716,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-d[1],1.3493271929869963
+N-1717,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.F[0],0.9755332455060963
+N-1718,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.F[1],0.9942766575754837
+N-1719,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.alpha[0],0.907200186024108
+N-1720,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.alpha[1],0.9425390070441567
+N-1721,analyses/calibration_multi_te_fitter_output/out/e2_controls_A2stop.json,939064a6a366e7bab6700ddb792d4cb4a15d6b54d4ff750399e0da62204e5f3f,json:D2.tol_angle_deg,0.04
+N-1722,analyses/calibration_multi_te_fitter_output/out/e2_controls_A2stop.json,939064a6a366e7bab6700ddb792d4cb4a15d6b54d4ff750399e0da62204e5f3f,json:D2.by.sub-02|TE72.angle_med,0.05503789335489273
+N-1723,analyses/calibration_multi_te_fitter_output/out/e2_controls_A2stop.json,939064a6a366e7bab6700ddb792d4cb4a15d6b54d4ff750399e0da62204e5f3f,json:D2.by.sub-02|TE132.angle_med,0.05929262191057205
+N-1724,analyses/calibration_multi_te_fitter_output/out/e2_controls.json,bb125995fe684725220fd2f6be51595a5a9a87930f254660c31731606edb6ec8,json:D2.tol_angle_deg,1.0
+N-1729,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|TRUE|diffuse.within_mean_max,1.017208021994631
+N-1733,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-d[1],1.3493271929869963
+N-1734,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.W|TRUE.mean,1.0492754509793034
+N-1735,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.P2b|TRUE.mean,1.0723961209203803
+N-1736,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.P2b|TRUE.levels_reaching,1
+N-1737,analyses/calibration_reconciliation_synthetic/PLAN.md,222ffd2271a9aa82d343a6022e1a40859c867d14135b8b24f4fa54f5ef4c3837,none:md:12:ν 0.30–0.75 in steps of 0.05 (ten fractions) × two synthetic schemes,20
+N-1738,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|TRUE|diffuse.within_mean_min,0.9650711376373244
+N-1739,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|TRUE|diffuse.within_mean_max,1.017208021994631
+N-1740,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|TRUE|lesion.within_mean_min,0.8513740984194493
+N-1741,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|TRUE|lesion.within_mean_max,0.9402742425682566
+N-1742,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|FITTED|diffuse.within_mean_min,0.8165520494718728
+N-1743,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|FITTED|diffuse.within_mean_max,0.8444770592260908
+N-1744,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|FITTED|lesion.within_mean_min,0.7142920778415405
+N-1745,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|FITTED|lesion.within_mean_max,0.8107003735993381
+N-1746,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.P2b|FOLLOW|diffuse.within_mean_min,1.0245785289460332
+N-1747,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|FOLLOW|diffuse.within_mean_max,1.0427631179432777
+N-1748,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|FOLLOW|lesion.within_mean_min,1.0116481901794772
+N-1749,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:means.W|FOLLOW|lesion.within_mean_max,1.0231054435370202
+N-1750,analyses/calibration_reconciliation_synthetic/PLAN.md,222ffd2271a9aa82d343a6022e1a40859c867d14135b8b24f4fa54f5ef4c3837,md:23:TRUE minus FITTED between-TE ratio is ≥ 0.2 for both P1 and P2,0.2
+N-1751,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:plan_reading.P2b|P1.B_true_minus_fitted,0.28828561746502057
+N-1752,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:plan_reading.P2b|P2.B_true_minus_fitted,0.31927995146011023
+N-1753,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:plan_reading.W|P1.B_true_minus_fitted,0.1825087335824651
+N-1754,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:plan_reading.W|P2.B_true_minus_fitted,0.361425911162214
+N-1755,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,"md:171:""levels_reaching"": 1",1
+N-1756,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.W|TRUE.mean,1.0492754509793034
+N-1757,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.P2b|TRUE.mean,1.0723961209203803
+N-1758,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.P2b|TRUE.levels_reaching,1
+N-1759,analyses/calibration_reconciliation_synthetic/PLAN.md,222ffd2271a9aa82d343a6022e1a40859c867d14135b8b24f4fa54f5ef4c3837,none:md:12:ν 0.30–0.75 in steps of 0.05 (ten fractions) × two synthetic schemes,20
+N-1760,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.W|FITTED.mean,0.9215879906117929
+N-1761,analyses/calibration_reconciliation_synthetic/out/reading.json,caf5f2c3d8467704d0dfdcd48973ba9d1b09b56d0a44756dd951468d7a500c65,json:lesion_reach.P2b|FITTED.mean,0.9262493597444618
+N-1762,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T0|mean""][""consequences_pooled""][""b""][""B_far""]",-1.1498409198687363
+N-1763,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T72|mean""][""consequences_pooled""][""b""][""B_far""]",-1.1818846299342936
+N-1764,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""h0_bias_by_pair""][""H0-P7""][""R""][""72_102""]",-0.25030506458976265
+N-1766,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,none:pct:jre:/readings/main#in ([0-9.]+) of studies of that size,10.8
+N-1767,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""analytic""][""fitted_R""][""H1""][""72_102""][""combos""][""sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""n80_intercept_exact""]",8
+N-1768,analyses/68_69_fitter_response/PLAN_B.md,31d41f57c7a066f71205536d2247504c36227056dea27890bca69e6c42c27099,md:132:- n for 80 % power,80
+N-1769,analyses/68_69_fitter_response/PLAN_A.md,41514dc102e2c8013357c3e8111d43e4d89372838c38bb5e8b4314b5ec13c501,"lit:md:10:against the control values (82.5, 52) ms",82.5
+N-1770,analyses/68_69_fitter_response/PLAN_A.md,41514dc102e2c8013357c3e8111d43e4d89372838c38bb5e8b4314b5ec13c501,"md:89:| G-50 | G | Rician, SNR 50 (Gong et al.'s level)",50
+N-1771,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T72|mean""][""consequences_pooled""][""b""][""B_near""]",-0.6650886770111732
+N-1772,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T72|mean""][""consequences_pooled""][""b""][""B_far""]",-1.1818846299342936
+N-1773,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T0|mean""][""consequences_pooled""][""b""][""B_near""]",-0.6330449669456159
+N-1774,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""G-50|T0|mean""][""consequences_pooled""][""b""][""B_far""]",-1.1498409198687363
+N-1775,analyses/68_69_fitter_response/RESULTS_A.md,7a5244de595ea8af26b63905c41a97bde2efcd158d54dcd0632622771bb6ad5f,"md:69:| T0 | target (83.0, 53.0) = Gong et al. participant mean: x = 81.86, 55.36; B_far | −1.1317 |",-1.1317
+N-1776,analyses/68_69_fitter_response/RESULTS_A.md,7a5244de595ea8af26b63905c41a97bde2efcd158d54dcd0632622771bb6ad5f,"md:61:| T72 | target (82.0, 51.0) = Gong et al. participant mean: x = 82.15, 52.57; B_far | −1.2029 |",-1.2029
+N-1777,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""inversions""][""W-Q|T72|mean""][""consequences_pooled""][""b""][""B_far""]",-0.9812991019181913
+N-1778,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""anchor""][""results""][""f0iso=0.0|T0""][""t2in_mean""]",90.02064821111894
+N-1779,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""anchor""][""results""][""f0iso=0.0|T0""][""t2in_sd""]",2.5777854334537693
+N-1780,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""anchor""][""results""][""f0iso=0.0|T0""][""t2en_mean""]",57.32195757106377
+N-1781,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,"json:[""anchor""][""results""][""f0iso=0.0|T0""][""t2en_sd""]",5.61382220422188
+N-1782,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,lit:jp:/anchor/gong_table1/t2in/0,91.035
+N-1783,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,lit:jp:/anchor/gong_table1/t2in/1,1.668
+N-1784,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,lit:jp:/anchor/gong_table1/t2en/0,57.564
+N-1785,analyses/68_69_fitter_response/out/A_results.json,74aec03a3363209e49c9909f6cbf804bcf82d3a95584201ff39c5e9443b20d90,lit:jp:/anchor/gong_table1/t2en/1,3.744
+N-1786,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""grid""][""designs""][""72_102_132""][2]",132
+N-1787,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""h0_bias_by_pair""][""H0-P7""][""R""][""72_102""]",-0.25030506458976265
+N-1790,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""h0_bias_by_pair""][""H0-P7""][""Q-d""][""72_102""]",-0.11536003974078714
+N-1791,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""decomposition""][""H0-P7""][""b_pipe""]",-0.11571979726427273
+N-1792,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""decomposition""][""H0-P7""][""fitter_part_R""]",-0.13458526732548992
+N-1794,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"json:[""extrap""][""H1|R|72_102""][""d0hat""][""mean""]",-1.1070018236116903
+N-1795,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""grid""][""sigma_tot""][1]",0.25
+N-1796,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"md:83887:  ""main"": ""With assumed between-person SD 0.25 at the first TE, half of it measurement noise, and fitted means from healthy voxel states (AMICO, the participants' scheme, NDI-first ROI summary), a within-person lesion study at 72 and 102 ms needed 8 participants to detect a fraction-only deficit at 80 % power and 20 to detect the TE slope of a relaxation-only one; under these conditions the intercept test rejected zero under relaxation alone in 0.108 of studies of that size; reading the interval against zero assumes no fitter or averaging bias."",",0.108
+N-1798,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""analytic""][""fitted_R""][""H0-P7""][""72_102""][""combos""][""sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""power_intercept""][4]",0.8046225936397914
+N-1800,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""grid""][""n""][4]",100
+N-1801,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"md:83888:""qualifier"": ""Lesion NDI (0.30 in Table 1) is lower than the healthy states (about 0.6) from which the fitted means come."",",0.6
+N-1802,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"expr:100*{json:[""analytic""][""fitted_R""][""H0-P7""][""72_102""][""combos""][""sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""power_intercept""][3]}",50.518572199230206
+N-1803,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""grid""][""n""][3]",50
+N-1804,analyses/68_69_fitter_response/out/B1_results.json,ded08d7dea9ab911876e5ff0b66786d03b80d937c40b8e51b79984fc425c5d1d,"md:9928:""separation"": ""the fitted extrapolations under relaxation alone and under fraction alone differed by +0.857""",0.857
+N-1805,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""separation""][""fitted_R""][""72_102|sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""n_separation""]",7
+N-1806,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""separation""][""fitted_R""][""72_102|sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""half_width_at_n""]",0.8134227366756761
+N-1807,analyses/68_69_fitter_response/out/B2_results.json,3668d1d2249a895ae767f396a70aae4b798ad27a36beaceeba5b362cda588217,"json:[""analytic""][""fitted_R""][""H0-P7""][""72_102""][""combos""][""sigma_tot=0.25|q=0.5|tau_g_mult=0.0|r_e=0.0""][""n80_slope_exact""]",20
+N-1808,analyses/66_bias_comparison/code/analyze_bias.py,90f751e73175a744cfb6188e098cfe9529844ec363e150ab6e735f96fc198c17,md:125:1.00 - 0.005 <= f <= 1.30,1.00|1.30
+N-1809,data/adni/posthoc_b0.md,c1c43e82763e131c8eb36520d7dc3c4faf63808d32ce2e338c6f4109e6517333,none:md:29:| main | 259 | 18 | log R_en (extra-neurite) | 0.8005 |,2.226653977195701
+N-1810,analyses/calibration_multi_te_fitter_output/out/e2_controls.json,bb125995fe684725220fd2f6be51595a5a9a87930f254660c31731606edb6ec8,"expr:len({json:[""D2_m""][""mutations""]})",3
+N-1811,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_c_intra_lo,2.9722030536245003
+N-1812,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_c_intra_hi,3.9339146537657688
+N-1813,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_c_extra_lo,4.692921085041868
+N-1814,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_c_extra_hi,5.410599003212457
+N-1815,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_w_intra_lo,4.129998602357299
+N-1816,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_w_intra_hi,5.3587837315018705
+N-1817,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_w_extra_lo,6.416117780194663
+N-1818,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ms_w_extra_hi,7.391646834873522
+N-1819,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:pv.lower_planned_pct.G1,20.480427046263344
+N-1820,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:pv.lower_planned_pct.G2,20.283725438364613
+N-1821,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,"md:86:0.65,",0.65
+N-1822,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,md:87:0.8,0.8
+N-1823,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:pv.factor_threshold_b.G1,0.9202554445718029
+N-1824,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:pv.factor_threshold_b.G2,0.929179629932864
+N-1825,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:margin.margin,0.7411100919016587
+N-1826,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:power.n80_vs_ref,11
+N-1827,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:power.power_at_8_vs_ref,0.6583779952574088
+N-1828,analyses/adni_derived_values/derived_v61.json,0b7751f5159d08985aef1eb221de03f632d417934c969a810fc2922c246a57a0,json:ratio.G2,1.926490588908516
+N-1829,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-30[1],1.1960537097967454
+N-1830,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-15[1],2.223414663241762
+N-1831,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,expr:1/{json:manuscript.s2_7_opening.Q-30[1]},0.8360828546486744
+N-1832,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,expr:1/{json:manuscript.s2_7_opening.Q-15[1]},0.44975866019611
+N-1833,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:cells.P5|TE102|Q-15.rho_bar,0.9621284231178472
+N-1834,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-30[0],0.6664362855643693
+N-1835,analyses/calibration_multi_te_fitter_output/out/e2_results.json,938044de1dbd1c0d0b4e7e5fc26a806bbac8fa7f8e7a62597934997fbc8207bb,json:manuscript.s2_7_opening.Q-15[0],0.3477283847538859

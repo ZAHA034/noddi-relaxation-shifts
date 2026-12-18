@@ -1,0 +1,44 @@
+{
+ "inputs_sha256": {
+  "rev_v19/adni_results/replication_rep19_2026-12-04.md": "ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174",
+  "rev_v19/adni_results/replication_rep19fm.md": "2f2c1b023583a4ddf878267b01756ba0ddcdcf7e8b5bd8b00f25b451efcaff7d"
+ },
+ "values": {
+  "f_same": 1.0289855072463767,
+  "field_map": {
+   "J_published": null,
+   "J_reproduced": "within prior",
+   "TE": 71.0,
+   "TR": 3400.0,
+   "reached_within_study": [
+    "deep"
+   ],
+   "within_study_readings": {
+    "core": "not reached",
+    "core_deep": "not reached",
+    "core_pv": "not reached",
+    "deep": "within prior",
+    "main": "not reached",
+    "pv": "not reached"
+   }
+  },
+  "replication": {
+   "J_published": "within prior",
+   "J_reproduced": "within prior",
+   "TE": 71.0,
+   "TR": 3400.0,
+   "reached_within_study": [
+    "core_deep",
+    "deep"
+   ],
+   "within_study_readings": {
+    "core": "not reached",
+    "core_deep": "within prior",
+    "core_pv": "not reached",
+    "deep": "within prior",
+    "main": "not reached",
+    "pv": "not reached"
+   }
+  }
+ }
+}

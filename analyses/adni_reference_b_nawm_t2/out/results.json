@@ -1,0 +1,76 @@
+{
+ "plan_sha256": "c17d9a527467529c87b200507cc4ff0fa159a23581af634031671ea46bf03a90",
+ "lesion_pred_sha256": "f45eddaf0131fbfc158adf66287e13a12d1ede1db3771fa89e673f936dc19351",
+ "TE_ms": 71.0,
+ "control_T2_in_en_ms": [
+  82.5,
+  52.0
+ ],
+ "x_svd": 0.0984,
+ "H1": {
+  "Prisma Fit": [
+   -1.124,
+   -1.1541,
+   -1.0939
+  ],
+  "Prisma": [
+   -1.1349,
+   -1.1815,
+   -1.0883
+  ]
+ },
+ "Q1": {
+  "extra": {
+   "B_far": -1.0990402805789556,
+   "B_near": -0.5822443276558351,
+   "per_lesion": [
+    -0.9059507107581913,
+    -1.0990402805789556,
+    -0.9239140952271171,
+    -0.819510719800276,
+    -0.5822443276558351,
+    -0.817764121424007
+   ]
+  },
+  "both": {
+   "B_far": -1.176137546022907,
+   "B_near": -0.6593415930997867,
+   "per_lesion": [
+    -0.983047976202143,
+    -1.176137546022907,
+    -1.0010113606710687,
+    -0.8966079852442276,
+    -0.6593415930997867,
+    -0.8948613868679586
+   ]
+  }
+ },
+ "Q2": {
+  "extra": {
+   "Prisma Fit": {
+    "point": 0.0767791943217162,
+    "interval_low": 0.05181163354427554
+   },
+   "Prisma": {
+    "point": 0.06760205028695054,
+    "interval_low": 0.030069603089941666
+   }
+  },
+  "both": {
+   "Prisma Fit": {
+    "point": 0.23896209968370385,
+    "interval_low": 0.1537255006551277
+   },
+   "Prisma": {
+    "point": 0.2066789890814107,
+    "interval_low": 0.08573091038851999
+   }
+  }
+ },
+ "Q3": {
+  "B_far": -1.2213580574852252,
+  "B_near": -0.7045621045621047
+ },
+ "controls_failed": [],
+ "reading": "If the normal-appearing white matter of these participants had the 9.84 % longer T2 of small vessel disease, reference B would end at -1.18 with the lengthening in both compartments and at -1.10 with it in the extra-neurite compartment only; the deficit stays within reference B unless the extra-neurite T2 of normal-appearing white matter exceeds the control value by 6.8\u20137.7 % or more."
+}

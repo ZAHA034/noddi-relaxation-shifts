@@ -1,0 +1,16 @@
+{
+ "clean_pool": {
+  "result": [
+   {
+    "kind": "test",
+    "slept": 2
+   },
+   {
+    "kind": "test",
+    "slept": 1
+   }
+  ],
+  "pass_": true
+ },
+ "all_pass": true
+}

@@ -1,0 +1,32 @@
+{
+ "description": "CSF noise-floor instrument of plan 18-5 (D4): fitted non-isotropic share phi = mean(b0 (1 - FWF)) / mean(b0) in pure CSF against the CSF SNR (CSF b0 over the noise sigma of one channel), AMICO NODDI with the ADNI processing settings, ADNI-like scheme, single-channel Rician noise, 2000 voxels per level. phi is 0 from the saturated SNR on: a phi at or below phi_at_bound gives only the lower bound snr_lower_bound.",
+ "snr": [
+  4.0,
+  5.7,
+  8.0,
+  11.3,
+  16.0,
+  18.0,
+  20.0,
+  22.6
+ ],
+ "phi": [
+  0.5356901784965341,
+  0.3653532205459442,
+  0.24927576414283517,
+  0.1646497724495913,
+  0.10708909278668151,
+  0.08541942018382223,
+  0.03780883123217401,
+  0.001863599941364682
+ ],
+ "snr_lower_bound": 22.6,
+ "phi_at_bound": 0.001863599941364682,
+ "snr_saturated": 25.4,
+ "source": {
+  "plan_sha256": "e11142f12d2fb5aabefcf7bd50e517c2f565f69fc9b4b9c55b65a8674cb48eb5",
+  "amendments_sha256": "99c105819e5dbfc4a72320acdee48cf0caedd3bf3cecef59d6d67d0089d0cf83",
+  "calibration_sha256": "7e57fde3cbfa4fe7d7c7e5782f23cf21ac4568b7702e03218b260d226dace504",
+  "calibration_A1_sha256": "88a5d5a38005384db177f4ff5f1341a988e7c4cab7ad2b974caa01ef64a182d5"
+ }
+}

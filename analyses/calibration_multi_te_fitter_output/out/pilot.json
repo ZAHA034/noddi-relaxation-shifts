@@ -1,0 +1,272 @@
+{
+ "mode": "real",
+ "K": {
+  "values": {
+   "P5": -0.6983268365621307,
+   "P6": -1.2208650529506146,
+   "P7": -1.1238880167451597
+  },
+  "expected": {
+   "P5": -0.698,
+   "P6": -1.221,
+   "P7": -1.124
+  },
+  "tol": 0.0006,
+  "pass": true
+ },
+ "B0": {
+  "by": {
+   "sub-01|TE72": {
+    "max_abs_map_diff": 0.0,
+    "max_abs_unit_ndi_diff": 0.0,
+    "detail": {
+     "max_abs_NDI": 0.0,
+     "n_finite_mismatch_NDI": 0,
+     "max_abs_ODI": 0.0,
+     "n_finite_mismatch_ODI": 0,
+     "max_abs_FWF": 0.0,
+     "n_finite_mismatch_FWF": 0,
+     "max_abs_map_diff": 0.0,
+     "max_abs_unit_ndi_diff": 0.0,
+     "fast_vs_repo_roi_maxabs": 0.0,
+     "n_units_with_value": 27
+    }
+   }
+  },
+  "tol_map": 1e-06,
+  "tol_unit": 1e-06,
+  "pass": true
+ },
+ "Z": {
+  "by": {
+   "TE72": {
+    "max_abs_dx_unit": 0.0,
+    "max_abs_dndi_voxel": 0.0,
+    "n_measurements": 27
+   }
+  },
+  "max_abs_dx_unit": 0.0,
+  "max_abs_dndi_voxel": 0.0,
+  "tol": 0.0001,
+  "pass": true
+ },
+ "t_split": {
+  "kind": "split",
+  "sub": "sub-01",
+  "te": 72,
+  "B0": {
+   "max_abs_NDI": 0.0,
+   "n_finite_mismatch_NDI": 0,
+   "max_abs_ODI": 0.0,
+   "n_finite_mismatch_ODI": 0,
+   "max_abs_FWF": 0.0,
+   "n_finite_mismatch_FWF": 0,
+   "max_abs_map_diff": 0.0,
+   "max_abs_unit_ndi_diff": 0.0,
+   "fast_vs_repo_roi_maxabs": 0.0,
+   "n_units_with_value": 27
+  },
+  "diag": {
+   "n_domain_vox": 94299,
+   "n_boundary_vox": 5636,
+   "rel_resid_median": 0.06129011979908604,
+   "rel_resid_p95": 0.27615136871826507,
+   "rel_resid_roi_median": 0.08184856921434402,
+   "s0_over_b0mean_median": 0.9997805090681451,
+   "n_negative_y_meas": 9766,
+   "s_ref": 382.35336668775165,
+   "n_s_ref_vox": 19187
+  },
+  "t_fit_s": 36.138853549957275,
+  "t_split_s": 168.40618705749512,
+  "kernel_sha256": "979aab9f920a9aa0e38cd2427065cb6f5b8e1f91d29c8c20820e7cb15363afc8",
+  "wall_s": 490.59193682670593,
+  "units": [
+   "Middle cerebellar peduncle",
+   "Pontine crossing tract (a part of MCP)",
+   "Genu of corpus callosum",
+   "Body of corpus callosum",
+   "Splenium of corpus callosum",
+   "Fornix (column and body of fornix)",
+   "Corticospinal tract",
+   "Medial lemniscus",
+   "Inferior cerebellar peduncle",
+   "Superior cerebellar peduncle",
+   "Cerebral peduncle",
+   "Anterior limb of internal capsule",
+   "Posterior limb of internal capsule",
+   "Retrolenticular part of internal capsule",
+   "Anterior corona radiata",
+   "Superior corona radiata",
+   "Posterior corona radiata",
+   "Posterior thalamic radiation (include optic radiation)",
+   "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)",
+   "External capsule",
+   "Cingulum (cingulate gyrus)",
+   "Cingulum (hippocampus)",
+   "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)",
+   "Superior longitudinal fasciculus",
+   "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)",
+   "Uncinate fasciculus",
+   "Tapetum"
+  ],
+  "unit_labels": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    21,
+    22
+   ],
+   [
+    23,
+    24
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    27,
+    28
+   ],
+   [
+    29,
+    30
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    33,
+    34
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    37,
+    38
+   ],
+   [
+    39,
+    40
+   ],
+   [
+    41,
+    42
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    45,
+    46
+   ],
+   [
+    47,
+    48
+   ]
+  ]
+ },
+ "t_sets": {
+  "kind": "sets",
+  "job": "pilot",
+  "sub": "sub-01",
+  "te": 72,
+  "n": 6,
+  "times": {
+   "Z": 50.07026147842407,
+   "R|P1": 46.87138533592224,
+   "N|base": 57.795156717300415,
+   "N|P1": 50.50192832946777,
+   "Q-d|0|base": 47.706838607788086,
+   "Q-d|0|P1": 47.2629873752594
+  },
+  "wall_s": 301.7476603984833,
+  "job_dir_mb": 50.02126121520996
+ },
+ "estimate": {
+  "per_fit_s": 50.291276733080544,
+  "split_job_s": 490.59193682670593,
+  "split_compute_s": 454.45308327674866,
+  "n_fit_total": 487,
+  "process_h": 8.32977200012516,
+  "wall_h_at_5": 1.6659544000250321,
+  "peak_rss_mb": 2645.6171875,
+  "mem_extrapolated_gb": 12.918052673339844,
+  "disk_gb": {
+   "split_npz_gb": 0.14821150340139866,
+   "y_full_gb": 0.08074963092803955,
+   "per_set_gb": 0.0009645843612296241,
+   "job_dir_gb": 0.04884888790547848,
+   "total_gb": 4.3368255868554115,
+   "rule": "9 × (split.npz + y_full.npy) + 0.4 × split.npz (D2-m unit signals) + 490 sets + 5 × (job folder + 0.3 GB margin)"
+  }
+ },
+ "wall_s": 794.777058839798,
+ "disk_precheck": {
+  "estimate_gb": 4.4,
+  "free_gb": 27.725360870361328,
+  "margin_gb": 10.0,
+  "ok": true
+ },
+ "min_free_gb": 22.226890563964844,
+ "disk_waits": [],
+ "disk_wait_total_s": 0.0,
+ "gate_closed_now": false,
+ "n_waiter_events": 0,
+ "stop_rule": {
+  "max_h": 6,
+  "max_gb": 40,
+  "passes": true,
+  "task_limit_gb": 28,
+  "within_task_limit": true
+ }
+}

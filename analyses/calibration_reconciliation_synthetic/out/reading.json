@@ -1,0 +1,188 @@
+{
+ "plan_reading": {
+  "W|P1": {
+   "B_true_minus_fitted": 0.1825087335824651,
+   "A_true_045_minus_060": -0.2756413832919986
+  },
+  "W|P2": {
+   "B_true_minus_fitted": 0.361425911162214,
+   "A_true_045_minus_060": -0.7556942991796605
+  },
+  "P2b|P1": {
+   "B_true_minus_fitted": 0.28828561746502057,
+   "A_true_045_minus_060": 0.2880139118985232
+  },
+  "P2b|P2": {
+   "B_true_minus_fitted": 0.31927995146011023,
+   "A_true_045_minus_060": 0.14908979450390414
+  }
+ },
+ "means": {
+  "W|TRUE|diffuse": {
+   "within_mean_min": 0.9650711376373244,
+   "within_mean_max": 1.0032765987410524,
+   "between_mean_min": 1.0028343303794913,
+   "between_mean_max": 1.0644867201432004
+  },
+  "W|TRUE|lesion": {
+   "within_mean_min": 0.8513740984194493,
+   "within_mean_max": 0.9223767199218191,
+   "between_mean_min": 0.8305235064701207,
+   "between_mean_max": 0.9369834481615967
+  },
+  "W|FITTED|diffuse": {
+   "within_mean_min": 0.8165520494718728,
+   "within_mean_max": 0.8435389318111867,
+   "between_mean_min": 0.8069109462688523,
+   "between_mean_max": 0.851019870192556
+  },
+  "W|FITTED|lesion": {
+   "within_mean_min": 0.7142920778415405,
+   "within_mean_max": 0.7997580478120193,
+   "between_mean_min": 0.6156330831298418,
+   "between_mean_max": 0.7371813507108462
+  },
+  "W|FOLLOW|diffuse": {
+   "within_mean_min": 1.027501650360594,
+   "within_mean_max": 1.0427631179432777,
+   "between_mean_min": 1.0499171533585439,
+   "between_mean_max": 1.0770731294438733
+  },
+  "W|FOLLOW|lesion": {
+   "within_mean_min": 1.0116481901794772,
+   "within_mean_max": 1.0231054435370202,
+   "between_mean_min": 1.0166717996905659,
+   "between_mean_max": 1.0304768123756423
+  },
+  "P2b|TRUE|diffuse": {
+   "within_mean_min": 0.990483525905805,
+   "within_mean_max": 1.017208021994631,
+   "between_mean_min": 1.0102214496668283,
+   "between_mean_max": 1.0338075599476038
+  },
+  "P2b|TRUE|lesion": {
+   "within_mean_min": 0.8757439086755054,
+   "within_mean_max": 0.9402742425682566,
+   "between_mean_min": 0.8678975762107246,
+   "between_mean_max": 0.9625448754472371
+  },
+  "P2b|FITTED|diffuse": {
+   "within_mean_min": 0.8232449625452836,
+   "within_mean_max": 0.8444770592260908,
+   "between_mean_min": 0.8079150650394379,
+   "between_mean_max": 0.8552831910574812
+  },
+  "P2b|FITTED|lesion": {
+   "within_mean_min": 0.7224109004617034,
+   "within_mean_max": 0.8107003735993381,
+   "between_mean_min": 0.6340671735478994,
+   "between_mean_max": 0.7664613618153187
+  },
+  "P2b|FOLLOW|diffuse": {
+   "within_mean_min": 1.0245785289460332,
+   "within_mean_max": 1.038702984509852,
+   "between_mean_min": 1.0464851520654874,
+   "between_mean_max": 1.064274238242803
+  },
+  "P2b|FOLLOW|lesion": {
+   "within_mean_min": 1.0120380440583487,
+   "within_mean_max": 1.0222686826657328,
+   "between_mean_min": 1.0143439448562641,
+   "between_mean_max": 1.0292967108591413
+  }
+ },
+ "ranges": {
+  "W|TRUE|diffuse": [
+   0.8973983847487631,
+   1.2234874035076022
+  ],
+  "W|TRUE|lesion": [
+   0.8302196595854929,
+   0.9696377128839481
+  ],
+  "W|FITTED|diffuse": [
+   0.7776093714215305,
+   0.9358213067719108
+  ],
+  "W|FITTED|lesion": [
+   0.6839664562891065,
+   0.8404952249252177
+  ],
+  "W|FOLLOW|diffuse": [
+   0.9909240337165007,
+   1.138739425843119
+  ],
+  "W|FOLLOW|lesion": [
+   0.9977339191808667,
+   1.0926811192618489
+  ],
+  "P2b|TRUE|diffuse": [
+   0.9018349200830876,
+   1.33605245702052
+  ],
+  "P2b|TRUE|lesion": [
+   0.8505755501818496,
+   1.0077081835401365
+  ],
+  "P2b|FITTED|diffuse": [
+   0.786728584448409,
+   0.9362355646879426
+  ],
+  "P2b|FITTED|lesion": [
+   0.6728346246139528,
+   0.8311648628956037
+  ],
+  "P2b|FOLLOW|diffuse": [
+   0.980918573722072,
+   1.108857534810433
+  ],
+  "P2b|FOLLOW|lesion": [
+   0.996358698210265,
+   1.0706205783687033
+  ]
+ },
+ "lesion_reach": {
+  "W|TRUE": {
+   "mean": 1.0492754509793034,
+   "min": 1.0164534127477582,
+   "max": 1.0908247113431468,
+   "deficit": 1.124,
+   "levels_reaching": 0
+  },
+  "W|FITTED": {
+   "mean": 0.9215879906117929,
+   "min": 0.9030881388657247,
+   "max": 0.9616710623370477,
+   "deficit": 1.124,
+   "levels_reaching": 0
+  },
+  "W|FOLLOW": {
+   "mean": 1.2342107920189622,
+   "min": 1.2181920740893322,
+   "max": 1.2894717604954797,
+   "deficit": 1.124,
+   "levels_reaching": 10
+  },
+  "P2b|TRUE": {
+   "mean": 1.0723961209203803,
+   "min": 1.0377021712218566,
+   "max": 1.159294919212815,
+   "deficit": 1.124,
+   "levels_reaching": 1
+  },
+  "P2b|FITTED": {
+   "mean": 0.9262493597444618,
+   "min": 0.8885435170402928,
+   "max": 0.9737133894158767,
+   "deficit": 1.124,
+   "levels_reaching": 0
+  },
+  "P2b|FOLLOW": {
+   "mean": 1.2346864137511855,
+   "min": 1.2155576118165232,
+   "max": 1.2828205251567264,
+   "deficit": 1.124,
+   "levels_reaching": 10
+  }
+ }
+}

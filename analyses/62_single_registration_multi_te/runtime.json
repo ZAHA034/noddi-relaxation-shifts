@@ -1,0 +1,5 @@
+{
+ "step2_register_warp_wall_s": 263.4290602207184,
+ "step3_wall_s": 11.482535123825073,
+ "note": "step1 ~3 s, step4 ~ few s; CPU only, FSL single-thread x4 processes"
+}

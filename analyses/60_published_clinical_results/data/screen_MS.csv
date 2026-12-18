@@ -1,0 +1,94 @@
+pmid,first_author_year,short_title,decision,reason,access
+37042392,Seyedmirzaei2023,NODDI in MS systematic review,excluded,review,abstract only
+34272345,Margoni2022b,NODDI paediatric MS NAWM (letter),candidate,full text not accessible; abstract unavailable,not accessible
+34880470,Wood2022,NODDI reveals microstructural changes in MS (news item),excluded,review/commentary,abstract only
+36682110,Jha2023,CNN single-shell to MSMT fODF,excluded,no patients (method),abstract only
+42136987,Wang2026b,NODDI bibliometric analysis,excluded,review,abstract only
+40322777,Zeydan2025,Microglia PET and progression in MS (thalamus),excluded,correlations / grey matter focus; no group means in abstract,abstract only
+37775062,Caranova2023,Systematic review NODDI and DTI in MS,excluded,review,abstract only
+34305785,Zhang2021,Substrates of cognitive impairment in MS,excluded,review,abstract only
+37925602,Stellingwerff2024,Quantitative MR in genetic WM disorders,excluded,not MS (leukodystrophy),abstract only
+34573172,Alotaibi2021,NODDI in MS meta-analysis,excluded,review/meta-analysis (pooled SMD only),abstract only
+37031880,Murray2023,Neural networks predict multi-shell HARDI,excluded,"method study, no group comparison",abstract only
+35173096,Hori2022,Advanced diffusion MR for MS brain and spinal cord,excluded,review,abstract only
+34799405,Preziosa2022,NODDI in MS cortex and cortical lesions,excluded,grey matter only,abstract only
+32745132,Caverzasi2020,Imaging correlates of visual function in MS,excluded,correlation study; no patient-control means,abstract only
+27214558,Caverzasi2016,NODDI colour maps,excluded,qualitative/no group means,abstract only
+31682198,Collorone2020a,Reduced neurite density brain and cervical cord RRMS,candidate,full text not accessible; abstract has no means,not accessible
+35216779,Margoni2022a,NAWM damage in early relapse-onset MS,candidate,full text not accessible; TBSS voxel percentages in abstract,not accessible
+33903905,Collorone2021a,Microstructural and metabolic alterations at first demyelinating event,excluded,no printed means (adjusted coefficients only),full text
+34712236,Radetz2021a,Microstructural integrity and motor cortex excitability,excluded,no printed means (TBSS effect size only),full text
+28244188,Sperl2017,Model-based denoising by spherical deconvolution,excluded,no patient-control study,abstract only
+39763635,Cipriano2025a,Sodium and diffusion MRI metrics in MS,excluded,no printed means (figures/supplement only),full text
+32354707,Lakhani2020,Multicompartment diffusion models in MS,excluded,review,abstract only
+27260699,Calabrese2017,Epilepsy in MS temporal lobe,excluded,grey matter; patient-patient comparison,abstract only
+35478843,Shi2022,WMH bibliometric analysis,excluded,review,abstract only
+34033187,Chen2021a,Topographic NODDI injury in MS,included,rows: T2 lesion vs NAWM; cBH vs T2 lesion; NAWM vs control WM (internal capsule),full text
+34194382,Johnson2021a,NODDI vs SMT maps in MS,excluded,no printed means (voxelwise),full text
+42710457,Lasek2026,Tensor metrics and NODDI in MS classification,excluded,no printed means (AUC only),full text
+28904988,Grussu2017,Neurite dispersion MS spinal cord (post mortem),excluded,ex vivo; spinal cord,abstract only
+37190587,Alghamdi2023,Post-processing modalities of DWI in MS,excluded,review,abstract only
+28560158,By2017,NODDI in cervical cord of MS,excluded,"spinal cord, not brain WM",abstract only
+28676143,Schneider2017a,Multi-shell NODDI pilot MS,candidate,no full text from PMC; abstract has no means,not accessible
+34877533,York2021a,g-ratio and lesion severity newly diagnosed MS,excluded,no printed NDI/ICVF means (g-ratio only),full text
+31515218,Hagiwara2019,"Quantitative synthetic MRI, DTI, NODDI in MS (TBSS)",excluded,no printed means (TBSS maps; abstract only),abstract only
+41757653,Wang2026a,NAWM injury and deep venous hypoxia in MS,included,"rows: NAWM, lesion, WM-global (deep brain WM)",full text
+36201016,Preziosa2023a,NODDI/DTI and cognitive impairment in MS,candidate,full text not accessible,not accessible
+34484098,Gharaylou2021a,Familial MS DTI and NODDI,excluded,no printed means (TBSS maps),full text
+39291169,Danciut2024,Fatigue interoception metacognition WM,excluded,patients only; correlations,abstract only
+34539559,Barletta2021,7T cortical myelin in early MS,excluded,grey matter only,abstract only
+35785345,Yoon2022a,Transcallosal and corticospinal WM disease MS,excluded,no printed means (NDI not different; no values),full text
+35259556,Kato2022a,MS and NMOSD advanced diffusion (WM),candidate,full text not accessible,not accessible
+39766465,Kumar2024,AI methodologies neuro-ophthalmic pathologies,excluded,review,abstract only
+35397753,Storelli2022a,Advanced DWI models WM neurodegeneration MS,candidate,full text not accessible,not accessible
+38520830,VandenBulcke2024a,Multi-shell models MS lesions and periplaques,excluded,no printed means (figure/supplement only),full text
+29409838,Crombe2018,DTI/NODDI hippocampal subfields in EAE mice,excluded,animal,abstract only
+39937068,Caranova2025a,Pre-lesional tissue longitudinal DWI MS,candidate,full text not accessible,not accessible
+30531085,Mustafi2019a,Hybrid diffusion imaging MS lesion/perilesion/NAWM,candidate,"Table 6 is an image, means unreadable; no controls",full text (table image)
+35316545,Andica2022,GM alterations RRMS and NMOSD,excluded,grey matter only,abstract only
+38778455,Huerta2024,7T slowly expanding lesions myelin and NODDI,excluded,lesion-subtype comparison; NODDI p>.27 no means; 7 T,abstract only
+39258257,Jakuszyk2024a,MS and AQP4 NMOSD tractometry,excluded,no printed patient vs control means (MS vs NMOSD only in text),full text
+34922252,Clarke2022,WM tracts overlapping thalamus/putamen in MS,excluded,patients only (tract classes),abstract only
+34383123,Maekawa2022,MS plaques myelin degradation SyMRI/NODDI,excluded,no group comparison (duration regression),abstract only
+41218291,Joseph2025a,Myelin axon inflammation metrics T2 relaxation and diffusion MS,candidate,full text not accessible; correlation study,not accessible
+42637582,Li2026,NODDI U-fiber markers PIRA RRMS,excluded,"prognostic study, no controls",abstract only
+36265199,York2022a,Longitudinal microstructural MRI early RRMS (FutureMS),included,rows: NAWM and WML vs HC WM; patient SD not printed (range only),full text (via fetch tool)
+36865371,Meijboom2022,FutureMS MRI protocol,excluded,"protocol, no data",abstract only
+42049463,Yu2026a,Pediatric demyelinating diseases MS/NMOSD/MOGAD,candidate,full text not accessible,not accessible
+29053798,Granberg2017a,Cortical and WM neuroaxonal pathology early MS,candidate,PMC full text empty; Europe PMC HTTP 500,not accessible
+42686622,Feng2026,MS polygenic risk score UK Biobank,excluded,no patients,abstract only
+29631021,DeSantis2019a,Diffusion MRI MS 7 T and 3 T,candidate,full text not accessible; 7 T and 3 T,not accessible
+33889069,Lu2021,GAMER-MRI MS lesion classification,excluded,classification of lesion vs perilesion; no controls,abstract only
+41673141,Cavallo2026,Microstructure-weighted connectome reproducibility,excluded,no patients,abstract only
+30230112,Luo2019,Remyelination mouse lysolecithin diffusion MRI,excluded,animal,abstract only
+28775058,Hagiwara2017,"Myelin, axon volume fraction and g-ratio in MS",excluded,derived axon volume fraction (not NDI); abstract only,abstract only
+38831519,Lapucci2024,Lesion microstructure NMOSD and MOGAD,excluded,"lesion subtype comparison (typical vs non-typical), no NAWM/control reference; abstract only",abstract only
+39955814,Chen2025a,NODDI in MOGAD and NMOSD,candidate,full text not accessible,not accessible
+41259966,Huang2025,ODI transcriptional patterns NMOSD,excluded,ODI only (no NDI) per abstract,abstract only
+30375114,Schmierer2018a,MRI correlates MS spinal cord (review),excluded,review,abstract only
+33436500,Preziosa2021,Neurite density and cortical T1w/T2w ratio (letter),excluded,cortex,abstract only
+39812706,Preziosa2025,SANDI PRL and core-sign lesions,excluded,"SANDI model, not NODDI",abstract only
+38725151,Krijnen2024a,Thalamic subregion volume loss (SANDI),excluded,"SANDI, grey matter",abstract only
+33360973,Lu2021b,GAMER MRI,excluded,method; not NODDI group means,abstract only
+29373838,Schmierer2018b,Quantifying MS pathology post mortem spinal cord,excluded,review/ex vivo,abstract only
+35713309,Rahmanzadeh2022a,QSM biomarker remyelinated lesions,excluded,"MCMDI model, no printed NAWM/HC means",full text
+37461286,Schiavi2023,SANDI on clinical scanner,excluded,"method, 5 patients",abstract only
+41208452,Shi2025,T1-based stratification of PRL,excluded,lesion-subtype comparison only,abstract only
+36153468,Margoni2023a,SANDI in MS,excluded,"SANDI, not NODDI",abstract only
+29542336,Sowa2019,Restriction spectrum imaging MS,excluded,"RSI, not NODDI",abstract only
+38684744,Barakovic2024,SANDI cortical cellularity MS,excluded,"SANDI, cortex",abstract only
+33693571,Rahmanzadeh2021a,Myelin water and multi-shell diffusion MS,excluded,no printed means (figures),full text
+40850229,Wang2025,Subvoxel QSM lesions,excluded,lesion-subtype comparison only,abstract only
+37274832,Krijnen2023,Grey matter SANDI MS,excluded,"SANDI, grey matter",abstract only
+40850227,Sirito2025,Cladribine vs fingolimod corpus callosum ICVF,excluded,"treatment comparison, no controls",abstract only
+40691883,Krijnen2025a,Cortical SANDI longitudinal,excluded,"SANDI, cortex",abstract only
+42766812,Sacco2026,PRL visibility progressive MS,excluded,lesion-subtype comparison only,abstract only
+37716917,Weeda2024a,WM integrity and GM atrophy early MS,excluded,NDI only as z-scores,full text
+39673156,Krijnen2025b,Cortical lesions SANDI,excluded,"SANDI, cortex",abstract only
+42716710,Chiang2026,SANDI network GM,excluded,"SANDI, grey matter",abstract only
+37093395,Margoni2023b,Voxel-wise multiparametric 3T MRI relapse-onset MS,excluded,"voxelwise ICVf maps, no printed means; abstract only",abstract only
+40377692,Preziosa2025b,New approaches to lesion assessment (review),excluded,review,abstract only
+34875458,Tur2022,SPACE-MS lesion spatial distribution,excluded,no NODDI measurement,abstract only
+43042456,Shao2026,Genetically predicted MRI phenotypes MS,excluded,Mendelian randomisation,abstract only
+42420209,Witt2026,Standard model imaging brain and cord MS,excluded,"SMI model, not NODDI",abstract only
+41005432,Zhuo2026,Periventricular NAWM gradient multiple diseases,excluded,"gradient slopes, not group means; abstract only",abstract only

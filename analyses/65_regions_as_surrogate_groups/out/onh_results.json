@@ -1,0 +1,999 @@
+{
+ "design": {
+  "subjects": 20,
+  "n_by_acq": {
+   "OXF1PRI": 20,
+   "OXF2PRI": 20,
+   "OXF3TRI": 10,
+   "NOT2ING-89": 4,
+   "NOT2ING-98": 16,
+   "NOT4GEP": 9,
+   "OXF4GEP": 9,
+   "NOT1ACH": 20
+  },
+  "te": {
+   "OXF1PRI": 92.0,
+   "OXF2PRI": 92.0,
+   "OXF3TRI": 96.4,
+   "NOT2ING-89": 89.0,
+   "NOT2ING-98": 98.0,
+   "NOT4GEP": 68.0,
+   "OXF4GEP": 69.65,
+   "NOT1ACH": 70.6
+  },
+  "vendor": {
+   "OXF1PRI": "Siemens",
+   "OXF2PRI": "Siemens",
+   "OXF3TRI": "Siemens",
+   "NOT2ING-89": "Philips",
+   "NOT2ING-98": "Philips",
+   "NOT4GEP": "GE",
+   "OXF4GEP": "GE",
+   "NOT1ACH": "Philips"
+  },
+  "subsets": {
+   "b": [
+    [
+     "OXF3TRI",
+     "OXF1PRI",
+     4.4,
+     10
+    ],
+    [
+     "OXF3TRI",
+     "OXF2PRI",
+     4.4,
+     10
+    ],
+    [
+     "NOT2ING-89",
+     "NOT1ACH",
+     18.4,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "NOT1ACH",
+     27.4,
+     16
+    ]
+   ],
+   "a": [
+    [
+     "OXF3TRI",
+     "OXF1PRI",
+     4.4,
+     10
+    ],
+    [
+     "OXF1PRI",
+     "NOT2ING-89",
+     3.0,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "OXF1PRI",
+     6.0,
+     16
+    ],
+    [
+     "OXF1PRI",
+     "NOT4GEP",
+     24.0,
+     9
+    ],
+    [
+     "OXF1PRI",
+     "OXF4GEP",
+     22.35,
+     9
+    ],
+    [
+     "OXF1PRI",
+     "NOT1ACH",
+     21.4,
+     20
+    ],
+    [
+     "OXF3TRI",
+     "OXF2PRI",
+     4.4,
+     10
+    ],
+    [
+     "OXF2PRI",
+     "NOT2ING-89",
+     3.0,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "OXF2PRI",
+     6.0,
+     16
+    ],
+    [
+     "OXF2PRI",
+     "NOT4GEP",
+     24.0,
+     9
+    ],
+    [
+     "OXF2PRI",
+     "OXF4GEP",
+     22.35,
+     9
+    ],
+    [
+     "OXF2PRI",
+     "NOT1ACH",
+     21.4,
+     20
+    ],
+    [
+     "OXF3TRI",
+     "NOT2ING-89",
+     7.4,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "OXF3TRI",
+     1.6,
+     6
+    ],
+    [
+     "OXF3TRI",
+     "NOT1ACH",
+     25.8,
+     10
+    ],
+    [
+     "NOT2ING-89",
+     "NOT1ACH",
+     18.4,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "NOT4GEP",
+     30.0,
+     9
+    ],
+    [
+     "NOT2ING-98",
+     "OXF4GEP",
+     28.35,
+     9
+    ],
+    [
+     "NOT2ING-98",
+     "NOT1ACH",
+     27.4,
+     16
+    ],
+    [
+     "OXF4GEP",
+     "NOT4GEP",
+     1.65,
+     8
+    ],
+    [
+     "NOT1ACH",
+     "NOT4GEP",
+     2.6,
+     9
+    ],
+    [
+     "NOT1ACH",
+     "OXF4GEP",
+     0.95,
+     9
+    ]
+   ],
+   "c": [
+    [
+     "OXF2PRI",
+     "OXF1PRI",
+     0.0,
+     20
+    ],
+    [
+     "OXF1PRI",
+     "NOT2ING-89",
+     3.0,
+     4
+    ],
+    [
+     "OXF2PRI",
+     "NOT2ING-89",
+     3.0,
+     4
+    ],
+    [
+     "NOT2ING-98",
+     "OXF3TRI",
+     1.6,
+     6
+    ],
+    [
+     "OXF4GEP",
+     "NOT4GEP",
+     1.65,
+     8
+    ],
+    [
+     "NOT1ACH",
+     "NOT4GEP",
+     2.6,
+     9
+    ],
+    [
+     "NOT1ACH",
+     "OXF4GEP",
+     0.95,
+     9
+    ]
+   ],
+   "complement_cross_vendor_dTE_ge4": [
+    [
+     "NOT2ING-98",
+     "OXF1PRI",
+     6.0,
+     16
+    ],
+    [
+     "OXF1PRI",
+     "NOT4GEP",
+     24.0,
+     9
+    ],
+    [
+     "OXF1PRI",
+     "OXF4GEP",
+     22.35,
+     9
+    ],
+    [
+     "OXF1PRI",
+     "NOT1ACH",
+     21.4,
+     20
+    ],
+    [
+     "NOT2ING-98",
+     "OXF2PRI",
+     6.0,
+     16
+    ],
+    [
+     "OXF2PRI",
+     "NOT4GEP",
+     24.0,
+     9
+    ],
+    [
+     "OXF2PRI",
+     "OXF4GEP",
+     22.35,
+     9
+    ],
+    [
+     "OXF2PRI",
+     "NOT1ACH",
+     21.4,
+     20
+    ],
+    [
+     "OXF3TRI",
+     "NOT2ING-89",
+     7.4,
+     4
+    ],
+    [
+     "OXF3TRI",
+     "NOT1ACH",
+     25.8,
+     10
+    ],
+    [
+     "NOT2ING-98",
+     "NOT4GEP",
+     30.0,
+     9
+    ],
+    [
+     "NOT2ING-98",
+     "OXF4GEP",
+     28.35,
+     9
+    ]
+   ]
+  },
+  "all_pairs": [
+   {
+    "long": "OXF2PRI",
+    "short": "OXF1PRI",
+    "dTE": 0.0,
+    "same_vendor": true,
+    "n_common": 20
+   },
+   {
+    "long": "OXF3TRI",
+    "short": "OXF1PRI",
+    "dTE": 4.4,
+    "same_vendor": true,
+    "n_common": 10
+   },
+   {
+    "long": "OXF1PRI",
+    "short": "NOT2ING-89",
+    "dTE": 3.0,
+    "same_vendor": false,
+    "n_common": 4
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "OXF1PRI",
+    "dTE": 6.0,
+    "same_vendor": false,
+    "n_common": 16
+   },
+   {
+    "long": "OXF1PRI",
+    "short": "NOT4GEP",
+    "dTE": 24.0,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "OXF1PRI",
+    "short": "OXF4GEP",
+    "dTE": 22.35,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "OXF1PRI",
+    "short": "NOT1ACH",
+    "dTE": 21.4,
+    "same_vendor": false,
+    "n_common": 20
+   },
+   {
+    "long": "OXF3TRI",
+    "short": "OXF2PRI",
+    "dTE": 4.4,
+    "same_vendor": true,
+    "n_common": 10
+   },
+   {
+    "long": "OXF2PRI",
+    "short": "NOT2ING-89",
+    "dTE": 3.0,
+    "same_vendor": false,
+    "n_common": 4
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "OXF2PRI",
+    "dTE": 6.0,
+    "same_vendor": false,
+    "n_common": 16
+   },
+   {
+    "long": "OXF2PRI",
+    "short": "NOT4GEP",
+    "dTE": 24.0,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "OXF2PRI",
+    "short": "OXF4GEP",
+    "dTE": 22.35,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "OXF2PRI",
+    "short": "NOT1ACH",
+    "dTE": 21.4,
+    "same_vendor": false,
+    "n_common": 20
+   },
+   {
+    "long": "OXF3TRI",
+    "short": "NOT2ING-89",
+    "dTE": 7.4,
+    "same_vendor": false,
+    "n_common": 4
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "OXF3TRI",
+    "dTE": 1.6,
+    "same_vendor": false,
+    "n_common": 6
+   },
+   {
+    "long": "OXF3TRI",
+    "short": "NOT1ACH",
+    "dTE": 25.8,
+    "same_vendor": false,
+    "n_common": 10
+   },
+   {
+    "long": "NOT2ING-89",
+    "short": "NOT1ACH",
+    "dTE": 18.4,
+    "same_vendor": true,
+    "n_common": 4
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "NOT4GEP",
+    "dTE": 30.0,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "OXF4GEP",
+    "dTE": 28.35,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "NOT2ING-98",
+    "short": "NOT1ACH",
+    "dTE": 27.4,
+    "same_vendor": true,
+    "n_common": 16
+   },
+   {
+    "long": "OXF4GEP",
+    "short": "NOT4GEP",
+    "dTE": 1.65,
+    "same_vendor": true,
+    "n_common": 8
+   },
+   {
+    "long": "NOT1ACH",
+    "short": "NOT4GEP",
+    "dTE": 2.6,
+    "same_vendor": false,
+    "n_common": 9
+   },
+   {
+    "long": "NOT1ACH",
+    "short": "OXF4GEP",
+    "dTE": 0.95,
+    "same_vendor": false,
+    "n_common": 9
+   }
+  ]
+ },
+ "reliability": {
+  "slope_corr_between_participants_COMMON": [
+   [
+    1.0,
+    0.7789530469688061,
+    0.780439010698279
+   ],
+   [
+    0.778953046968806,
+    1.0,
+    0.7040974065176406
+   ],
+   [
+    0.7804390106982791,
+    0.7040974065176406,
+    1.0
+   ]
+  ],
+  "slope_corr_between_participants_ORIGINAL": [
+   [
+    1.0,
+    0.844955375880189,
+    0.770111027570392
+   ],
+   [
+    0.844955375880189,
+    1.0,
+    0.6675153424464273
+   ],
+   [
+    0.770111027570392,
+    0.6675153424464272,
+    1.0
+   ]
+  ],
+  "mean_pairwise_r_COMMON": 0.7544964880615753,
+  "spearman_brown_3_mean_COMMON": 0.9021505782300866
+ },
+ "beta_summary": {
+  "x_COMMON": {
+   "sd": 0.00290661303781998,
+   "mean": 0.007844994731040143,
+   "values": {
+    "Anterior corona radiata": 0.006577567042683229,
+    "Anterior limb of internal capsule": 0.010863739728823462,
+    "Body of corpus callosum": 0.0077278068838825915,
+    "Cerebral peduncle": 0.010134601795160042,
+    "Cingulum (cingulate gyrus)": 0.008596916507367503,
+    "Cingulum (hippocampus)": 0.008822080771028534,
+    "Corticospinal tract": 0.011061483959496255,
+    "External capsule": 0.00514359098565798,
+    "Fornix (column and body of fornix)": 0.0022329199898369553,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 0.009742909092624537,
+    "Genu of corpus callosum": 0.01140079673327677,
+    "Inferior cerebellar peduncle": 0.00738412301852294,
+    "Medial lemniscus": 0.009577206888796864,
+    "Middle cerebellar peduncle": 0.005970691287745678,
+    "Pontine crossing tract (a part of MCP)": 0.014867845780967408,
+    "Posterior corona radiata": 0.004981695128413683,
+    "Posterior limb of internal capsule": 0.009316220696876798,
+    "Posterior thalamic radiation (include optic radiation)": 0.006145823113598042,
+    "Retrolenticular part of internal capsule": 0.007404926135636164,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 0.006462511129573894,
+    "Splenium of corpus callosum": 0.012520793883190417,
+    "Superior cerebellar peduncle": 0.00847432556961813,
+    "Superior corona radiata": 0.006133441758838061,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 0.004745742023657358,
+    "Superior longitudinal fasciculus": 0.007021724440833783,
+    "Tapetum": 0.0028231290432808847,
+    "Uncinate fasciculus": 0.005680244348695854
+   }
+  },
+  "x_ORIGINAL": {
+   "sd": 0.0027778302364907274,
+   "mean": 0.008353368702221555,
+   "values": {
+    "Anterior corona radiata": 0.006578916390236685,
+    "Anterior limb of internal capsule": 0.0116360314774372,
+    "Body of corpus callosum": 0.00788092649083131,
+    "Cerebral peduncle": 0.011408836425033653,
+    "Cingulum (cingulate gyrus)": 0.008926044586634,
+    "Cingulum (hippocampus)": 0.00918723851857104,
+    "Corticospinal tract": 0.012917617611246712,
+    "External capsule": 0.005361083942169234,
+    "Fornix (column and body of fornix)": 0.004121139413441941,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 0.009922241563245808,
+    "Genu of corpus callosum": 0.011410855289099445,
+    "Inferior cerebellar peduncle": 0.007428791579016374,
+    "Medial lemniscus": 0.009624370705161837,
+    "Middle cerebellar peduncle": 0.00974976043108041,
+    "Pontine crossing tract (a part of MCP)": 0.014571741340831218,
+    "Posterior corona radiata": 0.004726791755566238,
+    "Posterior limb of internal capsule": 0.009760671169200931,
+    "Posterior thalamic radiation (include optic radiation)": 0.006250948091986164,
+    "Retrolenticular part of internal capsule": 0.007775306256238994,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 0.006910529698705953,
+    "Splenium of corpus callosum": 0.012485455866497628,
+    "Superior cerebellar peduncle": 0.007641065805721482,
+    "Superior corona radiata": 0.005885775479481509,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 0.004757250744872757,
+    "Superior longitudinal fasciculus": 0.006877446091661482,
+    "Tapetum": 0.006350945286294767,
+    "Uncinate fasciculus": 0.005393172949717192
+   }
+  },
+  "ndi_COMMON": {
+   "sd": 0.00048627377311515383,
+   "mean": 0.001616133862930069,
+   "values": {
+    "Anterior corona radiata": 0.0015054780694227377,
+    "Anterior limb of internal capsule": 0.0021376401185989376,
+    "Body of corpus callosum": 0.0015453517673507562,
+    "Cerebral peduncle": 0.0017493372635235841,
+    "Cingulum (cingulate gyrus)": 0.0018915856286646823,
+    "Cingulum (hippocampus)": 0.002126271082531837,
+    "Corticospinal tract": 0.0018841056596665146,
+    "External capsule": 0.0012505822474994342,
+    "Fornix (column and body of fornix)": 0.0005004078268058706,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 0.0022252499820694075,
+    "Genu of corpus callosum": 0.002212159501181708,
+    "Inferior cerebellar peduncle": 0.0015160071944433553,
+    "Medial lemniscus": 0.0020481493383172947,
+    "Middle cerebellar peduncle": 0.0011251776937454448,
+    "Pontine crossing tract (a part of MCP)": 0.002680566362918369,
+    "Posterior corona radiata": 0.0011956942105104042,
+    "Posterior limb of internal capsule": 0.0017522500975737487,
+    "Posterior thalamic radiation (include optic radiation)": 0.0014724509110526415,
+    "Retrolenticular part of internal capsule": 0.0016790721506353403,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 0.0015553809229343647,
+    "Splenium of corpus callosum": 0.002007213518733068,
+    "Superior cerebellar peduncle": 0.0016627514882693196,
+    "Superior corona radiata": 0.0013164122544583802,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 0.0010438691647279826,
+    "Superior longitudinal fasciculus": 0.0015025937604525724,
+    "Tapetum": 0.0006715881446051216,
+    "Uncinate fasciculus": 0.0013782679384189936
+   }
+  }
+ },
+ "beta_corr_COMMON_vs_ORIGINAL": 0.92745855918579,
+ "beta_corr_x_vs_level": 0.7068655494918263,
+ "results": {
+  "x_b_COMMON_primary": {
+   "n_pairs": 4,
+   "b": 1.1688119408478386,
+   "b_pairs_check": 1.1688119408478392,
+   "rho_spearman_mean": 0.4942002442002442,
+   "kendall_pooled": 0.36846325544133013,
+   "perm_p_b_onesided": 9.99950002499875e-05,
+   "perm_p_b_twosided": 9.99950002499875e-05,
+   "perm_null_b_sd": 0.32155832331753836,
+   "perm_null_b_q": [
+    -0.610213069019475,
+    0.6380566220510897
+   ],
+   "perm_p_spearman_onesided": 0.0002999850007499625,
+   "perm_p_kendall_onesided": 0.0004997501249375312,
+   "boot_b_ci95": [
+    0.589980486231897,
+    1.3987371011467826
+   ],
+   "boot_b_sd": 0.2241527129382253,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 3.545,
+   "boot_spearman_ci95": [
+    0.30299654049654046,
+    0.5332799145299145
+   ],
+   "boot_kendall_ci95": [
+    0.24510952509195866,
+    0.3892149233591348
+   ],
+   "joint_boot_b_ci95": [
+    0.5020386951102125,
+    1.35585498247222
+   ],
+   "level_controlled": {
+    "b_beta": 0.8944302053000716,
+    "perm_p_onesided": 0.000999000999000999
+   }
+  },
+  "x_a_COMMON": {
+   "n_pairs": 22,
+   "b": 0.4752924796043026,
+   "b_pairs_check": 0.47529247960430054,
+   "rho_spearman_mean": 0.15320790320790317,
+   "kendall_pooled": 0.1166594677472282,
+   "perm_p_b_onesided": 0.00034998250087495624,
+   "perm_p_b_twosided": 0.000599970001499925,
+   "perm_null_b_sd": 0.15055573501587113,
+   "perm_null_b_q": [
+    -0.2901855173156243,
+    0.29578342536585905
+   ],
+   "perm_p_spearman_onesided": 0.009299535023248838,
+   "perm_p_kendall_onesided": 0.0014992503748125937,
+   "boot_b_ci95": [
+    0.3352720338797527,
+    0.5913493878397987
+   ],
+   "boot_b_sd": 0.06575755399310762,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 20.057,
+   "boot_spearman_ci95": [
+    0.10103438228438229,
+    0.27133699633699637
+   ],
+   "boot_kendall_ci95": [
+    0.08401118092337442,
+    0.173318766880426
+   ],
+   "joint_boot_b_ci95": [
+    0.29492475089819914,
+    0.5688091964027001
+   ],
+   "level_controlled": {
+    "b_beta": 0.2022556957075028,
+    "perm_p_onesided": 0.04195804195804196
+   }
+  },
+  "x_complement_COMMON": {
+   "n_pairs": 12,
+   "b": 0.3716681709116097,
+   "b_pairs_check": 0.3716681709116094,
+   "rho_spearman_mean": 0.14886039886039884,
+   "kendall_pooled": 0.10842517296694644,
+   "perm_p_b_onesided": 0.0011499425028748563,
+   "perm_p_b_twosided": 0.0018499075046247689,
+   "perm_null_b_sd": 0.1301094301250801,
+   "perm_null_b_q": [
+    -0.24812520938745183,
+    0.2533583663151455
+   ],
+   "perm_p_spearman_onesided": 0.034298285085745714,
+   "perm_p_kendall_onesided": 0.013993003498250875,
+   "boot_b_ci95": [
+    0.24531030940789497,
+    0.49972041511929016
+   ],
+   "boot_b_sd": 0.06488055067831397,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 11.5155,
+   "boot_spearman_ci95": [
+    0.0939649470899471,
+    0.24708902208902211
+   ],
+   "boot_kendall_ci95": [
+    0.06193345865618257,
+    0.1643793118796422
+   ],
+   "level_controlled": {
+    "b_beta": 0.10796987702781823,
+    "perm_p_onesided": 0.14485514485514486
+   }
+  },
+  "x_c_COMMON_descriptive": {
+   "n_pairs": 7,
+   "b": -6.176722278085004,
+   "b_pairs_check": -6.17672227808504,
+   "rho_spearman_mean": -0.043956043956044,
+   "kendall_pooled": -0.10140353864475606
+  },
+  "x_b_ORIGINAL_E1": {
+   "n_pairs": 4,
+   "b": 1.3011859237816672,
+   "b_pairs_check": 1.301185923781667,
+   "rho_spearman_mean": 0.5415140415140415,
+   "kendall_pooled": 0.40279752307795863,
+   "perm_p_b_onesided": 4.999750012499375e-05,
+   "perm_p_b_twosided": 4.999750012499375e-05,
+   "perm_null_b_sd": 0.3388628552965539,
+   "perm_null_b_q": [
+    -0.6371474528003516,
+    0.6706427122451819
+   ],
+   "perm_p_spearman_onesided": 4.999750012499375e-05,
+   "perm_p_kendall_onesided": 0.0004997501249375312,
+   "boot_b_ci95": [
+    0.7107936470882955,
+    1.5064672304092264
+   ],
+   "boot_b_sd": 0.23241964749692773,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 3.54775,
+   "boot_spearman_ci95": [
+    0.3597883597883598,
+    0.5746871184371184
+   ],
+   "boot_kendall_ci95": [
+    0.28390409632649927,
+    0.4144096325444299
+   ]
+  },
+  "x_a_ORIGINAL_E1": {
+   "n_pairs": 22,
+   "b": 0.5118396662870455,
+   "b_pairs_check": 0.511839666287043,
+   "rho_spearman_mean": 0.15442890442890445,
+   "kendall_pooled": 0.12212956127178948,
+   "perm_p_b_onesided": 9.99950002499875e-05,
+   "perm_p_b_twosided": 0.000199990000499975,
+   "perm_null_b_sd": 0.15742983059174004,
+   "perm_null_b_q": [
+    -0.302612963013876,
+    0.31397792188477797
+   ],
+   "perm_p_spearman_onesided": 0.008599570021498925,
+   "perm_p_kendall_onesided": 0.001999000499750125,
+   "boot_b_ci95": [
+    0.35122161656800166,
+    0.6423433428693481
+   ],
+   "boot_b_sd": 0.0747745165315453,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 19.96475,
+   "boot_spearman_ci95": [
+    0.09821831607545892,
+    0.28503595170261836
+   ],
+   "boot_kendall_ci95": [
+    0.08410073855458211,
+    0.18947034113417754
+   ]
+  },
+  "ndi_b_COMMON_secondary": {
+   "n_pairs": 4,
+   "b": 1.1789887782716426,
+   "b_pairs_check": 1.1789887782716404,
+   "rho_spearman_mean": 0.40399877899877895,
+   "kendall_pooled": 0.29794446770921673,
+   "perm_p_b_onesided": 0.00034998250087495624,
+   "perm_p_b_twosided": 0.000999950002499875,
+   "perm_null_b_sd": 0.3745400419764229,
+   "perm_null_b_q": [
+    -0.7260374202158345,
+    0.7126525521023731
+   ],
+   "perm_p_spearman_onesided": 0.002849857507124644,
+   "perm_p_kendall_onesided": 0.0014992503748125937,
+   "boot_b_ci95": [
+    0.48473249765004495,
+    1.4986207190414804
+   ],
+   "boot_b_sd": 0.2848797495412919,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 3.54275,
+   "boot_spearman_ci95": [
+    0.2091982091982092,
+    0.4348799348799348
+   ],
+   "boot_kendall_ci95": [
+    0.17394567450562412,
+    0.3275312942193188
+   ]
+  },
+  "ndi_a_COMMON_secondary": {
+   "n_pairs": 22,
+   "b": 0.43923846791400745,
+   "b_pairs_check": 0.4392384679140068,
+   "rho_spearman_mean": 0.10273060273060274,
+   "kendall_pooled": 0.07924691568718246,
+   "perm_p_b_onesided": 0.0050497475126243686,
+   "perm_p_b_twosided": 0.009899505024748763,
+   "perm_null_b_sd": 0.17739503123219166,
+   "perm_null_b_q": [
+    -0.3440848773354844,
+    0.34627448997599114
+   ],
+   "perm_p_spearman_onesided": 0.0583970801459927,
+   "perm_p_kendall_onesided": 0.031984007996002,
+   "boot_b_ci95": [
+    0.28034494017123135,
+    0.5697988377407639
+   ],
+   "boot_b_sd": 0.07547953784799964,
+   "boot_n_nan": 0,
+   "boot_mean_pairs_kept": 19.991,
+   "boot_spearman_ci95": [
+    0.057182400932400936,
+    0.2015694953194953
+   ],
+   "boot_kendall_ci95": [
+    0.05496406914622728,
+    0.12483686231519789
+   ]
+  }
+ },
+ "E4_te_label_perm_a": {
+  "b_obs": 0.4752924796043027,
+  "n_perm": 40320,
+  "p_onesided": 0.14330357142857142,
+  "null_sd": 0.39073792375519406,
+  "null_q": [
+   -0.6977648554272246,
+   0.6683307935591606
+  ]
+ },
+ "c_sign_flip_placebo": {
+  "n": 128,
+  "sd": 0.38428508096762787,
+  "q": [
+   -0.6517628463245143,
+   0.6517628463245144
+  ],
+  "note": "fictitious |dTE|=20 ms, random sign, all 2^k signs; observed c-set slope with real dTE in results.x_c_COMMON_descriptive.b"
+ },
+ "D_scale": {
+  "x_b": {
+   "n_pairs": 4,
+   "participant_mean_D": {
+    "mean": 0.012141264490077179,
+    "sd": 0.15177452177759193,
+    "rms": 0.15225937003756038
+   },
+   "single_participant_D": {
+    "mean": 0.006926475539022474,
+    "sd": 0.20717064505620142,
+    "rms": 0.2072864014748562,
+    "n": 14040
+   }
+  },
+  "ndi_b": {
+   "n_pairs": 4,
+   "participant_mean_D": {
+    "mean": 0.0018024868385424187,
+    "sd": 0.031389504854840995,
+    "rms": 0.03144121457315548
+   },
+   "single_participant_D": {
+    "mean": 0.0007179596797805763,
+    "sd": 0.043230891762556366,
+    "rms": 0.04323685313118491,
+    "n": 14040
+   }
+  },
+  "x_a": {
+   "n_pairs": 22,
+   "participant_mean_D": {
+    "mean": -0.00037081012541979955,
+    "sd": 0.16198285388046157,
+    "rms": 0.1619832783080034
+   },
+   "single_participant_D": {
+    "mean": 0.0016220995591468813,
+    "sd": 0.21054242216172664,
+    "rms": 0.2105486707075267,
+    "n": 77220
+   }
+  },
+  "ndi_a": {
+   "n_pairs": 22,
+   "participant_mean_D": {
+    "mean": -0.00034062245325665704,
+    "sd": 0.033113965635510736,
+    "rms": 0.03311571747320974
+   },
+   "single_participant_D": {
+    "mean": -1.2359575902627412e-06,
+    "sd": 0.0438438267767788,
+    "rms": 0.043843826794199625,
+    "n": 77220
+   }
+  },
+  "x_c": {
+   "n_pairs": 7,
+   "participant_mean_D": {
+    "mean": -0.008336601099677085,
+    "sd": 0.16594068029021794,
+    "rms": 0.16614995724668563
+   },
+   "single_participant_D": {
+    "mean": 0.0002179833081245124,
+    "sd": 0.18901622782504646,
+    "rms": 0.1890163535198277,
+    "n": 21060
+   }
+  },
+  "ndi_c": {
+   "n_pairs": 7,
+   "participant_mean_D": {
+    "mean": -0.001666781236045229,
+    "sd": 0.0340382681569735,
+    "rms": 0.03407905307978596
+   },
+   "single_participant_D": {
+    "mean": 6.0659823244703584e-05,
+    "sd": 0.04033041834432949,
+    "rms": 0.04033046396265216,
+    "n": 21060
+   }
+  },
+  "x_complement_cross_vendor_dTE_ge4": {
+   "n_pairs": 12,
+   "participant_mean_D": {
+    "mean": 0.0005869019033452352,
+    "sd": 0.15602329574719495,
+    "rms": 0.15602439959718098
+   },
+   "single_participant_D": {
+    "mean": 0.0012493842871635359,
+    "sd": 0.20755337591480288,
+    "rms": 0.2075571362654835,
+    "n": 49140
+   }
+  },
+  "ndi_complement_cross_vendor_dTE_ge4": {
+   "n_pairs": 12,
+   "participant_mean_D": {
+    "mean": -0.00014475772431996425,
+    "sd": 0.031738419019473676,
+    "rms": 0.03173874913499962
+   },
+   "single_participant_D": {
+    "mean": -4.7487768732600614e-05,
+    "sd": 0.04291131698726528,
+    "rms": 0.042911343263404615,
+    "n": 49140
+   }
+  }
+ },
+ "wall_s": 145.5414595603943
+}

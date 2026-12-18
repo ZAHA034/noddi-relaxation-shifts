@@ -1,0 +1,1442 @@
+{
+ "G1.te": {
+  "id": "N-1304",
+  "shown": "71"
+ },
+ "G1.n_group": {
+  "id": "N-1305",
+  "shown": "296"
+ },
+ "G2.te": {
+  "id": "N-1306",
+  "shown": "71"
+ },
+ "G2.n_group": {
+  "id": "N-1307",
+  "shown": "175"
+ },
+ "level.primary": {
+  "id": "N-1308",
+  "shown": "97.5"
+ },
+ "level.secondary": {
+  "id": "N-1309",
+  "shown": "98.75"
+ },
+ "min_group": {
+  "id": "N-1310",
+  "shown": "20"
+ },
+ "n_entered": {
+  "id": "N-1311",
+  "shown": "475"
+ },
+ "final.CN": {
+  "id": "N-1312",
+  "shown": "273"
+ },
+ "final.MCI": {
+  "id": "N-1313",
+  "shown": "105"
+ },
+ "final.Dementia": {
+  "id": "N-1314",
+  "shown": "29"
+ },
+ "final.no diagnosis": {
+  "id": "N-1315",
+  "shown": "43"
+ },
+ "final.total": {
+  "id": "N-1316",
+  "shown": "450"
+ },
+ "excl.CN": {
+  "id": "N-1317",
+  "shown": "4.5"
+ },
+ "excl.MCI": {
+  "id": "N-1318",
+  "shown": "5.4"
+ },
+ "excl.maxdiff": {
+  "id": "N-1319",
+  "shown": "0.9"
+ },
+ "pc.md": {
+  "id": "N-1320",
+  "shown": "3.0 × 10⁻⁴"
+ },
+ "pc.n": {
+  "id": "N-1321",
+  "shown": "428"
+ },
+ "motion.med": {
+  "id": "N-1322",
+  "shown": "0.31"
+ },
+ "eye.n": {
+  "id": "N-1323",
+  "shown": "31"
+ },
+ "eye.fail": {
+  "id": "N-1324",
+  "shown": "0"
+ },
+ "eye.random": {
+  "id": "N-1325",
+  "shown": "20"
+ },
+ "ucd.n": {
+  "id": "N-1326",
+  "shown": "392"
+ },
+ "ucd.rho": {
+  "id": "N-1327",
+  "shown": "0.94"
+ },
+ "ucd.lin": {
+  "id": "N-1328",
+  "shown": "0.68"
+ },
+ "ucd.ratio": {
+  "id": "N-1329",
+  "shown": "3.2"
+ },
+ "reg.pass": {
+  "id": "N-1330",
+  "shown": "466"
+ },
+ "reg.fail": {
+  "id": "N-1331",
+  "shown": "9"
+ },
+ "reg.trans_mm": {
+  "id": "N-1332",
+  "shown": "1.53"
+ },
+ "reg.rot_deg": {
+  "id": "N-1333",
+  "shown": "1.17"
+ },
+ "reg.dice": {
+  "id": "N-1334",
+  "shown": "0.91"
+ },
+ "G1.H1.est": {
+  "id": "N-1335",
+  "shown": "−1.124"
+ },
+ "G1.H1.lo": {
+  "id": "N-1336",
+  "shown": "−1.154"
+ },
+ "G1.H1.hi": {
+  "id": "N-1337",
+  "shown": "−1.094"
+ },
+ "G1.H1.n": {
+  "id": "N-1338",
+  "shown": "259"
+ },
+ "G1.H1.reading": {
+  "id": null,
+  "shown": "direction agrees"
+ },
+ "G1.H1.centres": {
+  "id": "N-1339",
+  "shown": "18"
+ },
+ "G1.H1.raw": {
+  "id": "N-1340",
+  "shown": "−0.27"
+ },
+ "G1.H2.est": {
+  "id": "N-1341",
+  "shown": "−0.094"
+ },
+ "G1.H2.lo": {
+  "id": "N-1342",
+  "shown": "−0.213"
+ },
+ "G1.H2.hi": {
+  "id": "N-1343",
+  "shown": "0.026"
+ },
+ "G1.H2.n": {
+  "id": "N-1344",
+  "shown": "246"
+ },
+ "G1.H2.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G1.H2.centres": {
+  "id": "N-1345",
+  "shown": "18"
+ },
+ "G1.H3.est": {
+  "id": "N-1346",
+  "shown": "0.859"
+ },
+ "G1.H3.lo": {
+  "id": "N-1347",
+  "shown": "0.804"
+ },
+ "G1.H3.hi": {
+  "id": "N-1348",
+  "shown": "0.914"
+ },
+ "G1.H3.n": {
+  "id": "N-1349",
+  "shown": "259"
+ },
+ "G1.H3.reading": {
+  "id": null,
+  "shown": "direction agrees"
+ },
+ "G1.H4.est": {
+  "id": "N-1350",
+  "shown": "−0.005"
+ },
+ "G1.H4.lo": {
+  "id": "N-1351",
+  "shown": "−0.138"
+ },
+ "G1.H4.hi": {
+  "id": "N-1352",
+  "shown": "0.127"
+ },
+ "G1.H4.n": {
+  "id": "N-1353",
+  "shown": "246"
+ },
+ "G1.H4.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G1.H5.est": {
+  "id": "N-1354",
+  "shown": "−0.027"
+ },
+ "G1.H5.lo": {
+  "id": "N-1355",
+  "shown": "−0.065"
+ },
+ "G1.H5.hi": {
+  "id": "N-1356",
+  "shown": "0.011"
+ },
+ "G1.H5.n": {
+  "id": "N-1357",
+  "shown": "246"
+ },
+ "G1.H5.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G1.H6.est": {
+  "id": "N-1358",
+  "shown": "0.030"
+ },
+ "G1.H6.lo": {
+  "id": "N-1359",
+  "shown": "−0.028"
+ },
+ "G1.H6.hi": {
+  "id": "N-1360",
+  "shown": "0.088"
+ },
+ "G1.H6.n": {
+  "id": "N-1361",
+  "shown": "246"
+ },
+ "G1.H6.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G2.H1.est": {
+  "id": "N-1362",
+  "shown": "−1.135"
+ },
+ "G2.H1.lo": {
+  "id": "N-1363",
+  "shown": "−1.181"
+ },
+ "G2.H1.hi": {
+  "id": "N-1364",
+  "shown": "−1.088"
+ },
+ "G2.H1.n": {
+  "id": "N-1365",
+  "shown": "165"
+ },
+ "G2.H1.reading": {
+  "id": null,
+  "shown": "direction agrees"
+ },
+ "G2.H1.centres": {
+  "id": "N-1366",
+  "shown": "15"
+ },
+ "G2.H1.raw": {
+  "id": "N-1367",
+  "shown": "−0.27"
+ },
+ "G2.H2.est": {
+  "id": "N-1368",
+  "shown": "−0.142"
+ },
+ "G2.H2.lo": {
+  "id": "N-1369",
+  "shown": "−0.298"
+ },
+ "G2.H2.hi": {
+  "id": "N-1370",
+  "shown": "0.013"
+ },
+ "G2.H2.n": {
+  "id": "N-1371",
+  "shown": "159"
+ },
+ "G2.H2.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G2.H2.centres": {
+  "id": "N-1372",
+  "shown": "15"
+ },
+ "G2.H3.est": {
+  "id": "N-1373",
+  "shown": "0.905"
+ },
+ "G2.H3.lo": {
+  "id": "N-1374",
+  "shown": "0.847"
+ },
+ "G2.H3.hi": {
+  "id": "N-1375",
+  "shown": "0.963"
+ },
+ "G2.H3.n": {
+  "id": "N-1376",
+  "shown": "165"
+ },
+ "G2.H3.reading": {
+  "id": null,
+  "shown": "direction agrees"
+ },
+ "G2.H4.est": {
+  "id": "N-1377",
+  "shown": "0.005"
+ },
+ "G2.H4.lo": {
+  "id": "N-1378",
+  "shown": "−0.237"
+ },
+ "G2.H4.hi": {
+  "id": "N-1379",
+  "shown": "0.246"
+ },
+ "G2.H4.n": {
+  "id": "N-1380",
+  "shown": "159"
+ },
+ "G2.H4.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G2.H5.est": {
+  "id": "N-1381",
+  "shown": "−0.027"
+ },
+ "G2.H5.lo": {
+  "id": "N-1382",
+  "shown": "−0.113"
+ },
+ "G2.H5.hi": {
+  "id": "N-1383",
+  "shown": "0.058"
+ },
+ "G2.H5.n": {
+  "id": "N-1384",
+  "shown": "159"
+ },
+ "G2.H5.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "G2.H6.est": {
+  "id": "N-1385",
+  "shown": "0.016"
+ },
+ "G2.H6.lo": {
+  "id": "N-1386",
+  "shown": "−0.056"
+ },
+ "G2.H6.hi": {
+  "id": "N-1387",
+  "shown": "0.088"
+ },
+ "G2.H6.n": {
+  "id": "N-1388",
+  "shown": "159"
+ },
+ "G2.H6.reading": {
+  "id": null,
+  "shown": "cannot be decided"
+ },
+ "H1.n_total": {
+  "id": "N-1389",
+  "shown": "424"
+ },
+ "G1.dx.CN": {
+  "id": "N-1390",
+  "shown": "148"
+ },
+ "G1.dx.MCI": {
+  "id": "N-1391",
+  "shown": "78"
+ },
+ "G1.dx.Dementia": {
+  "id": "N-1392",
+  "shown": "20"
+ },
+ "G2.dx.CN": {
+  "id": "N-1393",
+  "shown": "123"
+ },
+ "G2.dx.MCI": {
+  "id": "N-1394",
+  "shown": "27"
+ },
+ "G2.dx.Dementia": {
+  "id": "N-1395",
+  "shown": "9"
+ },
+ "G1.ndi_nawm": {
+  "id": "N-1396",
+  "shown": "0.56"
+ },
+ "G1.ndi_wmh": {
+  "id": "N-1397",
+  "shown": "0.30"
+ },
+ "G2.ndi_nawm": {
+  "id": "N-1398",
+  "shown": "0.56"
+ },
+ "G2.ndi_wmh": {
+  "id": "N-1399",
+  "shown": "0.29"
+ },
+ "G1.H1.s": {
+  "id": "N-1400",
+  "shown": "−15.8"
+ },
+ "G1.H1.t2en": {
+  "id": "N-1401",
+  "shown": "294"
+ },
+ "G1.H1.en_pct": {
+  "id": "N-1402",
+  "shown": "466"
+ },
+ "G1.H1.bulk_lo": {
+  "id": "N-1403",
+  "shown": "138"
+ },
+ "G1.H1.bulk_hi": {
+  "id": "N-1404",
+  "shown": "152"
+ },
+ "G1.H1.both_pct": {
+  "id": null,
+  "shown": "none suffices"
+ },
+ "G1.H2.s": {
+  "id": "N-1405",
+  "shown": "−1.3"
+ },
+ "G1.H2.t2en": {
+  "id": "N-1406",
+  "shown": "56"
+ },
+ "G1.H2.en_pct": {
+  "id": "N-1407",
+  "shown": "7.4"
+ },
+ "G1.H2.bulk_lo": {
+  "id": "N-1408",
+  "shown": "2.5"
+ },
+ "G1.H2.bulk_hi": {
+  "id": "N-1409",
+  "shown": "3.3"
+ },
+ "G1.H2.both_pct": {
+  "id": "N-1410",
+  "shown": "22.8"
+ },
+ "G1.H5.s": {
+  "id": "N-1411",
+  "shown": "−0.4"
+ },
+ "G1.H5.t2en": {
+  "id": "N-1412",
+  "shown": "53"
+ },
+ "G1.H5.en_pct": {
+  "id": "N-1413",
+  "shown": "2.0"
+ },
+ "G1.H5.bulk_lo": {
+  "id": "N-1414",
+  "shown": "0.7"
+ },
+ "G1.H5.bulk_hi": {
+  "id": "N-1415",
+  "shown": "0.9"
+ },
+ "G1.H5.both_pct": {
+  "id": "N-1416",
+  "shown": "5.6"
+ },
+ "G1.H1.refratio": {
+  "id": "N-1417",
+  "shown": "0.62"
+ },
+ "G1.H1.alt70": {
+  "id": "N-1418",
+  "shown": "225"
+ },
+ "G1.H1.alt95": {
+  "id": "N-1419",
+  "shown": "1,566"
+ },
+ "G2.H1.s": {
+  "id": "N-1420",
+  "shown": "−16.0"
+ },
+ "G2.H1.t2en": {
+  "id": "N-1421",
+  "shown": "308"
+ },
+ "G2.H1.en_pct": {
+  "id": "N-1422",
+  "shown": "492"
+ },
+ "G2.H1.bulk_lo": {
+  "id": "N-1423",
+  "shown": "142"
+ },
+ "G2.H1.bulk_hi": {
+  "id": "N-1424",
+  "shown": "158"
+ },
+ "G2.H1.both_pct": {
+  "id": null,
+  "shown": "none suffices"
+ },
+ "G2.H2.s": {
+  "id": "N-1425",
+  "shown": "−2.0"
+ },
+ "G2.H2.t2en": {
+  "id": "N-1426",
+  "shown": "58"
+ },
+ "G2.H2.en_pct": {
+  "id": "N-1427",
+  "shown": "11.7"
+ },
+ "G2.H2.bulk_lo": {
+  "id": "N-1428",
+  "shown": "4.0"
+ },
+ "G2.H2.bulk_hi": {
+  "id": "N-1429",
+  "shown": "5.2"
+ },
+ "G2.H2.both_pct": {
+  "id": "N-1430",
+  "shown": "39.3"
+ },
+ "G2.H5.s": {
+  "id": "N-1431",
+  "shown": "−0.4"
+ },
+ "G2.H5.t2en": {
+  "id": "N-1432",
+  "shown": "53"
+ },
+ "G2.H5.en_pct": {
+  "id": "N-1433",
+  "shown": "2.0"
+ },
+ "G2.H5.bulk_lo": {
+  "id": "N-1434",
+  "shown": "0.7"
+ },
+ "G2.H5.bulk_hi": {
+  "id": "N-1435",
+  "shown": "0.9"
+ },
+ "G2.H5.both_pct": {
+  "id": "N-1436",
+  "shown": "5.7"
+ },
+ "G2.H1.refratio": {
+  "id": "N-1437",
+  "shown": "0.62"
+ },
+ "G2.H1.alt70": {
+  "id": "N-1438",
+  "shown": "233"
+ },
+ "G2.H1.alt95": {
+  "id": "N-1439",
+  "shown": "1,864"
+ },
+ "band.lo": {
+  "id": "N-1440",
+  "shown": "−0.87"
+ },
+ "band.hi": {
+  "id": "N-1441",
+  "shown": "−0.23"
+ },
+ "band.ref": {
+  "id": "N-1442",
+  "shown": "−1.22"
+ },
+ "rev.yes": {
+  "id": "N-1443",
+  "shown": "458"
+ },
+ "dx.step1": {
+  "id": "N-1444",
+  "shown": "0"
+ },
+ "dx.step2": {
+  "id": "N-1445",
+  "shown": "428"
+ },
+ "eye.flagged": {
+  "id": "N-1446",
+  "shown": "11"
+ },
+ "G1.H1.S4": {
+  "id": "N-1447",
+  "shown": "−1.43"
+ },
+ "G1.H1.S5 periventricular": {
+  "id": "N-1448",
+  "shown": "−1.20"
+ },
+ "G1.H1.S5 deep": {
+  "id": "N-1449",
+  "shown": "−0.83"
+ },
+ "G2.H1.S4": {
+  "id": "N-1450",
+  "shown": "−1.43"
+ },
+ "G2.H1.S5 periventricular": {
+  "id": "N-1451",
+  "shown": "−1.22"
+ },
+ "G2.H1.S5 deep": {
+  "id": "N-1452",
+  "shown": "−0.81"
+ },
+ "G1.H1.within_min": {
+  "id": "N-1453",
+  "shown": "−1.15"
+ },
+ "G1.H1.within_max": {
+  "id": "N-1454",
+  "shown": "−1.09"
+ },
+ "G2.H1.within_min": {
+  "id": "N-1455",
+  "shown": "−1.15"
+ },
+ "G2.H1.within_max": {
+  "id": "N-1456",
+  "shown": "−1.10"
+ },
+ "G1.H1.S4.lo": {
+  "id": "N-1457",
+  "shown": "−1.46"
+ },
+ "G1.H1.S4.hi": {
+  "id": "N-1458",
+  "shown": "−1.39"
+ },
+ "G1.H1.S5 periventricular.lo": {
+  "id": "N-1459",
+  "shown": "−1.23"
+ },
+ "G1.H1.S5 periventricular.hi": {
+  "id": "N-1460",
+  "shown": "−1.17"
+ },
+ "G1.H1.S5 deep.lo": {
+  "id": "N-1461",
+  "shown": "−0.87"
+ },
+ "G1.H1.S5 deep.hi": {
+  "id": "N-1462",
+  "shown": "−0.80"
+ },
+ "G2.H1.S4.lo": {
+  "id": "N-1463",
+  "shown": "−1.48"
+ },
+ "G2.H1.S4.hi": {
+  "id": "N-1464",
+  "shown": "−1.37"
+ },
+ "G2.H1.S5 periventricular.lo": {
+  "id": "N-1465",
+  "shown": "−1.25"
+ },
+ "G2.H1.S5 periventricular.hi": {
+  "id": "N-1466",
+  "shown": "−1.18"
+ },
+ "G2.H1.S5 deep.lo": {
+  "id": "N-1467",
+  "shown": "−0.84"
+ },
+ "G2.H1.S5 deep.hi": {
+  "id": "N-1468",
+  "shown": "−0.78"
+ },
+ "limit.en_only": {
+  "id": "N-1469",
+  "shown": "−1.37"
+ },
+ "snr.CN": {
+  "id": "N-1470",
+  "shown": "6.2"
+ },
+ "snr.MCI": {
+  "id": "N-1471",
+  "shown": "6.0"
+ },
+ "snr.Dementia": {
+  "id": "N-1472",
+  "shown": "6.4"
+ },
+ "H2.pooled.est": {
+  "id": "N-1473",
+  "shown": "−0.112"
+ },
+ "H2.pooled.lo": {
+  "id": "N-1474",
+  "shown": "−0.187"
+ },
+ "H2.pooled.hi": {
+  "id": "N-1475",
+  "shown": "−0.037"
+ },
+ "H2.pooled.s": {
+  "id": "N-1476",
+  "shown": "−1.6"
+ },
+ "H2.pooled.en_pct": {
+  "id": "N-1477",
+  "shown": "9.0"
+ },
+ "sim.snr6": {
+  "id": "N-1478",
+  "shown": "6"
+ },
+ "sim.snr12": {
+  "id": "N-1479",
+  "shown": "12"
+ },
+ "sim.R6.L2": {
+  "id": "N-1480",
+  "shown": "−1.64"
+ },
+ "sim.R12.L2": {
+  "id": "N-1481",
+  "shown": "−1.27"
+ },
+ "sim.R6.L3b": {
+  "id": "N-1482",
+  "shown": "−1.23"
+ },
+ "sim.nf.L2": {
+  "id": "N-1483",
+  "shown": "−1.11"
+ },
+ "sim.R6.nawm_lo": {
+  "id": "N-1484",
+  "shown": "0.87"
+ },
+ "sim.R6.nawm_hi": {
+  "id": "N-1485",
+  "shown": "0.90"
+ },
+ "sim.sel.dlogit": {
+  "id": "N-1486",
+  "shown": "−1.82"
+ },
+ "sim.sel.noise": {
+  "id": "N-1487",
+  "shown": "−0.80"
+ },
+ "lit.lampinen.eqT2": {
+  "id": "N-1488",
+  "shown": "0.30"
+ },
+ "lit.lampinen.tort": {
+  "id": "N-1489",
+  "shown": "0.15"
+ },
+ "lit.jochems.diff": {
+  "id": "N-1490",
+  "shown": "0.253"
+ },
+ "G1.b0.main.rt": {
+  "id": "N-1491",
+  "shown": "1.38"
+ },
+ "G1.b0.main.rin": {
+  "id": "N-1492",
+  "shown": "0.71"
+ },
+ "G1.b0.main.rin.lo": {
+  "id": "N-1493",
+  "shown": "0.70"
+ },
+ "G1.b0.main.rin.hi": {
+  "id": "N-1494",
+  "shown": "0.72"
+ },
+ "G1.b0.main.rtpred": {
+  "id": "N-1495",
+  "shown": "1.91"
+ },
+ "G1.b0.core.rin": {
+  "id": "N-1496",
+  "shown": "0.61"
+ },
+ "G1.b0.core.rin.lo": {
+  "id": "N-1497",
+  "shown": "0.60"
+ },
+ "G1.b0.core.rin.hi": {
+  "id": "N-1498",
+  "shown": "0.63"
+ },
+ "G1.b0.pv.rin": {
+  "id": "N-1499",
+  "shown": "0.70"
+ },
+ "G1.b0.pv.rin.lo": {
+  "id": "N-1500",
+  "shown": "0.69"
+ },
+ "G1.b0.pv.rin.hi": {
+  "id": "N-1501",
+  "shown": "0.71"
+ },
+ "G1.b0.deep.rin": {
+  "id": "N-1502",
+  "shown": "0.83"
+ },
+ "G1.b0.deep.rin.lo": {
+  "id": "N-1503",
+  "shown": "0.82"
+ },
+ "G1.b0.deep.rin.hi": {
+  "id": "N-1504",
+  "shown": "0.84"
+ },
+ "G2.b0.main.rt": {
+  "id": "N-1505",
+  "shown": "1.38"
+ },
+ "G2.b0.main.rin": {
+  "id": "N-1506",
+  "shown": "0.70"
+ },
+ "G2.b0.main.rin.lo": {
+  "id": "N-1507",
+  "shown": "0.69"
+ },
+ "G2.b0.main.rin.hi": {
+  "id": "N-1508",
+  "shown": "0.72"
+ },
+ "G2.b0.main.rtpred": {
+  "id": "N-1509",
+  "shown": "1.93"
+ },
+ "G2.b0.core.rin": {
+  "id": "N-1510",
+  "shown": "0.61"
+ },
+ "G2.b0.core.rin.lo": {
+  "id": "N-1511",
+  "shown": "0.59"
+ },
+ "G2.b0.core.rin.hi": {
+  "id": "N-1512",
+  "shown": "0.63"
+ },
+ "G2.b0.pv.rin": {
+  "id": "N-1513",
+  "shown": "0.69"
+ },
+ "G2.b0.pv.rin.lo": {
+  "id": "N-1514",
+  "shown": "0.68"
+ },
+ "G2.b0.pv.rin.hi": {
+  "id": "N-1515",
+  "shown": "0.71"
+ },
+ "G2.b0.deep.rin": {
+  "id": "N-1516",
+  "shown": "0.84"
+ },
+ "G2.b0.deep.rin.lo": {
+  "id": "N-1517",
+  "shown": "0.83"
+ },
+ "G2.b0.deep.rin.hi": {
+  "id": "N-1518",
+  "shown": "0.86"
+ },
+ "b0.bound": {
+  "id": "N-1519",
+  "shown": "0.77"
+ },
+ "id.tr": {
+  "id": "N-1520",
+  "shown": "3.4"
+ },
+ "id.c_min": {
+  "id": "N-1521",
+  "shown": "0.90"
+ },
+ "id.pd_hi": {
+  "id": "N-1522",
+  "shown": "1.23"
+ },
+ "id.t1f_lo": {
+  "id": "N-1523",
+  "shown": "1.17"
+ },
+ "id.t1f_hi": {
+  "id": "N-1524",
+  "shown": "1.56"
+ },
+ "id.t1c_lo": {
+  "id": "N-1525",
+  "shown": "850"
+ },
+ "id.t1c_hi": {
+  "id": "N-1526",
+  "shown": "1100"
+ },
+ "id.rep_in_lo": {
+  "id": "N-1527",
+  "shown": "0.77"
+ },
+ "id.rep_in_hi": {
+  "id": "N-1528",
+  "shown": "1.02"
+ },
+ "id.t2in_lo": {
+  "id": "N-1529",
+  "shown": "70"
+ },
+ "id.t2in_hi": {
+  "id": "N-1530",
+  "shown": "95"
+ },
+ "id.floor_lo": {
+  "id": "N-1531",
+  "shown": "0.67"
+ },
+ "id.floor_hi": {
+  "id": "N-1532",
+  "shown": "0.72"
+ },
+ "id.floor_mid": {
+  "id": "N-1533",
+  "shown": "0.70"
+ },
+ "id.core_rin_hi": {
+  "id": "N-1534",
+  "shown": "0.63"
+ },
+ "id.core_t2en": {
+  "id": "N-1535",
+  "shown": "362"
+ },
+ "id.rep_en_ms": {
+  "id": "N-1536",
+  "shown": "177"
+ },
+ "id.t2en_thr": {
+  "id": "N-1537",
+  "shown": "45"
+ },
+ "id.limit077": {
+  "id": "N-1538",
+  "shown": "−1.62"
+ },
+ "G1.id.main.fin_lo": {
+  "id": "N-1539",
+  "shown": "0.61"
+ },
+ "G1.id.main.fin_hi": {
+  "id": "N-1540",
+  "shown": "0.78"
+ },
+ "G1.id.pv.fin_lo": {
+  "id": "N-1541",
+  "shown": "0.61"
+ },
+ "G1.id.pv.fin_hi": {
+  "id": "N-1542",
+  "shown": "0.78"
+ },
+ "G1.id.deep.fin_lo": {
+  "id": "N-1543",
+  "shown": "0.69"
+ },
+ "G1.id.deep.fin_hi": {
+  "id": "N-1544",
+  "shown": "0.91"
+ },
+ "G1.id.core.fin_lo": {
+  "id": "N-1545",
+  "shown": "0.55"
+ },
+ "G1.id.core.fin_hi": {
+  "id": "N-1546",
+  "shown": "0.69"
+ },
+ "G2.id.main.fin_lo": {
+  "id": "N-1547",
+  "shown": "0.61"
+ },
+ "G2.id.main.fin_hi": {
+  "id": "N-1548",
+  "shown": "0.78"
+ },
+ "G2.id.pv.fin_lo": {
+  "id": "N-1549",
+  "shown": "0.60"
+ },
+ "G2.id.pv.fin_hi": {
+  "id": "N-1550",
+  "shown": "0.77"
+ },
+ "G2.id.deep.fin_lo": {
+  "id": "N-1551",
+  "shown": "0.69"
+ },
+ "G2.id.deep.fin_hi": {
+  "id": "N-1552",
+  "shown": "0.92"
+ },
+ "G2.id.core.fin_lo": {
+  "id": "N-1553",
+  "shown": "0.55"
+ },
+ "G2.id.core.fin_hi": {
+  "id": "N-1554",
+  "shown": "0.69"
+ },
+ "G1.j.core.ratio": {
+  "id": "N-1555",
+  "shown": "1.87"
+ },
+ "G1.j.core.t2in": {
+  "id": "N-1556",
+  "shown": "92"
+ },
+ "G2.j.core.ratio": {
+  "id": "N-1557",
+  "shown": "1.85"
+ },
+ "G2.j.core.t2in": {
+  "id": "N-1558",
+  "shown": "92"
+ },
+ "prior.ratio_lo": {
+  "id": "N-1559",
+  "shown": "1.0"
+ },
+ "prior.ratio_hi": {
+  "id": "N-1560",
+  "shown": "1.8"
+ },
+ "G1.d3.core.cells": {
+  "id": "N-1561",
+  "shown": "15"
+ },
+ "d3.cells_total": {
+  "id": "N-1562",
+  "shown": "20"
+ },
+ "G2.d3.core.cells": {
+  "id": "N-1563",
+  "shown": "16"
+ },
+ "G1.neg.lrin": {
+  "id": "N-1564",
+  "shown": "−0.006"
+ },
+ "G1.neg.lrin_lo": {
+  "id": "N-1565",
+  "shown": "−0.016"
+ },
+ "G1.neg.lrin_hi": {
+  "id": "N-1566",
+  "shown": "0.003"
+ },
+ "G2.neg.lrin": {
+  "id": "N-1567",
+  "shown": "−0.008"
+ },
+ "G2.neg.lrin_lo": {
+  "id": "N-1568",
+  "shown": "−0.019"
+ },
+ "G2.neg.lrin_hi": {
+  "id": "N-1569",
+  "shown": "0.004"
+ },
+ "G1.core_pv.n": {
+  "id": "N-1570",
+  "shown": "204"
+ },
+ "G1.core_pv.delta": {
+  "id": "N-1571",
+  "shown": "−1.51"
+ },
+ "G1.core_pv.rin": {
+  "id": "N-1572",
+  "shown": "0.61"
+ },
+ "G1.core_deep.n": {
+  "id": "N-1573",
+  "shown": "74"
+ },
+ "G1.core_deep.delta": {
+  "id": "N-1574",
+  "shown": "−1.05"
+ },
+ "G1.core_deep.rin": {
+  "id": "N-1575",
+  "shown": "0.76"
+ },
+ "G2.core_pv.n": {
+  "id": "N-1576",
+  "shown": "130"
+ },
+ "G2.core_pv.delta": {
+  "id": "N-1577",
+  "shown": "−1.51"
+ },
+ "G2.core_pv.rin": {
+  "id": "N-1578",
+  "shown": "0.60"
+ },
+ "G2.core_deep.n": {
+  "id": "N-1579",
+  "shown": "48"
+ },
+ "G2.core_deep.delta": {
+  "id": "N-1580",
+  "shown": "−1.02"
+ },
+ "G2.core_deep.rin": {
+  "id": "N-1581",
+  "shown": "0.78"
+ },
+ "G1.d4.snr": {
+  "id": "N-1582",
+  "shown": "9.7"
+ },
+ "G2.d4.snr": {
+  "id": "N-1583",
+  "shown": "9.8"
+ },
+ "fit.lowest": {
+  "id": "N-1584",
+  "shown": "0.73"
+ },
+ "fit.l2.r6_lo": {
+  "id": "N-1585",
+  "shown": "0.90"
+ },
+ "fit.l2.r6_hi": {
+  "id": "N-1586",
+  "shown": "0.92"
+ },
+ "fit.l2.true": {
+  "id": "N-1587",
+  "shown": "0.77"
+ },
+ "d9.t2in_csf": {
+  "id": "N-1588",
+  "shown": "110.4"
+ },
+ "d9.t2in_none": {
+  "id": "N-1589",
+  "shown": "80"
+ },
+ "d9.win_lo": {
+  "id": "N-1590",
+  "shown": "60"
+ },
+ "d9.win_hi": {
+  "id": "N-1591",
+  "shown": "110"
+ },
+ "d9.t2csf": {
+  "id": "N-1592",
+  "shown": "1,500"
+ },
+ "d9.t2en_csf": {
+  "id": "N-1593",
+  "shown": "72.4"
+ },
+ "d9.t2en_none": {
+  "id": "N-1594",
+  "shown": "59"
+ },
+ "d9.t2t_none": {
+  "id": "N-1595",
+  "shown": "72"
+ },
+ "d9.csf_lo": {
+  "id": "N-1596",
+  "shown": "232"
+ },
+ "d9.csf_hi": {
+  "id": "N-1597",
+  "shown": "270"
+ },
+ "d9.t2t_model_lo": {
+  "id": "N-1598",
+  "shown": "67.8"
+ },
+ "d9.t2t_model_hi": {
+  "id": "N-1599",
+  "shown": "71.9"
+ },
+ "lit.maniega.t1": {
+  "id": "N-1600",
+  "shown": "1.08"
+ },
+ "fig1.te": {
+  "id": "N-1601",
+  "shown": "62, 92 and 132"
+ },
+ "rep.n": {
+  "id": "N-1602",
+  "shown": "63"
+ },
+ "rep.n_prisma": {
+  "id": "N-1603",
+  "shown": "19"
+ },
+ "rep.n_fit": {
+  "id": "N-1604",
+  "shown": "44"
+ },
+ "rep.core.n": {
+  "id": "N-1605",
+  "shown": "54"
+ },
+ "rep.core.delta": {
+  "id": "N-1606",
+  "shown": "−0.96"
+ },
+ "rep.core.lo": {
+  "id": "N-1607",
+  "shown": "−1.07"
+ },
+ "rep.core.hi": {
+  "id": "N-1608",
+  "shown": "−0.88"
+ },
+ "rep.centres": {
+  "id": "N-1609",
+  "shown": "13"
+ },
+ "rep.deep.n": {
+  "id": "N-1610",
+  "shown": "39"
+ },
+ "rep.deep.delta": {
+  "id": "N-1611",
+  "shown": "−0.44"
+ },
+ "rep.deep.lo": {
+  "id": "N-1612",
+  "shown": "−0.62"
+ },
+ "rep.deep.hi": {
+  "id": "N-1613",
+  "shown": "−0.33"
+ },
+ "rep.main.n": {
+  "id": "N-1614",
+  "shown": "61"
+ },
+ "rep.main.delta": {
+  "id": "N-1615",
+  "shown": "−0.74"
+ },
+ "rep.main.lo": {
+  "id": "N-1616",
+  "shown": "−0.83"
+ },
+ "rep.main.hi": {
+  "id": "N-1617",
+  "shown": "−0.67"
+ },
+ "rep.core.rin": {
+  "id": "N-1618",
+  "shown": "0.72"
+ },
+ "rep.core.rin_lo": {
+  "id": "N-1619",
+  "shown": "0.69"
+ },
+ "rep.core.rin_hi": {
+  "id": "N-1620",
+  "shown": "0.74"
+ },
+ "rep.deep.rin": {
+  "id": "N-1621",
+  "shown": "0.94"
+ },
+ "rep.deep.rin_lo": {
+  "id": "N-1622",
+  "shown": "0.88"
+ },
+ "rep.deep.rin_hi": {
+  "id": "N-1623",
+  "shown": "0.98"
+ },
+ "rep.neg.n": {
+  "id": "N-1624",
+  "shown": "63"
+ },
+ "rep.neg.lrin": {
+  "id": "N-1625",
+  "shown": "0.084"
+ },
+ "rep.neg.lrin_lo": {
+  "id": "N-1626",
+  "shown": "0.061"
+ },
+ "rep.neg.lrin_hi": {
+  "id": "N-1627",
+  "shown": "0.102"
+ },
+ "rep.r1.limit": {
+  "id": "N-1628",
+  "shown": "−1.22"
+ },
+ "rep.pv.n": {
+  "id": "N-1629",
+  "shown": "61"
+ },
+ "rep.pv.delta": {
+  "id": "N-1630",
+  "shown": "−0.82"
+ },
+ "rep.pv.lo": {
+  "id": "N-1631",
+  "shown": "−0.89"
+ },
+ "rep.pv.hi": {
+  "id": "N-1632",
+  "shown": "−0.77"
+ },
+ "rep.main.rin": {
+  "id": "N-1633",
+  "shown": "0.79"
+ },
+ "rep.pv.rin": {
+  "id": "N-1634",
+  "shown": "0.73"
+ },
+ "rep.kept": {
+  "id": "N-1635",
+  "shown": "67"
+ },
+ "rep.reg.sessions": {
+  "id": "N-1636",
+  "shown": "121"
+ },
+ "rep.reg.pass": {
+  "id": "N-1637",
+  "shown": "80"
+ },
+ "rep.reg.trans": {
+  "id": "N-1638",
+  "shown": "3.38"
+ },
+ "rep.reg.dice": {
+  "id": "N-1639",
+  "shown": "0.88"
+ },
+ "fm.n": {
+  "id": "N-1640",
+  "shown": "52"
+ },
+ "fm.core.n": {
+  "id": "N-1641",
+  "shown": "43"
+ },
+ "fm.core.delta": {
+  "id": "N-1642",
+  "shown": "−1.08"
+ },
+ "fm.core.lo": {
+  "id": "N-1643",
+  "shown": "−1.21"
+ },
+ "fm.core.hi": {
+  "id": "N-1644",
+  "shown": "−1.00"
+ },
+ "fm.core.rin": {
+  "id": "N-1645",
+  "shown": "0.70"
+ },
+ "fm.neg.lrin": {
+  "id": "N-1646",
+  "shown": "0.097"
+ },
+ "fm.neg.lrin_lo": {
+  "id": "N-1647",
+  "shown": "0.075"
+ },
+ "fm.neg.lrin_hi": {
+  "id": "N-1648",
+  "shown": "0.116"
+ },
+ "fm.core.n_fmap": {
+  "id": "N-1649",
+  "shown": "43"
+ }
+}

@@ -1,0 +1,473 @@
+{
+ "repro_c": {
+  "sub-01": {
+   "max_rel_diff": 6.167015231817174e-08,
+   "ok": true
+  },
+  "sub-02": {
+   "max_rel_diff": 5.3452338222292894e-08,
+   "ok": true
+  },
+  "sub-03": {
+   "max_rel_diff": 8.64039270132011e-08,
+   "ok": true
+  }
+ },
+ "by_subject": {
+  "sub-01": {
+   "B_voxels": 37253,
+   "common_voxels": 35426,
+   "common_fa_voxels": 35418,
+   "valid_voxels_by_series": {
+    "TE62": 36697,
+    "TE72": 36844,
+    "TE82": 36879,
+    "TE92": 37029,
+    "TE102": 37063,
+    "TE112": 37171,
+    "TE122": 37058,
+    "TE132": 37073,
+    "TE62R2": 37067,
+    "TE132R2": 36938
+   },
+   "original_pipeline_voxels_by_series": {
+    "TE62": 36697,
+    "TE72": 36845,
+    "TE82": 36891,
+    "TE92": 37068,
+    "TE102": 37057,
+    "TE112": 37168,
+    "TE122": 37112,
+    "TE132": 37112,
+    "TE62R2": 37078,
+    "TE132R2": 36991
+   },
+   "labels_alive": {
+    "COMMON": 47,
+    "REG_ONLY": 48,
+    "COMMON_FA": 47,
+    "COMMON_min1": 48
+   },
+   "units_alive": {
+    "COMMON": 27,
+    "REG_ONLY": 27,
+    "COMMON_FA": 27,
+    "COMMON_min1": 27
+   },
+   "units_per_series_REG_ONLY": {
+    "TE62": 27,
+    "TE72": 27,
+    "TE82": 27,
+    "TE92": 27,
+    "TE102": 27,
+    "TE112": 27,
+    "TE122": 27,
+    "TE132": 27,
+    "TE62R2": 27,
+    "TE132R2": 27
+   },
+   "voxels_per_unit_COMMON": {
+    "Middle cerebellar peduncle": 2437,
+    "Pontine crossing tract (a part of MCP)": 462,
+    "Genu of corpus callosum": 1532,
+    "Body of corpus callosum": 2964,
+    "Splenium of corpus callosum": 2042,
+    "Fornix (column and body of fornix)": 93,
+    "Corticospinal tract": 760,
+    "Medial lemniscus": 419,
+    "Inferior cerebellar peduncle": 421,
+    "Superior cerebellar peduncle": 307,
+    "Cerebral peduncle": 995,
+    "Anterior limb of internal capsule": 1611,
+    "Posterior limb of internal capsule": 1702,
+    "Retrolenticular part of internal capsule": 1499,
+    "Anterior corona radiata": 3232,
+    "Superior corona radiata": 2573,
+    "Posterior corona radiata": 1542,
+    "Posterior thalamic radiation (include optic radiation)": 1959,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 1065,
+    "External capsule": 2762,
+    "Cingulum (cingulate gyrus)": 780,
+    "Cingulum (hippocampus)": 465,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 626,
+    "Superior longitudinal fasciculus": 2834,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 163,
+    "Uncinate fasciculus": 151,
+    "Tapetum": 30
+   },
+   "removed_by_common_vs_ref_valid": 1271,
+   "gain_if_series_dropped": {
+    "TE62": 342,
+    "TE72": 117,
+    "TE82": 200,
+    "TE92": 74,
+    "TE102": 155,
+    "TE112": 55,
+    "TE122": 73,
+    "TE132": 106,
+    "TE62R2": 65,
+    "TE132R2": 125
+   }
+  },
+  "sub-02": {
+   "B_voxels": 37253,
+   "common_voxels": 35098,
+   "common_fa_voxels": 35092,
+   "valid_voxels_by_series": {
+    "TE62": 36731,
+    "TE72": 36882,
+    "TE82": 37121,
+    "TE92": 36792,
+    "TE102": 36811,
+    "TE112": 37010,
+    "TE122": 36864,
+    "TE132": 36805,
+    "TE62R2": 36722,
+    "TE132R2": 37020
+   },
+   "original_pipeline_voxels_by_series": {
+    "TE62": 36731,
+    "TE72": 36899,
+    "TE82": 37124,
+    "TE92": 36833,
+    "TE102": 36848,
+    "TE112": 36997,
+    "TE122": 36969,
+    "TE132": 36814,
+    "TE62R2": 36734,
+    "TE132R2": 36991
+   },
+   "labels_alive": {
+    "COMMON": 47,
+    "REG_ONLY": 48,
+    "COMMON_FA": 47,
+    "COMMON_min1": 48
+   },
+   "units_alive": {
+    "COMMON": 27,
+    "REG_ONLY": 27,
+    "COMMON_FA": 27,
+    "COMMON_min1": 27
+   },
+   "units_per_series_REG_ONLY": {
+    "TE62": 27,
+    "TE72": 27,
+    "TE82": 27,
+    "TE92": 27,
+    "TE102": 27,
+    "TE112": 27,
+    "TE122": 27,
+    "TE132": 27,
+    "TE62R2": 27,
+    "TE132R2": 27
+   },
+   "voxels_per_unit_COMMON": {
+    "Middle cerebellar peduncle": 2330,
+    "Pontine crossing tract (a part of MCP)": 456,
+    "Genu of corpus callosum": 1589,
+    "Body of corpus callosum": 2864,
+    "Splenium of corpus callosum": 2035,
+    "Fornix (column and body of fornix)": 144,
+    "Corticospinal tract": 692,
+    "Medial lemniscus": 419,
+    "Inferior cerebellar peduncle": 378,
+    "Superior cerebellar peduncle": 344,
+    "Cerebral peduncle": 1133,
+    "Anterior limb of internal capsule": 1611,
+    "Posterior limb of internal capsule": 1703,
+    "Retrolenticular part of internal capsule": 1499,
+    "Anterior corona radiata": 3232,
+    "Superior corona radiata": 2573,
+    "Posterior corona radiata": 1488,
+    "Posterior thalamic radiation (include optic radiation)": 1864,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 1064,
+    "External capsule": 2713,
+    "Cingulum (cingulate gyrus)": 700,
+    "Cingulum (hippocampus)": 489,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 639,
+    "Superior longitudinal fasciculus": 2834,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 163,
+    "Uncinate fasciculus": 124,
+    "Tapetum": 18
+   },
+   "removed_by_common_vs_ref_valid": 1633,
+   "gain_if_series_dropped": {
+    "TE62": 217,
+    "TE72": 86,
+    "TE82": 58,
+    "TE92": 193,
+    "TE102": 200,
+    "TE112": 126,
+    "TE122": 113,
+    "TE132": 147,
+    "TE62R2": 202,
+    "TE132R2": 65
+   }
+  },
+  "sub-03": {
+   "B_voxels": 37253,
+   "common_voxels": 36124,
+   "common_fa_voxels": 36114,
+   "valid_voxels_by_series": {
+    "TE62": 36801,
+    "TE72": 37137,
+    "TE82": 37134,
+    "TE92": 37133,
+    "TE102": 37109,
+    "TE112": 37197,
+    "TE122": 37179,
+    "TE132": 37040,
+    "TE62R2": 37120,
+    "TE132R2": 37048
+   },
+   "original_pipeline_voxels_by_series": {
+    "TE62": 36801,
+    "TE72": 37155,
+    "TE82": 37134,
+    "TE92": 37125,
+    "TE102": 37109,
+    "TE112": 37192,
+    "TE122": 37180,
+    "TE132": 37056,
+    "TE62R2": 37105,
+    "TE132R2": 37073
+   },
+   "labels_alive": {
+    "COMMON": 47,
+    "REG_ONLY": 48,
+    "COMMON_FA": 47,
+    "COMMON_min1": 48
+   },
+   "units_alive": {
+    "COMMON": 27,
+    "REG_ONLY": 27,
+    "COMMON_FA": 27,
+    "COMMON_min1": 27
+   },
+   "units_per_series_REG_ONLY": {
+    "TE62": 27,
+    "TE72": 27,
+    "TE82": 27,
+    "TE92": 27,
+    "TE102": 27,
+    "TE112": 27,
+    "TE122": 27,
+    "TE132": 27,
+    "TE62R2": 27,
+    "TE132R2": 27
+   },
+   "voxels_per_unit_COMMON": {
+    "Middle cerebellar peduncle": 2476,
+    "Pontine crossing tract (a part of MCP)": 464,
+    "Genu of corpus callosum": 1577,
+    "Body of corpus callosum": 3053,
+    "Splenium of corpus callosum": 2162,
+    "Fornix (column and body of fornix)": 99,
+    "Corticospinal tract": 756,
+    "Medial lemniscus": 419,
+    "Inferior cerebellar peduncle": 437,
+    "Superior cerebellar peduncle": 354,
+    "Cerebral peduncle": 1091,
+    "Anterior limb of internal capsule": 1611,
+    "Posterior limb of internal capsule": 1654,
+    "Retrolenticular part of internal capsule": 1496,
+    "Anterior corona radiata": 3232,
+    "Superior corona radiata": 2573,
+    "Posterior corona radiata": 1559,
+    "Posterior thalamic radiation (include optic radiation)": 2035,
+    "Sagittal stratum (include inferior longitidinal fasciculus and inferior fronto-occipital fasciculus)": 1075,
+    "External capsule": 2762,
+    "Cingulum (cingulate gyrus)": 895,
+    "Cingulum (hippocampus)": 514,
+    "Fornix (cres) / Stria terminalis (can not be resolved with current resolution)": 657,
+    "Superior longitudinal fasciculus": 2834,
+    "Superior fronto-occipital fasciculus (could be a part of anterior internal capsule)": 163,
+    "Uncinate fasciculus": 151,
+    "Tapetum": 25
+   },
+   "removed_by_common_vs_ref_valid": 677,
+   "gain_if_series_dropped": {
+    "TE62": 347,
+    "TE72": 69,
+    "TE82": 66,
+    "TE92": 53,
+    "TE102": 92,
+    "TE112": 6,
+    "TE122": 57,
+    "TE132": 44,
+    "TE62R2": 51,
+    "TE132R2": 36
+   }
+  }
+ },
+ "alignment_B_fa": {
+  "sub-01": {
+   "TE72": {
+    "r_new": 0.9584869895888508,
+    "r_orig_route": 0.9559405616050871,
+    "mad_new": 0.03098708763718605,
+    "mad_orig_route": 0.03182622045278549
+   },
+   "TE82": {
+    "r_new": 0.9448470795997972,
+    "r_orig_route": 0.9382805762171355,
+    "mad_new": 0.03700832277536392,
+    "mad_orig_route": 0.038500115275382996
+   },
+   "TE92": {
+    "r_new": 0.9365847226176292,
+    "r_orig_route": 0.9288184350344572,
+    "mad_new": 0.0409184955060482,
+    "mad_orig_route": 0.0422823503613472
+   },
+   "TE102": {
+    "r_new": 0.9138867095146811,
+    "r_orig_route": 0.9042771901658856,
+    "mad_new": 0.051290735602378845,
+    "mad_orig_route": 0.05335580185055733
+   },
+   "TE112": {
+    "r_new": 0.9061489678922856,
+    "r_orig_route": 0.8954770533904349,
+    "mad_new": 0.05423543229699135,
+    "mad_orig_route": 0.05632650852203369
+   },
+   "TE122": {
+    "r_new": 0.8755001853968087,
+    "r_orig_route": 0.8814350715805573,
+    "mad_new": 0.06305345147848129,
+    "mad_orig_route": 0.06296693533658981
+   },
+   "TE132": {
+    "r_new": 0.8660892562966319,
+    "r_orig_route": 0.8664887759589446,
+    "mad_new": 0.06866849213838577,
+    "mad_orig_route": 0.06906678527593613
+   },
+   "TE62R2": {
+    "r_new": 0.9727157934298039,
+    "r_orig_route": 0.9715259207030559,
+    "mad_new": 0.025481224060058594,
+    "mad_orig_route": 0.025234689936041832
+   },
+   "TE132R2": {
+    "r_new": 0.8798984931183021,
+    "r_orig_route": 0.8689577246121011,
+    "mad_new": 0.06714271008968353,
+    "mad_orig_route": 0.06869813799858093
+   }
+  },
+  "sub-02": {
+   "TE72": {
+    "r_new": 0.9665801641945543,
+    "r_orig_route": 0.9640371324394078,
+    "mad_new": 0.02829538844525814,
+    "mad_orig_route": 0.028647111728787422
+   },
+   "TE82": {
+    "r_new": 0.9518320940933253,
+    "r_orig_route": 0.9472214783328439,
+    "mad_new": 0.03348197415471077,
+    "mad_orig_route": 0.03382434695959091
+   },
+   "TE92": {
+    "r_new": 0.9392307543602489,
+    "r_orig_route": 0.9361380066296155,
+    "mad_new": 0.03657422959804535,
+    "mad_orig_route": 0.03740604966878891
+   },
+   "TE102": {
+    "r_new": 0.9289722533399221,
+    "r_orig_route": 0.9211756149516336,
+    "mad_new": 0.042635735124349594,
+    "mad_orig_route": 0.044278085231781006
+   },
+   "TE112": {
+    "r_new": 0.9038499990625408,
+    "r_orig_route": 0.9084009534585676,
+    "mad_new": 0.05367661640048027,
+    "mad_orig_route": 0.05286392942070961
+   },
+   "TE122": {
+    "r_new": 0.8995805361007162,
+    "r_orig_route": 0.8984276162530397,
+    "mad_new": 0.05705034360289574,
+    "mad_orig_route": 0.05780021473765373
+   },
+   "TE132": {
+    "r_new": 0.8861874726325477,
+    "r_orig_route": 0.8761444976264434,
+    "mad_new": 0.06376343220472336,
+    "mad_orig_route": 0.06551540642976761
+   },
+   "TE62R2": {
+    "r_new": 0.9762384367732692,
+    "r_orig_route": 0.9734618355107034,
+    "mad_new": 0.02380344644188881,
+    "mad_orig_route": 0.0244454275816679
+   },
+   "TE132R2": {
+    "r_new": 0.8615792235672762,
+    "r_orig_route": 0.8769153080963995,
+    "mad_new": 0.06393193453550339,
+    "mad_orig_route": 0.06136144697666168
+   }
+  },
+  "sub-03": {
+   "TE72": {
+    "r_new": 0.9467604575113711,
+    "r_orig_route": 0.9462622373101415,
+    "mad_new": 0.035880979150533676,
+    "mad_orig_route": 0.03509962931275368
+   },
+   "TE82": {
+    "r_new": 0.945450842629988,
+    "r_orig_route": 0.9400101827856703,
+    "mad_new": 0.03682713210582733,
+    "mad_orig_route": 0.037471652030944824
+   },
+   "TE92": {
+    "r_new": 0.9330467435903355,
+    "r_orig_route": 0.9258814189680505,
+    "mad_new": 0.042237166315317154,
+    "mad_orig_route": 0.04294519126415253
+   },
+   "TE102": {
+    "r_new": 0.9266162108274075,
+    "r_orig_route": 0.9184213832626901,
+    "mad_new": 0.04498649016022682,
+    "mad_orig_route": 0.04617176949977875
+   },
+   "TE112": {
+    "r_new": 0.9170538364653257,
+    "r_orig_route": 0.9096429454057503,
+    "mad_new": 0.05008530989289284,
+    "mad_orig_route": 0.050930146127939224
+   },
+   "TE122": {
+    "r_new": 0.9028221688182656,
+    "r_orig_route": 0.892462589424403,
+    "mad_new": 0.058291204273700714,
+    "mad_orig_route": 0.05872606113553047
+   },
+   "TE132": {
+    "r_new": 0.8677401361694634,
+    "r_orig_route": 0.8544988460472017,
+    "mad_new": 0.06787962466478348,
+    "mad_orig_route": 0.06943931430578232
+   },
+   "TE62R2": {
+    "r_new": 0.9650548043054558,
+    "r_orig_route": 0.965091742133866,
+    "mad_new": 0.02998482622206211,
+    "mad_orig_route": 0.029557716101408005
+   },
+   "TE132R2": {
+    "r_new": 0.8784808618695263,
+    "r_orig_route": 0.8607207115773989,
+    "mad_new": 0.06653095781803131,
+    "mad_orig_route": 0.06925536692142487
+   }
+  }
+ }
+}

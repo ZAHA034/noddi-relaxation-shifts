@@ -1,0 +1,46 @@
+{
+ "tong_x_ratio": {
+  "mine": 0.9311385459533608,
+  "stored": 0.93114,
+  "ok": 1.0,
+  "source": "stats/out/ab_results.json: tong_pooled_full.x"
+ },
+ "wong_x_linear_share_ORIGINAL": {
+  "mine": 0.8148148148148148,
+  "n": 81,
+  "stored": 0.8148148148148148,
+  "stored_n_linear": 66,
+  "ok": true,
+  "source": "mte/out/summary.json: ORIGINAL.linear.x.share"
+ },
+ "wong_x_linear_share_COMMON": {
+  "mine": 0.9259259259259259,
+  "n": 81,
+  "stored": 0.9259259259259259,
+  "stored_n_linear": 75,
+  "ok": true,
+  "source": "mte/out/summary.json: COMMON.linear.x.share"
+ },
+ "n_sessions_used": 108,
+ "onh_x_recompute": {
+  "n_units_checked": 2916,
+  "n_mismatch": 0,
+  "ok": true
+ },
+ "onh_array_alignment_sessions_checked": 12,
+ "onh_fiso_pairs": {
+  "n_compared": 19,
+  "max_abs_diff": 0.0,
+  "ok": true,
+  "source": "onh_pairs.json: main.pairs[*].fiso"
+ },
+ "slope_equivalence": {
+  "unit_form": -0.00024333208033414767,
+  "pair_form": -0.0002433320803341525,
+  "ok": 1.0
+ },
+ "perm_vectorised_equals_loop": {
+  "ok": true
+ },
+ "all_ok": true
+}

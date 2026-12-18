@@ -1,0 +1,25 @@
+{
+ "stage_run": "gate (E1-L, E1-B, E1-S, E1-0, E1-m)",
+ "stopped": "gate failed: E1-S",
+ "gate_wall_s": 174.68466806411743,
+ "gate_finished_utc": "2026-12-11T10:39:36+00:00",
+ "peak_rss_tree_mb": 2050.0,
+ "memory_limit_mb": 10240,
+ "n_processes": 3,
+ "threads_per_process": 2,
+ "pilot_run": false,
+ "main_run": false,
+ "reason_not_run": "PLAN 4.1: E1r is fitted to real data only if E1-L, E1-B and the synthetic controls pass",
+ "n_read_log_lines_e1": 140,
+ "plan_sha256": "acc1709f85255197c784be6ef43405c280036ecbbc77daf61e49adff5aae1b48",
+ "code_sha256": {
+  "e1_real.py": "4b2afa758f2ee8273e5dd61d4f5c70055b68d1473e30f6150a6b8a2c9666e088",
+  "e1_synth.py": "68f7f22fc4839a90798e5a73f98d7c46d96075307cc8b7506a369c75ae58ac17",
+  "e1lib.py": "325ce7dba0d3072494094b9015d1a16c1ee9105e3dd0783bada386c57faf8d75",
+  "memwatch.py": "c0ee823e57f38683c23270e40aec0e78284b4211bf5e7977c9d50f7568cd43bb",
+  "phase1_a3.py": "1bf4b4c0022c6a223a263337d0c71868fb9d33cefd9fff92c1bb79510404152e",
+  "phase1_controls.py": "b9b3c2db4909c2523731a71342f71a3ca979aefc3ff97ad0568cb8d43a53e815",
+  "phase1_synth.py": "adf1595cf3a8a311c0e8581f638fe8d72e7c651bc7469fb07c3c3d2a946ffaaf",
+  "test_e1.py": "88819016609ad610d3c07b2dadb64ab4c5b34e020b9b2590791a4cfc552b3e96"
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "inputs_sha256": {
+  "rev_v17q/lesion_pred/prediction.json": "0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e",
+  "rev_v19/adni_results/posthoc_checks.md": "7a78fc7417c0fb242c70dfc413e3ad87200526709acd198ec6ebb195468b5926",
+  "rev_v19/adni_results/results.md": "4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336"
+ },
+ "values": {
+  "counts": {
+   "A": {
+    "entries": 6,
+    "reach_any": 0,
+    "reach_both": 0,
+    "shifts": {
+     "L19_roi1": -0.8709273287936268,
+     "L19_roi2": -0.6958011434417881,
+     "L19_roi3": -0.5913977680149471,
+     "L19_roi4": -0.35413137587050625,
+     "L19_roi5": -0.5896511696386781,
+     "L20_mean": -0.6778377589728625
+    }
+   },
+   "B": {
+    "entries": 6,
+    "reach_any": 1,
+    "reach_both": 1,
+    "shifts": {
+     "L19_roi1": -1.2213580574852252,
+     "L19_roi2": -1.0462318721333865,
+     "L19_roi3": -0.9418284967065454,
+     "L19_roi4": -0.7045621045621047,
+     "L19_roi5": -0.9400818983302766,
+     "L20_mean": -1.0282684876644608
+    }
+   }
+  },
+  "f_same": 1.0289855072463767,
+  "fmax_main": {
+   "G1": 0.8216511298694968,
+   "G2": 0.8224506294340241
+  },
+  "fmax_main_min": 0.8216511298694968,
+  "h1": {
+   "G1": -1.124,
+   "G2": -1.1349
+  },
+  "n_reached_within_study": 0,
+  "validation": {
+   "G1 core": {
+    "best": [
+     1.8679999999999999,
+     92.5,
+     1100.0
+    ],
+    "published": "outside prior only",
+    "reproduced": "outside prior only"
+   },
+   "G1 core_deep": {
+    "best": [
+     1.0,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G1 core_pv": {
+    "best": [
+     2.0,
+     94.6,
+     1100.0
+    ],
+    "published": "undecided (one centre changes it)",
+    "reproduced": "outside prior only"
+   },
+   "G1 deep": {
+    "best": [
+     1.0,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G1 main": {
+    "best": [
+     1.112,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G1 pv": {
+    "best": [
+     1.22,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G2 core": {
+    "best": [
+     1.853,
+     91.7,
+     1100.0
+    ],
+    "published": "outside prior only",
+    "reproduced": "outside prior only"
+   },
+   "G2 core_deep": {
+    "best": [
+     1.0,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G2 core_pv": {
+    "best": [
+     1.986,
+     94.4,
+     1100.0
+    ],
+    "published": "undecided (one centre changes it)",
+    "reproduced": "outside prior only"
+   },
+   "G2 deep": {
+    "best": [
+     1.0,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G2 main": {
+    "best": [
+     1.11,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   },
+   "G2 pv": {
+    "best": [
+     1.225,
+     70.0,
+     850.0
+    ],
+    "published": "within prior",
+    "reproduced": "within prior"
+   }
+  },
+  "within_study_readings": {
+   "G1 core": "not reached",
+   "G1 core_deep": "not reached",
+   "G1 core_pv": "not reached",
+   "G1 deep": "not reached",
+   "G1 main": "not reached",
+   "G1 pv": "not reached",
+   "G2 core": "not reached",
+   "G2 core_deep": "not reached",
+   "G2 core_pv": "not reached",
+   "G2 deep": "not reached",
+   "G2 main": "not reached",
+   "G2 pv": "not reached"
+  }
+ }
+}

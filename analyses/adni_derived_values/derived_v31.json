@@ -1,0 +1,233 @@
+{
+ "inputs_sha256": {
+  "design_sim/cells/cell_000.json": "bea4a5cd857e7cdefcf612414f87838e53912632a8b3be871131b76e888baf49",
+  "design_sim/cells/cell_012.json": "8b39ec662f4077814639fa0e11e1f7c5db9d4780b174408cf41d8f7909cce63a",
+  "design_sim/cells/cell_024.json": "36bc4a4636dec0aacb6e6122f6c85194583c18bc3c1f3f2b9f3bac282a18a541",
+  "design_sim/cells/cell_036.json": "063a7c8989b3f458097b7eedf9ee3527d591d8f3586b25d48ba3d22f0c0a8c66",
+  "design_sim/cells/cell_048.json": "2cab2a15f77c7bacaca2f72a785f2c57e61200af1e38aceb680422db06beb31b",
+  "design_sim/cells/cell_060.json": "3c25407ce92884cecf103f6f8b3bb04b5e6e7a0717cb72f84a04491fde9dd189",
+  "design_sim/cells/cell_072.json": "d996518e5a02c0378dcdc79351eea004256fb1d4af9803e8dca57c9b49f8b276",
+  "design_sim/cells/cell_084.json": "1044d21ff153bca1eca1f1675635f871af643e1484648b1030953413e12fa46c",
+  "design_sim/cells/cell_096.json": "e4fceef9497f190bc3713fac7a6c9783a57d9510420910638d45e64ca4ca5373",
+  "design_sim/cells/cell_108.json": "ee105334218050d938d7ef56a349eb38f9e529ddb9e07882569c590afe8b3f30",
+  "design_sim/cells/cell_120.json": "ee02ca732ff2714dd36bc6b381004ca2f4f55f44068f8189abdae03a35dc84c4",
+  "design_sim/cells/cell_132.json": "4a757358cc6a8acb423c993d0e6e30acd72240ab483717efeb27cd62c0d51793",
+  "design_sim/cells/cell_144.json": "b65d1e7c83a5d33562bb08ee9275ed3cb95169e895acd1b53c0df59f41bb30c6",
+  "design_sim/cells/cell_156.json": "3e1938fa04575d660691b5553b2eae9c2066b14152a81015b86d67305fb9db57",
+  "design_sim/cells/cell_168.json": "3799846432cea67b1405d64bda7cfc4f69c933eeeb4ee7b3148463f9f575f0b3",
+  "design_sim/cells/cell_180.json": "926be801eaec841d1b34ce4a5f5e82f9a98478a08634cac4b769a1c4ab7c7451",
+  "design_sim/cells/cell_192.json": "12a167efce993032b66e2dd04384bc55eda047743b4af56b2d03e7496be2411c",
+  "design_sim/cells/cell_204.json": "20146502f6df985ccafaa4dab6c0cfe92ecb34e633423ba882e9f6ad606e8f88",
+  "design_sim/cells/cell_216.json": "132444caf52dae28557f4c63b43cb04ebcb5029fa927870dd38f8d9f874b84e6",
+  "design_sim/cells/cell_228.json": "bbbe250b87ad6fc44da933b73e56692495299df743268cdbe5e3aa0971a34289",
+  "design_sim/cells/cell_240.json": "80819bb043faa448ce84e99f7e2049c5a80705ada175f1c1abc90d4c01b054a1",
+  "design_sim/cells/cell_252.json": "e687ed441da1a34ee77a4c412552af38b43988243d1c528514bebaf791681233",
+  "design_sim/cells/cell_264.json": "a6522eb5e331fac5fe39d5a1ff7d42d726010f9f170a66d2b1ff715c52e57227",
+  "design_sim/cells/cell_276.json": "c1253c85629ae3a52834838f366f959a694e39eeb7b5f2483fa067f07a99ae95",
+  "nawm_age/out/results.json": "1aa258f1eef47516b14110bced0940de9a43f5293e7070e246f376d58a74faa9",
+  "posthoc_checks.md": "7a78fc7417c0fb242c70dfc413e3ad87200526709acd198ec6ebb195468b5926",
+  "replication_rep19_2026-12-04.md": "ff1a6e768f3f6bf60a5d101b7d72f7234d24a2ac78afc62cea0f197d68772174",
+  "replication_rep19fm.md": "2f2c1b023583a4ddf878267b01756ba0ddcdcf7e8b5bd8b00f25b451efcaff7d",
+  "results.md": "4dd822d6d93471a918c5e4a23be2bfc02cd0a1187d1a41bc0a61eeb4087ef336",
+  "rev_v17q/lesion_pred/prediction.json": "0caf5a014307bb3e8d18c8500200820690d9ad17ec18dba01ed4e1123e46650e",
+  "rev_v17q/sim/out/stage2/B_S1e_v10_snr10_te70.json": "90d3225dc99785aef695827e01719c89b154109c6478fc0384c57672736a0a1b",
+  "rev_v17q/sim/out/stage2/B_S1e_v10_snr20_te70.json": "a437cd29c7b8d89a08a1e51449f4c942a3c7d6e0b78133ad97b87688bc319c5c"
+ },
+ "values": {
+  "adni_two_models_after_exclusions": 446,
+  "adni_two_models_dx": {
+   "CN": 271,
+   "Dementia": 29,
+   "MCI": 105,
+   "none": 41
+  },
+  "adni_two_models_dx_by_model": {
+   "G1": {
+    "CN": 148,
+    "Dementia": 20,
+    "MCI": 78,
+    "none": 29
+   },
+   "G2": {
+    "CN": 123,
+    "Dementia": 9,
+    "MCI": 27,
+    "none": 12
+   }
+  },
+  "adni_two_models_entered": 471,
+  "cells": {
+   "D0 S0": "cell_000.json",
+   "D0 S1b": "cell_012.json",
+   "D0 S1e": "cell_024.json",
+   "D0 S2b": "cell_036.json",
+   "D0 S2e": "cell_048.json",
+   "D0 S2i": "cell_060.json",
+   "D0 S3b": "cell_072.json",
+   "D0 S3e": "cell_084.json",
+   "D1 S0": "cell_096.json",
+   "D1 S1b": "cell_108.json",
+   "D1 S1e": "cell_120.json",
+   "D1 S2b": "cell_132.json",
+   "D1 S2e": "cell_144.json",
+   "D1 S2i": "cell_156.json",
+   "D1 S3b": "cell_168.json",
+   "D1 S3e": "cell_180.json",
+   "D2 S0": "cell_192.json",
+   "D2 S1b": "cell_204.json",
+   "D2 S1e": "cell_216.json",
+   "D2 S2b": "cell_228.json",
+   "D2 S2e": "cell_240.json",
+   "D2 S2i": "cell_252.json",
+   "D2 S3b": "cell_264.json",
+   "D2 S3e": "cell_276.json"
+  },
+  "combat_bias": {
+   "D0 S0": 0.00025745805286509865,
+   "D0 S1b": -0.00024814062441003544,
+   "D0 S1e": 0.00017469634158938523,
+   "D0 S2b": -0.054155289582252845,
+   "D0 S2e": -0.14566910828944565,
+   "D0 S2i": 0.09163398447189891,
+   "D0 S3b": -0.054078550673950586,
+   "D0 S3e": -0.14598613200194877,
+   "D1 S0": -8.543094608714369e-05,
+   "D1 S1b": 9.850074493424876e-05,
+   "D1 S1e": 0.00018722542069225662,
+   "D1 S2b": -0.05371064234368,
+   "D1 S2e": -0.145469201434927,
+   "D1 S2i": 0.0916184477740788,
+   "D1 S3b": -0.053957869310376924,
+   "D1 S3e": -0.14542922892029134,
+   "D2 S0": 9.528786259990352e-05,
+   "D2 S1b": -0.00031439234944608495,
+   "D2 S1e": 0.00015275631995078986,
+   "D2 S2b": -0.053956439507176775,
+   "D2 S2e": -0.14539083009820475,
+   "D2 S2i": 0.09136109227451379,
+   "D2 S3b": -0.05384695890105431,
+   "D2 S3e": -0.14588818338118353
+  },
+  "combat_bias_max_difference_D1": 0.0007240222342353442,
+  "combat_controls_bias": {
+   "D0 S0": 0.00027521061940234665,
+   "D0 S1b": -9.535748601155768e-06,
+   "D0 S1e": 0.000826244286701339,
+   "D0 S2b": -0.05392137361084397,
+   "D0 S2e": -0.1450194881516049,
+   "D0 S2i": 0.09120475786835837,
+   "D0 S3b": -0.05355552649253451,
+   "D0 S3e": -0.1447117914316495,
+   "D1 S0": -7.598261542551374e-05,
+   "D1 S1b": 0.0003392472426047146,
+   "D1 S1e": 0.0007976071178389672,
+   "D1 S2b": -0.05348466856952351,
+   "D1 S2e": -0.14474517920069166,
+   "D1 S2i": 0.09121100645241435,
+   "D1 S3b": -0.05347898743664604,
+   "D1 S3e": -0.1440434402167333,
+   "D2 S0": 8.517136543711524e-05,
+   "D2 S1b": -7.018589045756696e-05,
+   "D2 S1e": 0.0008467870860960176,
+   "D2 S2b": -0.05371266723063472,
+   "D2 S2e": -0.14466215969687599,
+   "D2 S2i": 0.09094602649295444,
+   "D2 S3b": -0.053335146503273076,
+   "D2 S3e": -0.14455743470020532
+  },
+  "fm_deep_n": 32,
+  "fm_larger": {
+   "core": 0.12730000000000008,
+   "deep": 0.11050000000000004,
+   "main": 0.09610000000000007,
+   "pv": 0.09350000000000003
+  },
+  "fm_larger_max": 0.12730000000000008,
+  "fm_larger_min": 0.09350000000000003,
+  "fm_original": {
+   "core": [
+    -1.4261,
+    -1.4276
+   ],
+   "deep": [
+    -0.8347,
+    -0.8115
+   ],
+   "main": [
+    -1.124,
+    -1.1349
+   ],
+   "pv": [
+    -1.2016,
+    -1.2154
+   ]
+  },
+  "fm_smaller_max": 0.34108062777045645,
+  "fm_smaller_min": 0.2390978695073236,
+  "fm_smaller_share": {
+   "core": [
+    0.23981487974195348,
+    0.2406136172597365
+   ],
+   "deep": [
+    0.34108062777045645,
+    0.32224276032039423
+   ],
+   "main": [
+    0.2566725978647687,
+    0.2638117895849854
+   ],
+   "pv": [
+    0.2390978695073236,
+    0.2477373704130328
+   ]
+  },
+  "h1_center_bootstrap": {
+   "G1": [
+    -1.1473,
+    -1.0989
+   ],
+   "G2": [
+    -1.1704,
+    -1.0974
+   ]
+  },
+  "nawm_B_far_both": -1.176137546022907,
+  "nawm_B_far_extra": -1.0990402805789556,
+  "nawm_B_near_both": -0.6593415930997867,
+  "nawm_B_near_extra": -0.5822443276558351,
+  "nawm_L20_both": -0.983047976202143,
+  "nawm_L20_extra": -0.9059507107581913,
+  "refA_mean_mc_te71": [
+   -1.270759933978311,
+   -0.677967856028041,
+   -0.37626607399909684
+  ],
+  "second_te_snr10": {
+   "power": 0.24419753086419754,
+   "se_ratio": 3.0885981498511734,
+   "width": 0.49758117845064576
+  },
+  "second_te_snr20": {
+   "power": 0.7355555555555555,
+   "se_ratio": 2.75670853727628,
+   "width": 0.2449777255508824
+  },
+  "xstar_both_low": {
+   "Prisma": 8.573091038851999,
+   "Prisma Fit": 15.372550065512769
+  },
+  "xstar_both_point": {
+   "Prisma": 20.66789890814107,
+   "Prisma Fit": 23.896209968370385
+  },
+  "xstar_extra_low": {
+   "Prisma": 3.0069603089941666,
+   "Prisma Fit": 5.181163354427554
+  },
+  "xstar_extra_point": {
+   "Prisma": 6.760205028695054,
+   "Prisma Fit": 7.67791943217162
+  }
+ }
+}

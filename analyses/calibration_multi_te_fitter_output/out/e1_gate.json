@@ -1,0 +1,146 @@
+{
+ "loader": {
+  "by": {
+   "kb_L1|sub-01|TE62": 0.0,
+   "kb_L1|sub-01|TE72": 0.0,
+   "kb_L1|sub-01|TE82": 0.0,
+   "kb_L1|sub-01|TE92": 0.0,
+   "kb_L1|sub-01|TE102": 0.0,
+   "kb_L1|sub-01|TE112": 0.0,
+   "kb_L1|sub-01|TE122": 0.0,
+   "kb_L1|sub-01|TE132": 0.0,
+   "kb_L1|sub-02|TE62": 0.0,
+   "kb_L1|sub-02|TE72": 0.0,
+   "kb_L1|sub-02|TE82": 0.0,
+   "kb_L1|sub-02|TE92": 0.0,
+   "kb_L1|sub-02|TE102": 0.0,
+   "kb_L1|sub-02|TE112": 0.0,
+   "kb_L1|sub-02|TE122": 0.0,
+   "kb_L1|sub-02|TE132": 0.0,
+   "kb_L1|sub-03|TE62": 0.0,
+   "kb_L1|sub-03|TE72": 0.0,
+   "kb_L1|sub-03|TE82": 0.0,
+   "kb_L1|sub-03|TE92": 0.0,
+   "kb_L1|sub-03|TE102": 0.0,
+   "kb_L1|sub-03|TE112": 0.0,
+   "kb_L1|sub-03|TE122": 0.0,
+   "kb_L1|sub-03|TE132": 0.0,
+   "raw|sub-01|TE62": 0.0,
+   "raw|sub-01|TE72": 0.0,
+   "raw|sub-01|TE82": 0.0,
+   "raw|sub-01|TE92": 0.0,
+   "raw|sub-01|TE102": 0.0,
+   "raw|sub-01|TE112": 0.0,
+   "raw|sub-01|TE122": 0.0,
+   "raw|sub-01|TE132": 0.0,
+   "raw|sub-02|TE62": 0.0,
+   "raw|sub-02|TE72": 0.0,
+   "raw|sub-02|TE82": 0.0,
+   "raw|sub-02|TE92": 0.0,
+   "raw|sub-02|TE102": 0.0,
+   "raw|sub-02|TE112": 0.0,
+   "raw|sub-02|TE122": 0.0,
+   "raw|sub-02|TE132": 0.0,
+   "raw|sub-03|TE62": 0.0,
+   "raw|sub-03|TE72": 0.0,
+   "raw|sub-03|TE82": 0.0,
+   "raw|sub-03|TE92": 0.0,
+   "raw|sub-03|TE102": 0.0,
+   "raw|sub-03|TE112": 0.0,
+   "raw|sub-03|TE122": 0.0,
+   "raw|sub-03|TE132": 0.0
+  },
+  "slopes": {
+   "kb_L1": {
+    "pooled_mean": 0.004922751627744048,
+    "stored": 0.004922751627744047,
+    "diff": 8.673617379884035e-19,
+    "by_participant": [
+     0.004823470997647734,
+     0.005363029655743841,
+     0.004581754229840567
+    ],
+    "stored_by_participant": [
+     0.004823470997647735,
+     0.005363029655743841,
+     0.004581754229840567
+    ]
+   },
+   "raw": {
+    "pooled_mean": 0.00784499473104014,
+    "stored": 0.007844994731040143,
+    "diff": 1.734723475976807e-18,
+    "by_participant": [
+     0.008239075277807869,
+     0.007984755199886713,
+     0.007311153715425843
+    ],
+    "stored_by_participant": [
+     0.00823907527780787,
+     0.007984755199886713,
+     0.0073111537154258435
+    ]
+   }
+  },
+  "max_abs_unit_diff": 0.0,
+  "pooled_slope_diff": 1.734723475976807e-18,
+  "pass": true
+ },
+ "te62_refit": {
+  "by": {
+   "sub-01": {
+    "by_map": {
+     "NDI": 0.0,
+     "ODI": 0.0,
+     "FWF": 0.0
+    },
+    "max_abs_diff": 0.0,
+    "pass_": true,
+    "n_domain": 93470,
+    "n_brain": 94331,
+    "wall_s": 38.70458102226257,
+    "peak_rss_mb": 618.98828125
+   },
+   "sub-02": {
+    "by_map": {
+     "NDI": 0.0,
+     "ODI": 0.0,
+     "FWF": 0.0
+    },
+    "max_abs_diff": 0.0,
+    "pass_": true,
+    "n_domain": 97876,
+    "n_brain": 99002,
+    "wall_s": 39.76488184928894,
+    "peak_rss_mb": 625.1171875
+   },
+   "sub-03": {
+    "by_map": {
+     "NDI": 0.0,
+     "ODI": 0.0,
+     "FWF": 0.0
+    },
+    "max_abs_diff": 0.0,
+    "pass_": true,
+    "n_domain": 102434,
+    "n_brain": 103052,
+    "wall_s": 40.20369577407837,
+    "peak_rss_mb": 629.55078125
+   }
+  },
+  "max_abs_diff": 0.0,
+  "pass_": true
+ },
+ "synthetic_pass": false,
+ "failed": [
+  "E1-S"
+ ],
+ "pass_": false,
+ "subjects": [
+  "sub-01",
+  "sub-02",
+  "sub-03"
+ ],
+ "wall_s": 174.68466806411743,
+ "finished_utc": "2026-12-11T10:39:36+00:00"
+}

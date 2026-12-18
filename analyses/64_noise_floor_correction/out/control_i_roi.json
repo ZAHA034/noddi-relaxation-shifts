@@ -1,0 +1,16 @@
+{
+ "roi_max_rel_diff_raw_vs_stored_COMMON": 0.0,
+ "tol_roi": 1e-05,
+ "pooled_slope_rel_diff_raw_vs_stored_COMMON": 0.0,
+ "spearman_abs_diff": 0.0,
+ "linear_share_abs_diff": 0.0,
+ "tol_outcomes": 1e-08,
+ "analysis_linear_share_raw_vs_stored_COMMON_max_abs": 0.0,
+ "analysis_pair_62_132_raw_vs_stored_COMMON_max_abs": 0.0,
+ "ORIGINAL_linear_share_x": 0.8148148148148148,
+ "ORIGINAL_linear_share_y": 0.9012345679012346,
+ "ORIGINAL_vs_stored_orig_analysis_max_abs": 0.0,
+ "stored_judge_x": 0.8148,
+ "stored_judge_y": 0.9012,
+ "ok": true
+}

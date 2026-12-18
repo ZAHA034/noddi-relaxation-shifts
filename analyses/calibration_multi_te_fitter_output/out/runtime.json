@@ -1,0 +1,26 @@
+{
+ "started_utc": "2026-12-11T12:37:22+00:00",
+ "finished_utc": "2026-12-11T14:40:57+00:00",
+ "wall_s": 7415.057869434357,
+ "peak_rss_total_mb": 10026.09765625,
+ "min_free_gb": 6.062351226806641,
+ "disk_waits": [
+  {
+   "start_utc": "2026-12-11T12:54:07+00:00",
+   "end_utc": "2026-12-11T12:55:27+00:00",
+   "closed_s": 80.3,
+   "free_gb_start": 9.94,
+   "free_gb_end": 16.99
+  },
+  {
+   "start_utc": "2026-12-11T13:54:05+00:00",
+   "end_utc": "2026-12-11T13:55:27+00:00",
+   "closed_s": 81.5,
+   "free_gb_start": 9.88,
+   "free_gb_end": 17.28
+  }
+ ],
+ "disk_wait_total_s": 161.8,
+ "gate_closed_now": false,
+ "n_waiter_events": 6
+}

@@ -1,0 +1,54 @@
+study_id,disease,tissue_class,status,access,flag,region,field_T,TE_ms,ndi_ctrl,ndi_pat,d,d_per_TE,ext_pct,both_pct,var_d,journal,sd_type
+Slattery2017a,AD,WM-other,included,full text,,left anterior quadrant of mean WM skeleton,3,92.0,0.538,0.554,0.0646,0.7017,-3.5202,-8.9826,0.0009,Neurobiology of aging,SD
+Slattery2017a,AD,WM-other,included,full text,,left posterior quadrant of mean WM skeleton,3,92.0,0.518,0.559,0.1651,1.7943,-8.534,-20.1517,0.001,Neurobiology of aging,SD
+Slattery2017a,AD,WM-other,included,full text,,right anterior quadrant of mean WM skeleton,3,92.0,0.539,0.555,0.0646,0.7019,-3.5214,-8.9857,0.0011,Neurobiology of aging,SD
+Slattery2017a,AD,WM-other,included,full text,,right posterior quadrant of mean WM skeleton,3,92.0,0.511,0.552,0.1647,1.7907,-8.5186,-20.12,0.0023,Neurobiology of aging,SD
+Fu2020a,AD,WM-other,"candidate, unconfirmed",abstract only,,None,,,,,,,,,,Clinical neuroradiology,not printed (abstract)
+Fu2023a,AD,WM-other,"candidate, unconfirmed",abstract only,,None,,,,,,,,,,Clinical neuroradiology,not printed (abstract)
+Gozdas2021a,AD,WM-other,"candidate, unconfirmed",not accessible,,None,,,,,,,,,,Cerebral cortex,not printed (abstract)
+Chen2021a,MS,lesion,included,full text,,T2-hyperintense lesion ROIs vs anatomically matched contrala,3.0,74.0,0.5791,0.4793,-0.4019,-5.4314,39.3603,323.6651,,Journal of neuroimaging : official journal of the American Society of Neuroimaging,not stated (Table 4 note: 'mean+/-error'
+Chen2021a,MS,lesion,included,full text,,chronic black hole ROIs vs contralateral T2-lesion ROIs (208,3.0,74.0,0.3826,0.2453,-0.6453,-8.7204,82.9699,,,Journal of neuroimaging : official journal of the American Society of Neuroimaging,not stated (Table 4 note: 'mean+/-error'
+Chen2021a,MS,NAWM,included,full text,,internal capsule only: 80 NAWM ROIs (16 patients) vs 54 norm,3.0,74.0,0.6973,0.7075,0.0488,0.6595,-3.3155,-8.4882,0.036,Journal of neuroimaging : official journal of the American Society of Neuroimaging,not stated (Table 4 note: 'mean+/-error'
+Wang2026a,MS,NAWM,included,full text,,deep brain WM (deep + periventricular WM mask) minus lesions,3.0,88.0,0.58,0.54,-0.1624,-1.8458,10.6172,35.0663,0.0005,Annals of clinical and translational neurology,SD (Methods: mean (SD))
+Wang2026a,MS,lesion,included,full text,,deep brain WM lesions (lesion vs control deep WM),3.0,88.0,0.58,0.36,-0.8981,-10.2061,113.0913,,0.0007,Annals of clinical and translational neurology,SD (Methods: mean (SD))
+Wang2026a,MS,WM-global,included,full text,,deep brain WM (lesions + NAWM combined),3.0,88.0,0.58,0.54,-0.1624,-1.8458,10.6172,35.0663,0.0007,Annals of clinical and translational neurology,SD (Table 1 header: mean (SD))
+Cipriano2025a,MS,NAWM,excluded: no printed means,full text,,NAWM and WM lesions vs HC WM,3.0,100.0,,,,,,,,Brain communications,not printed
+York2022a,MS,NAWM,included,full text,,NAWM (whole-brain NAWM mask) vs HC whole WM (excl. cerebellu,3.0,74.0,0.605,0.577,-0.1159,-1.5658,8.8642,28.2454,,NeuroImage. Clinical,control: SD (Table 3); patients: mean [r
+York2022a,MS,lesion,included,full text,,WML (whole-brain) vs HC whole WM (excl. cerebellum),3.0,74.0,0.605,0.379,-0.9201,-12.4343,182.952,,,NeuroImage. Clinical,control: SD (Table 3); patients: mean [r
+Collorone2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,91.0,,,,,,,,Brain : a journal of neurology,not printed
+Johnson2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,82.0,,,,,,,,Frontiers in neurology,not printed
+York2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,,,,,,,,,Brain communications,not printed
+Yoon2022a,MS,NAWM,excluded: no printed means,full text,,,3.0,74.0,,,,,,,,Frontiers in neurology,not printed
+VandenBulcke2024a,MS,NAWM,excluded: no printed means,full text,,,3.0,77.0,,,,,,,,NeuroImage. Clinical,not printed
+Jakuszyk2024a,MS,NAWM,excluded: no printed means,full text,,,3.0,101.0,,,,,,,,Brain communications,not printed
+Radetz2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,111.0,,,,,,,,Frontiers in immunology,not printed
+Gharaylou2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,105.0,,,,,,,,Frontiers in neurology,not printed
+Rahmanzadeh2021a,MS,NAWM,excluded: no printed means,full text,,,3.0,75.0,,,,,,,,Brain : a journal of neurology,not printed
+Weeda2024a,MS,NAWM,excluded: no printed means,full text,,,3.0,86.0,,,,,,,,Journal of neurology,not printed
+Rahmanzadeh2022a,MS,NAWM,excluded: model not NODDI / no printed means,full text,,,3.0,75.0,,,,,,,,Annals of neurology,not printed
+Collorone2020a,MS,NAWM,"candidate, unconfirmed",not accessible,,,3.0,,,,,,,,,"Multiple sclerosis (Houndmills, Basingstoke, England)",not printed
+Margoni2022a,MS,NAWM,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Multiple sclerosis and related disorders,not printed
+Margoni2022b,MS,NAWM,"candidate, unconfirmed",not accessible,,,,,,,,,,,,"Journal of neurology, neurosurgery, and psychiatry",not printed
+Schneider2017a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Functional neurology,not printed
+Preziosa2023a,MS,NAWM,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Journal of neurology,not printed
+Kato2022a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Journal of the neurological sciences,not printed
+Storelli2022a,MS,WM-global,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Journal of neurology,not printed
+Caranova2025a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Journal of neuroimaging,not printed
+Mustafi2019a,MS,lesion,"candidate, unconfirmed",full text (table is an image),,,3.0,114.24,,,,,,,,Neural regeneration research,not printed
+Joseph2025a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Multiple sclerosis and related disorders,not printed
+Yu2026a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,AJNR. American journal of neuroradiology,not printed
+Granberg2017a,MS,lesion,"candidate, unconfirmed",not accessible,,,3.0,,,,,,,,,Brain : a journal of neurology,not printed
+DeSantis2019a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Neuroscience,not printed
+Chen2025a,MS,lesion,"candidate, unconfirmed",not accessible,,,,,,,,,,,,Multiple sclerosis and related disorders,not printed
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps minor (central segment),3.0,115.0,0.78,0.67,-0.5575,-4.8477,33.7039,214.3188,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum body (central segment),3.0,115.0,0.73,0.68,-0.2409,-2.0944,12.2217,41.7601,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps major (central segment),3.0,115.0,0.83,0.75,-0.487,-4.2349,28.2406,147.3195,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps minor (central segment),3.0,115.0,0.78,0.72,-0.3212,-2.7931,16.992,64.7076,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum body (central segment),3.0,115.0,0.73,0.69,-0.1945,-1.6913,9.643,31.2156,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps major (central segment),3.0,115.0,0.83,0.78,-0.32,-2.7823,16.915,64.2959,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps minor (central segment),3.0,115.0,0.78,0.62,-0.7761,-6.7489,54.0691,1871.0245,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum body (central segment),3.0,115.0,0.73,0.58,-0.6718,-5.8422,43.6354,460.9604,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Dobrynina2024a,SVD,WM-other,included,full text,median_not_mean,corpus callosum forceps major (central segment),3.0,115.0,0.83,0.67,-0.8774,-7.6299,65.7705,,,"Diagnostics (Basel, Switzerland)",IQR (median [Q25;Q75] printed; no means 
+Kremneva2026,SVD,WM-other,excluded: no printed means,full text,,corpus callosum forceps major / forceps minor / body (5-95% ,3.0,115.0,,,,,,,,"Diagnostics (Basel, Switzerland)",not printed
+Jochems2024,SVD,WMH,excluded: no printed means,full text,,stable NAWM vs stable WMH vs progressing/regressing WMH (wit,3.0,,,,,,,,,Journal of the American Heart Association,not printed
+Bussy2026,SVD,WMH,"candidate, unconfirmed",not accessible,,None,,,,,,,,,,Brain : a journal of neurology,None

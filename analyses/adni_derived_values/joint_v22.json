@@ -1,0 +1,481 @@
+{
+ "source": "rev_v19/adni_results/posthoc_checks.md",
+ "source_sha256": "7a78fc7417c0fb242c70dfc413e3ad87200526709acd198ec6ebb195468b5926",
+ "relaxsens_sha256": "553f6b39c1238c2635352b5ece3f44fcb502811db2835c1bd3407208391e367b",
+ "prior": {
+  "t2in_control": [
+   70.0,
+   95.0
+  ],
+  "ratio_control": [
+   1.0,
+   1.8
+  ],
+  "t1_control": [
+   850.0,
+   1100.0
+  ],
+  "t1_factor": [
+   1.17,
+   1.56
+  ],
+  "pd_ratio": [
+   1.0,
+   1.23
+  ]
+ },
+ "reported": {
+  "ratio": {
+   "stick": [
+    0.77,
+    1.02
+   ],
+   "ball": [
+    2.1,
+    3.4
+   ]
+  },
+  "absolute": {
+   "stick": [
+    63.0,
+    84.0
+   ],
+   "ball": [
+    110.0,
+    177.0
+   ]
+  }
+ },
+ "groups": {
+  "G1": {
+   "te": 71.0,
+   "tr": 3400.0,
+   "negctrl_abs": 0.0062,
+   "rows": {
+    "main": {
+     "delta": [
+      -1.124,
+      -1.1473,
+      -1.0989
+     ],
+     "log_rin": [
+      -0.3412,
+      -0.3539,
+      -0.3282
+     ],
+     "shift": 0.0062,
+     "rin_upper": 0.7246981903299029,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.112,
+       "t2en_control": 62.97,
+       "t1_control": 850.0,
+       "delta": -1.0989,
+       "rin": 0.6945
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 78.3,
+       "ratio": 1.411,
+       "t2en_control": 55.47,
+       "t1_control": 1100.0,
+       "delta": -1.0989,
+       "rin": 0.7247
+      }
+     }
+    },
+    "pv": {
+     "delta": [
+      -1.2016,
+      -1.2262,
+      -1.1761
+     ],
+     "log_rin": [
+      -0.3515,
+      -0.3647,
+      -0.3384
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.7129100668311393,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.22,
+       "t2en_control": 57.4,
+       "t1_control": 850.0,
+       "delta": -1.1761,
+       "rin": 0.6945
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 79.74,
+       "ratio": 1.506,
+       "t2en_control": 52.96,
+       "t1_control": 1100.0,
+       "delta": -1.1761,
+       "rin": 0.7129
+      }
+     }
+    },
+    "deep": {
+     "delta": [
+      -0.8347,
+      -0.867,
+      -0.8033
+     ],
+     "log_rin": [
+      -0.1826,
+      -0.1963,
+      -0.1697
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.8439179540100761,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 78.28,
+       "ratio": 1.0,
+       "t2en_control": 78.28,
+       "t1_control": 850.0,
+       "delta": -0.9111,
+       "rin": 0.7171
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.076,
+       "t2en_control": 65.03,
+       "t1_control": 850.0,
+       "delta": -0.8033,
+       "rin": 0.84
+      }
+     }
+    },
+    "core": {
+     "delta": [
+      -1.4261,
+      -1.4511,
+      -1.3916
+     ],
+     "log_rin": [
+      -0.487,
+      -0.5034,
+      -0.4671
+     ],
+     "shift": 0.0062,
+     "rin_upper": 0.6307157458191625,
+     "reading": "outside prior only",
+     "ratio": {
+      "status": "not reached",
+      "closest": null
+     },
+     "absolute": {
+      "status": "outside prior only",
+      "closest": {
+       "t2in_control": 92.46,
+       "ratio": 1.867,
+       "t2en_control": 49.52,
+       "t1_control": 1100.0,
+       "delta": -1.3916,
+       "rin": 0.6307
+      }
+     }
+    },
+    "core_pv": {
+     "delta": [
+      -1.5085,
+      -1.5335,
+      -1.4755
+     ],
+     "log_rin": [
+      -0.5007,
+      -0.5184,
+      -0.4778
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.620146213822661,
+     "reading": "outside prior only",
+     "ratio": {
+      "status": "not reached",
+      "closest": null
+     },
+     "absolute": {
+      "status": "outside prior only",
+      "closest": {
+       "t2in_control": 94.54,
+       "ratio": 1.998,
+       "t2en_control": 47.31,
+       "t1_control": 1100.0,
+       "delta": -1.4755,
+       "rin": 0.6201
+      }
+     }
+    },
+    "core_deep": {
+     "delta": [
+      -1.0535,
+      -1.126,
+      -0.9851
+     ],
+     "log_rin": [
+      -0.2721,
+      -0.3123,
+      -0.2349
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.7906499106666844,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 71.18,
+       "ratio": 1.0,
+       "t2en_control": 71.18,
+       "t1_control": 850.0,
+       "delta": -1.002,
+       "rin": 0.698
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 71.43,
+       "ratio": 1.261,
+       "t2en_control": 56.66,
+       "t1_control": 1100.0,
+       "delta": -0.9851,
+       "rin": 0.7906
+      }
+     }
+    }
+   }
+  },
+  "G2": {
+   "te": 71.0,
+   "tr": 3400.0,
+   "negctrl_abs": 0.0076,
+   "rows": {
+    "main": {
+     "delta": [
+      -1.1349,
+      -1.1704,
+      -1.0974
+     ],
+     "log_rin": [
+      -0.3511,
+      -0.3709,
+      -0.3284
+     ],
+     "shift": 0.0076,
+     "rin_upper": 0.7255683501497715,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.11,
+       "t2en_control": 63.09,
+       "t1_control": 850.0,
+       "delta": -1.0974,
+       "rin": 0.6945
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 78.19,
+       "ratio": 1.409,
+       "t2en_control": 55.49,
+       "t1_control": 1100.0,
+       "delta": -1.0974,
+       "rin": 0.7256
+      }
+     }
+    },
+    "pv": {
+     "delta": [
+      -1.2154,
+      -1.2479,
+      -1.1797
+     ],
+     "log_rin": [
+      -0.3654,
+      -0.388,
+      -0.3437
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.7091416386329178,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.225,
+       "t2en_control": 57.16,
+       "t1_control": 850.0,
+       "delta": -1.1797,
+       "rin": 0.6945
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 80.21,
+       "ratio": 1.513,
+       "t2en_control": 53.03,
+       "t1_control": 1100.0,
+       "delta": -1.1797,
+       "rin": 0.7091
+      }
+     }
+    },
+    "deep": {
+     "delta": [
+      -0.8115,
+      -0.8384,
+      -0.7789
+     ],
+     "log_rin": [
+      -0.1725,
+      -0.1836,
+      -0.1545
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.8568434921420968,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 79.35,
+       "ratio": 1.0,
+       "t2en_control": 79.35,
+       "t1_control": 850.0,
+       "delta": -0.8989,
+       "rin": 0.7197
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.0,
+       "ratio": 1.052,
+       "t2en_control": 66.52,
+       "t1_control": 850.0,
+       "delta": -0.7789,
+       "rin": 0.84
+      }
+     }
+    },
+    "core": {
+     "delta": [
+      -1.4276,
+      -1.4816,
+      -1.3858
+     ],
+     "log_rin": [
+      -0.4887,
+      -0.5222,
+      -0.4621
+     ],
+     "shift": 0.0076,
+     "rin_upper": 0.6347652712514176,
+     "reading": "outside prior only",
+     "ratio": {
+      "status": "not reached",
+      "closest": null
+     },
+     "absolute": {
+      "status": "outside prior only",
+      "closest": {
+       "t2in_control": 91.69,
+       "ratio": 1.852,
+       "t2en_control": 49.5,
+       "t1_control": 1100.0,
+       "delta": -1.3858,
+       "rin": 0.6348
+      }
+     }
+    },
+    "core_pv": {
+     "delta": [
+      -1.5081,
+      -1.5602,
+      -1.4669
+     ],
+     "log_rin": [
+      -0.5033,
+      -0.5395,
+      -0.4763
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.6210771311568487,
+     "reading": "outside prior only",
+     "ratio": {
+      "status": "not reached",
+      "closest": null
+     },
+     "absolute": {
+      "status": "outside prior only",
+      "closest": {
+       "t2in_control": 94.35,
+       "ratio": 1.985,
+       "t2en_control": 47.54,
+       "t1_control": 1100.0,
+       "delta": -1.4669,
+       "rin": 0.6211
+      }
+     }
+    },
+    "core_deep": {
+     "delta": [
+      -1.0195,
+      -1.0672,
+      -0.9659
+     ],
+     "log_rin": [
+      -0.2471,
+      -0.259,
+      -0.2272
+     ],
+     "shift": 0.0,
+     "rin_upper": 0.7967614140710347,
+     "reading": "within prior",
+     "ratio": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 71.87,
+       "ratio": 1.0,
+       "t2en_control": 71.87,
+       "t1_control": 850.0,
+       "delta": -0.9924,
+       "rin": 0.7
+      }
+     },
+     "absolute": {
+      "status": "within prior",
+      "closest": {
+       "t2in_control": 70.89,
+       "ratio": 1.24,
+       "t2en_control": 57.18,
+       "t1_control": 1100.0,
+       "delta": -0.9659,
+       "rin": 0.7968
+      }
+     }
+    }
+   }
+  }
+ }
+}

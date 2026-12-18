@@ -1,0 +1,11 @@
+{
+ "started_utc": "2026-12-11T12:08:43+00:00",
+ "finished_utc": "2026-12-11T12:33:38+00:00",
+ "wall_s": 1494.4076397418976,
+ "peak_rss_total_mb": 10140.1640625,
+ "min_free_gb": 16.426414489746094,
+ "disk_waits": [],
+ "disk_wait_total_s": 0.0,
+ "gate_closed_now": false,
+ "n_waiter_events": 0
+}

@@ -1,0 +1,44 @@
+{
+ "f1_maps_pdf": "manuscript_tex_2026-10-31/figures/F1_maps.pdf",
+ "f1_maps_sha256": "743746443c32b9c7304b7c2cd94eee2494fb771355ba0937513efbf590c57165",
+ "window_ndi": [
+  0.03778876125812531,
+  0.914748785495758
+ ],
+ "grey_step": 0.0034256250946782525,
+ "te_ms": [
+  62,
+  92,
+  132
+ ],
+ "brain_median_ndi": {
+  "TE62": 0.4814,
+  "TE92": 0.4883,
+  "TE132": 0.5294
+ },
+ "brain_quartiles_ndi": {
+  "TE62": [
+   0.406,
+   0.4814,
+   0.5739
+  ],
+  "TE92": [
+   0.406,
+   0.4883,
+   0.5979
+  ],
+  "TE132": [
+   0.4197,
+   0.5294,
+   0.663
+  ]
+ },
+ "model": {
+  "gap_site_B": -0.34615384615384626,
+  "gap_site_A": -0.4945054945054945,
+  "change": -0.14835164835164827,
+  "fraction_gap": -0.2451224580329849,
+  "crossing_te_ms": 49.569208180003606
+ },
+ "note": "display only; values recovered from the drawn 8-bit tiles of Fig. S1; no statistic, no test"
+}

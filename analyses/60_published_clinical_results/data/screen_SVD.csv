@@ -1,0 +1,47 @@
+pmid,first_author_year,short_title,decision,reason,access
+39202326,Dobrynina2024,cSVD cognitive impairment corpus callosum microstructure,included,medians [IQR] printed per CC segment; TE 115 ms; 3T,full text
+37994894,Dobrynina2023,Corpus callosum integrity predictor of microangiopathy progression (Russian),excluded,duplicate cohort of 39202326 (same n=166/44); no PMC; abstract has no means,abstract only
+42739291,Kremneva2026,CC microstructure in two forms of sporadic SVD,excluded,no printed means (adjusted differences only; group means in supplement); overlapping cohort,full text
+38293936,Jochems2024,MRI tissue signatures WMH regression (NAWM vs WMH),excluded,no printed means (Tukey differences only); TE not in text; no controls,full text
+42249443,Bussy2026,WM microstructure fingerprint of cSVD (BrainLaus),candidate,full text not accessible (paywall); abstract has no means,not accessible
+33199431,Konieczny2021,Multi-shell diffusion models in SVD and CADASIL,excluded,patients only (no control group); no PMC full text read,abstract only
+38811690,Le Grand2024,Diffusion imaging genomics cSVD (GWAS),excluded,genetic association study; no patient vs control means,abstract only
+39437659,Antoniades2024,MRI brain-age heterogeneity,excluded,not SVD patients; no printed NDI group means in abstract,abstract only
+41544981,Yue2026,NODDI and DTI-ALPS in non-stroke atrial fibrillation,excluded,not SVD/WMH disease area (atrial fibrillation); no means in abstract; no PMC,abstract only
+30518734,Hara2019,WMH regression after bypass in Moyamoya (case),excluded,single case report; moyamoya,abstract only
+38661548,Brett2024,WMH and microstructure in contact sport athletes,excluded,not SVD; regression coefficients,abstract only
+40339711,Li2025,Hippocampal subfield NODDI in CSVD with MCI,excluded,grey matter (hippocampus) only,abstract only
+42177420,Li2026,NODDI in cerebral microbleeds CSVD,excluded,cortical/caudate grey matter only,abstract only
+34775867,Wartolowska2022,Pulsatile vs steady BP and white matter damage UK Biobank,excluded,population cohort; regression only; no patient/control means,abstract only
+34136811,Raghavan2021,Diffusion models ageing pathology cognition Mayo,excluded,continuous associations; no patient vs control means in abstract,abstract only
+38747525,Rudolph2024,Plasma MRI amyloid PET biomarkers community cohort,excluded,NODDI free water only; no NDI patient-control means,abstract only
+39899046,Mao2025,Cortical degeneration in subcortical vascular cognitive impairment,excluded,cortical grey matter-based NODDI only,abstract only
+33919810,Ueno2021,l-carnitine hemodialysis white matter dMRI,excluded,hemodialysis not SVD; n=14 vs 10; not assessed further,abstract only
+43032853,Mak2026,White matter microstructure and WMH in isolated RBD,excluded,not SVD; regression within patients,abstract only
+41607669,Rudolph2025,ARTS arteriolosclerosis biomarker (medRxiv),excluded,preprint (published as 42168785),abstract only
+42168785,Rudolph2026,ARTS arteriolosclerosis biomarker (Alzheimers Dement),excluded,regression with NODDI free water only,abstract only
+35478843,Shi2022,Bibliometric analysis of WMH studies,excluded,review/bibliometric,abstract only
+41164858,Cai2026,Cholinergic disruption in SVD (Stroke),excluded,patients only (no controls); regression,abstract only
+41457927,Li2025b,Cortical microinfarct effects in SVD,excluded,patients only; lesion vs mirrored region; not WMH/NAWM,abstract only
+39977717,Coors2025,Plasma NfL and brain microstructure Rhineland,excluded,population regression; no patients,abstract only
+40694740,Faubion2025,Menopausal hormone therapy white matter KEEPS,excluded,RCT arms; not SVD,abstract only
+42996777,Yasuno2026,PCA brain fluid dynamics composite Alzheimer spectrum,excluded,free water only; AD spectrum,abstract only
+38472178,Heise2024,APOE genotype and brain structure UK Biobank,excluded,population genotype study; effect sizes,abstract only
+39848683,Qiao2025,Systemic inflammation and WMH microstructure UK Biobank,excluded,population regression,abstract only
+40464223,Li2025c,Handgrip strength testosterone WMH microstructure UK Biobank,excluded,population regression,abstract only
+36310536,Seyedsalehi2023,Education brain reserve Alzheimer Mendelian randomization,excluded,Mendelian randomization,abstract only
+36794682,Fu2023,Life's Simple 7 WMH microstructure UK Biobank,excluded,population regression,abstract only
+36728016,Ning2023,Sleep behaviours WMH microstructure UK Biobank,excluded,population regression,abstract only
+42426212,Yu2026,Choroid plexus cognitive decline dementia UK Biobank,excluded,population cohort; mediation,abstract only
+33903905,Collorone2021,First demyelinating event microstructure,excluded,multiple sclerosis (other tag),abstract only
+28244188,Sperl2017,Model-based denoising spherical deconvolution,excluded,methods paper,abstract only
+33936992,Hong2021,Cortical degeneration NODDI chronic lacunar infarcts,excluded,cortical grey matter,abstract only
+34877533,York2021,g-ratio and lesion severity newly diagnosed MS,excluded,multiple sclerosis (other tag),abstract only
+38831519,Lapucci2024,Lesion microstructure NMOSD MOGAD,excluded,not SVD,abstract only
+39955814,Chen2025,NODDI in MOGAD and NMOSD,excluded,not SVD (microvascular lesions in controls only as comparison; no means in abstract),abstract only
+29053798,Granberg2017,Cortical and WM neuroaxonal pathology early MS,excluded,multiple sclerosis (other tag),abstract only
+39258257,Jakuszyk2024,MS and NMOSD cerebral damage,excluded,multiple sclerosis (other tag),abstract only
+36865371,Meijboom2022,FutureMS MRI protocol,excluded,protocol paper,abstract only
+41074918,Al-Amin2025,APOE4 white matter mouse model,excluded,animal,abstract only
+36265199,York2022,Longitudinal MRI markers early RRMS,excluded,multiple sclerosis (other tag),abstract only
+32741837,Badji2020,Arterial stiffness corpus callosum,excluded,regression in older adults; no patient/control groups,abstract only

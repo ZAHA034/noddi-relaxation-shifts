@@ -1,0 +1,55 @@
+{
+ "E1-L": {
+  "clean": {
+   "max_abs_unit_diff": 0.0,
+   "pooled_slope_diff": 0.0,
+   "pass_": true
+  },
+  "planted_common_from_8_series": {
+   "max_abs_unit_diff": 0.010804831981658936,
+   "pooled_slope_diff": 1.9460890867241745e-06,
+   "pass_": false
+  }
+ },
+ "E1-B": {
+  "clean": {
+   "by_map": {
+    "NDI": 0.0,
+    "ODI": 0.0,
+    "FWF": 0.0
+   },
+   "max_abs_diff": 0.0,
+   "pass_": true
+  },
+  "planted_refit_on_adjusted_dwi": {
+   "by_map": {
+    "NDI": 0.08036947250366211,
+    "ODI": 0.18056854605674744,
+    "FWF": 0.05447027087211609
+   },
+   "max_abs_diff": 0.18056854605674744,
+   "pass_": false
+  },
+  "n_voxels": 864
+ },
+ "timing": {
+  "make_volume_s": 2.145632028579712,
+  "n_mask": 136800,
+  "adjust_and_shell_means_2_variants_per_series_s": 3.8155508041381836,
+  "amico_kernels_and_fit_s": 47.2521870136261,
+  "amico_fit_only_s": 44.40352916717529,
+  "flirt_applyxfm_s": 0.226823091506958,
+  "convertwarp_s": 7.221600770950317,
+  "applywarp_s": 6.287809610366821,
+  "model_means_per_voxel_s": 0.004527293841044108,
+  "joint_fit_per_voxel_s_kb_L1": 0.021162018775939942,
+  "joint_fit_share_at_bound_kb_L1": 0.12,
+  "joint_fit_per_voxel_s_S_a": 0.024288431803385416,
+  "joint_fit_share_at_bound_S_a": 0.13333333333333333,
+  "joint_fit_per_voxel_s_S_b": 0.10240323066711426,
+  "joint_fit_share_at_bound_S_b": 0.4,
+  "joint_fit_per_voxel_s_S_c": 0.03545796076456706,
+  "joint_fit_share_at_bound_S_c": 0.62
+ },
+ "wall_s": 154.59101629257202
+}

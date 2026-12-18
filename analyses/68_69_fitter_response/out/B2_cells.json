@@ -1,0 +1,1300 @@
+{
+ "plan_sha256": "3dfa0eeeb6e86fb5a7757f094e690fdfd6b46cca6798f03298f221025a347c8b",
+ "order": "design (72_102, 72_132, 72_102_132) > scenario (H0-P7, H1, HH) > n (10..400); H0-size cells follow: design > n",
+ "seed": "[20261215, 4, cell index]",
+ "n_studies": 20000,
+ "n_primary_cells": 63,
+ "n_h0size_cells": 21,
+ "primary_cells": [
+  {
+   "index": 0,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 1,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 2,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 3,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 4,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 5,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 6,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 7,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 8,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 9,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 10,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 11,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 12,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 13,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H1",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 14,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 15,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 16,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 17,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 18,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 19,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 20,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "HH",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 21,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 22,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 23,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 24,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 25,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 26,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 27,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 28,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 29,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 30,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 31,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 32,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 33,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 34,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H1",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 35,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 36,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 37,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 38,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 39,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 40,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 41,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "HH",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 42,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 43,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 44,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 45,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 46,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 47,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 48,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H0-P7|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 49,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 50,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 51,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 52,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 53,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 54,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 55,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H1",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['H1|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 56,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 57,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 58,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 59,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 60,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 61,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  },
+  {
+   "index": 62,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "HH",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "fitted arm R: B1_results.json cells['HH|R|TE<te>'].dx.mean (NDI-first); control cells use the signal model"
+  }
+ ],
+ "h0size_cells": [
+  {
+   "index": 63,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 64,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 65,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 66,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 67,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 68,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 69,
+   "design": "72_102",
+   "tes": [
+    72,
+    102
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 70,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 71,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 72,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 73,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 74,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 75,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 76,
+   "design": "72_132",
+   "tes": [
+    72,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 77,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 10,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 78,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 20,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 79,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 30,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 80,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 50,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 81,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 100,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 82,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 200,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  },
+  {
+   "index": 83,
+   "design": "72_102_132",
+   "tes": [
+    72,
+    102,
+    132
+   ],
+   "scenario": "H0-P7",
+   "n": 400,
+   "sigma_tot": 0.25,
+   "q": 0.5,
+   "tau_g_mult": 0.0,
+   "r_e": 0.0,
+   "mean_source": "signal model"
+  }
+ ]
+}
